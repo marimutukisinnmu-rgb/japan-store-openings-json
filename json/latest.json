@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-11-29T03:13:06+09:00",
+  "updatetime": "2026-11-29T05:11:07+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -15446,6 +15446,13 @@
       "category": "生活雑貨・日用品"
     },
     {
+      "name": "とりいちず 難波千日前店",
+      "prefecture": "大阪府",
+      "city": "大阪市中央区",
+      "opening_date": "2026-11-27",
+      "category": "鶏料理・大衆居酒屋"
+    },
+    {
       "name": "『とある暗部の少女共棲』POP UP SHOP（新宿マルイ アネックス）",
       "prefecture": "東京都",
       "city": "新宿区",
@@ -16811,6 +16818,13 @@
       "category": "焼肉会席専門店"
     },
     {
+      "name": "KENDRICKS BASED ON SHONAN",
+      "prefecture": "神奈川県",
+      "city": "藤沢市",
+      "opening_date": "2026-12-01",
+      "category": "ミックスマーケット（古着・ファッション・アクセサリー・雑貨・アート）"
+    },
+    {
       "name": "3COINS+plus イオンモール京都桂川店",
       "prefecture": "京都府",
       "city": "京都市南区",
@@ -17950,6 +17964,13 @@
       "city": "大津市",
       "opening_date": "2026-12-05",
       "category": "食品スーパー"
+    },
+    {
+      "name": "OTAICHI!! POP!! WORLD!! イオンタウン野洲店",
+      "prefecture": "滋賀県",
+      "city": "野洲市",
+      "opening_date": "2026-12-05",
+      "category": "アミューズメント施設（クレーンゲーム・カプセルトイ）"
     },
     {
       "name": "AP by AMERICAN PHARMACY（中野駅西改札内）",
