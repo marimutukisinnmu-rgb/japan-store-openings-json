@@ -1,0 +1,110 @@
+{
+  "run_at": "2026-11-29T03:13:06+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "status": "updated",
+  "target": "json/latest.json",
+  "before": {
+    "item_count": 2925,
+    "blob_sha": "19913540ebf7b8a38b4a64edd156e346d998feb1",
+    "updatetime": "2026-11-29T02:17:07+09:00"
+  },
+  "changes": {
+    "added": 2,
+    "corrected": 0,
+    "deleted": 0,
+    "already_present": 0,
+    "after_item_count": 2927,
+    "added_items": [
+      {
+        "name": "福恩麻辣湯 イオンモール富谷店",
+        "prefecture": "宮城県",
+        "city": "富谷市",
+        "opening_date": "2026-12-13",
+        "category": "麻辣湯専門店"
+      },
+      {
+        "name": "冷麺 to カルビ",
+        "prefecture": "京都府",
+        "city": "京都市",
+        "opening_date": "2026-12-21",
+        "category": "韓国料理店（冷麺・カルビ）"
+      }
+    ],
+    "existing_records_preserved": true
+  },
+  "source_checks": [
+    {
+      "source": "富谷タイムズ 現地レポート「福恩麻辣湯 イオンモール富谷店」",
+      "url": "https://tomiya-times.jp/news/2026-11-19-tomiya-fuen-maratang-aeon-open-1213/",
+      "checked": "2026-11-29",
+      "opening_date": "2026-12-13",
+      "result": "現地取材日2026-11-19、宮城県富谷市大清水1丁目33-1、イオンモール富谷1階を確認。記事は店舗公式Instagram・公式サイトを確認したと明記。公式Instagramへの直接取得は今回スロットルのため不可。"
+    },
+    {
+      "source": "合同会社ロチャ公式プレスリリース（PR TIMES）「冷麺 to カルビ」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000008.000193023.html",
+      "published": "2026-11-25",
+      "opening_date": "2026-12-21",
+      "result": "運営会社の発表で店名、2026-12-21グランドオープン、京都・木屋町エリアを確認。町名レベルの詳細住所は発表本文にないため市区町村は京都市として記録。"
+    },
+    {
+      "source": "日本KFC公式 12月の新店情報",
+      "url": "https://japan.kfc.co.jp/news_release/8200",
+      "checked": "2026-11-29",
+      "result": "12月の11店舗を照合。全件既存JSONに登録済み。"
+    },
+    {
+      "source": "ローソン公式 全国新店情報",
+      "url": "https://www.lawson.co.jp/newstore/",
+      "checked": "2026-11-29",
+      "result": "11月末〜12月11日の掲載店舗を照合。今回確認した掲載店は既存JSONに登録済み。"
+    },
+    {
+      "source": "株式会社ジョイックスコーポレーション公式プレスリリース（Paul's Tea Shop）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000039.000064119.html",
+      "checked": "2026-11-29",
+      "opening_date": "2026-12-01",
+      "result": "既存JSON登録済み。"
+    },
+    {
+      "source": "株式会社ユーハイム公式プレスリリース（Yann Couvreur）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000224.000034027.html",
+      "checked": "2026-11-29",
+      "opening_date": "2026-12-02",
+      "result": "既存JSON登録済み。"
+    },
+    {
+      "source": "三井不動産商業マネジメント公式発表（ジャズドリーム長島）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000128.000105392.html",
+      "checked": "2026-11-29",
+      "result": "CASIO WATCH OUTLET等の新規出店日を照合。該当店舗は既存JSON登録済み。"
+    }
+  ],
+  "quality": {
+    "parsed": true,
+    "count": 2927,
+    "requiredMissing": 0,
+    "invalidDates": 0,
+    "duplicateKeys": 0,
+    "sorted": true,
+    "additionsPresent": true,
+    "sha": "b36e49fd60781a58e01d38cd933eee51e4294ae2"
+  },
+  "errors": [
+    "福恩麻辣湯の公式Instagramは取得時にスロットルされ、直接本文を再取得できなかった。掲載元の現地取材と公式投稿確認記載に基づき登録。"
+  ],
+  "unresolved": [
+    "福恩麻辣湯 イオンモール富谷店の公式Instagram本文は今回直接再取得できず。現地取材記事に記載された公式投稿確認を根拠としている。",
+    "冷麺 to カルビの番地・区は運営会社発表に記載なし。木屋町エリアまで確認できたため city は京都市として登録。"
+  ],
+  "persistence": {
+    "latest_json_modified": true,
+    "latest_json_blob_sha_before": "19913540ebf7b8a38b4a64edd156e346d998feb1",
+    "latest_json_blob_sha_after": "b36e49fd60781a58e01d38cd933eee51e4294ae2",
+    "latest_json_commit_sha": "a193d65a9fa5d504a107866189f64113ae9959b1",
+    "latest_json_verified_by_refetch": true
+  },
+  "automation_state_at_check": null
+}
