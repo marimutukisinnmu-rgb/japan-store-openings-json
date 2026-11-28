@@ -1,0 +1,150 @@
+{
+  "run_at": "2026-11-29T01:13:12+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "status": "updated",
+  "target": "json/latest.json",
+  "before": {
+    "item_count": 2922,
+    "blob_sha": "2d0e9459c6e3641ba36bed254079387d58b8db17",
+    "updatetime": "2026-11-29T00:19:02+09:00"
+  },
+  "changes": {
+    "added": 1,
+    "corrected": 0,
+    "deleted": 0,
+    "after_item_count": 2923,
+    "added_items": [
+      {
+        "name": "新時代 青森弘前店",
+        "prefecture": "青森県",
+        "city": "弘前市",
+        "opening_date": "2026-11-29",
+        "category": "居酒屋",
+        "source_url": "https://www.phads.jp/company/post-shinjidai-yokohamatsuruyatyo-2-2-2-2/"
+      }
+    ],
+    "existing_records_preserved": true
+  },
+  "source_checks": [
+    {
+      "source": "株式会社ファッズ公式「新時代 青森弘前店」開店案内",
+      "url": "https://www.phads.jp/company/post-shinjidai-yokohamatsuruyatyo-2-2-2-2/",
+      "published": "2026-11-12",
+      "opening_date": "2026-11-29",
+      "address": "青森県弘前市土手町30",
+      "result": "運営会社公式ページで店名・開店日・所在地を確認。既存JSONに該当レコードがなかったため追加。"
+    },
+    {
+      "source": "日本ケンタッキー・フライド・チキン公式 12月の新店情報",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "published": "2026-11-20",
+      "result": "12月掲載の11店舗について店名・開店日を照合。対象店舗は既存JSONに登録済み。"
+    },
+    {
+      "source": "ローソン公式 全国の新店情報",
+      "url": "https://www.lawson.co.jp/newstore/",
+      "checked": "2026-11-29",
+      "result": "公式一覧に掲載された12月3日・4日・10日・11日の店舗情報を照合。今回確認した対象は既存JSONに登録済み。"
+    },
+    {
+      "source": "PAPABUBBLE公式プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000602.000018984.html",
+      "published": "2026-11-24",
+      "opening_date": "2026-12-01",
+      "result": "PAPABUBBLE 大丸梅田店は既存登録済み。"
+    },
+    {
+      "source": "グレイス株式会社「wanna manna大阪梅田店」プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000142.000036360.html",
+      "published": "2026-11-18",
+      "opening_date": "2026-12-02",
+      "result": "wanna manna大阪梅田店は既存登録済み。"
+    },
+    {
+      "source": "ビッグ・エー公式 新店情報",
+      "url": "https://www.biga.co.jp/newshop/",
+      "checked": "2026-11-29",
+      "opening_date": "2026-11-28",
+      "result": "ビッグ・エー清瀬駅北口店は既存登録済み。"
+    },
+    {
+      "source": "サブウェイ公式「イオンモール伊達店」",
+      "url": "https://subway.co.jp/news/20261120_01/",
+      "published": "2026-11-20",
+      "opening_date": "2026-11-27",
+      "result": "サブウェイ イオンモール伊達店は既存登録済み。"
+    },
+    {
+      "source": "有限会社マンゴースィーツインターナショナル発表「H’s CREAM」",
+      "url": "https://adv.tokyo-np.co.jp/prtimes/article228220/",
+      "published": "2026-11-13",
+      "opening_date": "2026-11-27",
+      "result": "H’s CREAM イオンモール伊達店は既存登録済み。"
+    },
+    {
+      "source": "株式会社ファッズ公式 新店舗情報",
+      "url": "https://www.phads.jp/company/topics/news/",
+      "checked": "2026-11-29",
+      "result": "鳥ぶら 名古屋伏見店・新時代 西新宿1丁目店は既存登録済み。新時代 青森弘前店のみ未登録のため追加。"
+    },
+    {
+      "source": "三越伊勢丹公式「ラ・パティスリー・シリル リニャック」",
+      "url": "https://www.mistore.jp/store/shinjuku/shops/foods/epicerie/shopnews_list/shopnews032.html",
+      "checked": "2026-11-29",
+      "opening_date": "2026-12-02",
+      "result": "ラ・パティスリー・シリル リニャック（伊勢丹新宿店）は既存登録済み。"
+    },
+    {
+      "source": "桐松屋公式オープン案内",
+      "url": "https://www.kirimatsuya.com/news-newopen",
+      "checked": "2026-11-29",
+      "opening_date": "2026-12-01",
+      "result": "桐松屋は既存登録済み。"
+    },
+    {
+      "source": "POP MART JAPAN公式プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000043.000062707.html",
+      "published": "2026-10-30",
+      "opening_date": "2026-11-24",
+      "result": "POP MART LUCUA SOUTH店は既存登録済み。"
+    }
+  ],
+  "quality": {
+    "json_parse": true,
+    "item_count": 2923,
+    "added_item_count": 1,
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_records": 0,
+    "date_sorted": true,
+    "added_item_present": true
+  },
+  "errors": [],
+  "unresolved": [
+    "今回は確認対象にした公式発表・新店一覧の範囲で未確認候補は残らなかった。全国すべての発表を網羅したという意味ではない。"
+  ],
+  "persistence": {
+    "latest_json_modified": true,
+    "latest_json_blob_sha_before": "2d0e9459c6e3641ba36bed254079387d58b8db17",
+    "latest_json_blob_sha_after": "f544642d6a1de9353a430e860af07fb47faa7f23",
+    "latest_json_commit_sha": "672559f89ee6ac0ea020d606af28634653fff02d",
+    "latest_json_verified_by_refetch": true,
+    "log_saved": false,
+    "log_path": "json/logs/20261129T011312.json",
+    "log_verified_by_refetch": false
+  },
+  "automation_state_at_check": {
+    "automation_id": "6a9128a9e16c8191aab8712f0b016bd7",
+    "is_enabled": true,
+    "timezone": "Asia/Tokyo",
+    "schedule": "BEGIN:VEVENT\nDTSTART:20261114T101500\nRRULE:FREQ=HOURLY;BYMINUTE=15\nEND:VEVENT",
+    "next_run_time": "2026-11-29T01:15:00+09:00",
+    "last_run_time": "2026-11-28T15:22:12.236217+00:00",
+    "last_run_status": "in_progress",
+    "last_run_started_at": "2026-11-28T16:13:10.920237Z",
+    "last_run_completed_at": null,
+    "state_check": "peek succeeded; automation remains enabled and the configured hourly schedule is unchanged; last recorded run still reports in_progress with no completion timestamp"
+  }
+}
