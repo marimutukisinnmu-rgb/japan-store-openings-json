@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-11-29T01:13:12+09:00",
+  "updatetime": "2026-11-29T02:17:07+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -18610,6 +18610,13 @@
       "category": "惣菜・和食"
     },
     {
+      "name": "Patisserie L'art 桜新町駅店",
+      "prefecture": "東京都",
+      "city": "世田谷区",
+      "opening_date": "2026-12-09",
+      "category": "洋菓子店"
+    },
+    {
       "name": "&TEAM CAFE～THE WOLF BUTLERS～（渋谷）",
       "prefecture": "東京都",
       "city": "渋谷区",
@@ -19441,6 +19448,13 @@
       "city": "仙台市青葉区",
       "opening_date": "2026-12-15",
       "category": "洋食"
+    },
+    {
+      "name": "神戸コロッケ 桜新町駅店",
+      "prefecture": "東京都",
+      "city": "世田谷区",
+      "opening_date": "2026-12-15",
+      "category": "コロッケ・惣菜専門店"
     },
     {
       "name": "Max Mara 75 Years: The Art of Making（岩田屋本店 POP UP STORE）",
