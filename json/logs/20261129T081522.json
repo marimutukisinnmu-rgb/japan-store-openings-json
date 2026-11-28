@@ -1,0 +1,211 @@
+{
+  "run_at": "2026-11-29T08:15:22+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "status": "updated",
+  "target": "json/latest.json",
+  "before": {
+    "item_count": 2931,
+    "blob_sha": "56fc8b1b9845de7b4daf88299c689be6c5116f7d",
+    "updatetime": "2026-11-29T07:13:06+09:00"
+  },
+  "changes": {
+    "added": 7,
+    "corrected": 0,
+    "deleted": 0,
+    "after_item_count": 2938,
+    "added_items": [
+      {
+        "name": "タリーズコーヒー 広島空港ゲート店",
+        "prefecture": "広島県",
+        "city": "三原市",
+        "opening_date": "2026-12-01",
+        "category": "カフェ"
+      },
+      {
+        "name": "マクドナルド 初芝駅前店",
+        "prefecture": "大阪府",
+        "city": "堺市東区",
+        "opening_date": "2026-12-10",
+        "category": "ファストフード"
+      },
+      {
+        "name": "オリーブの丘 札幌平岡店",
+        "prefecture": "北海道",
+        "city": "札幌市清田区",
+        "opening_date": "2026-12-10",
+        "category": "イタリアンレストラン"
+      },
+      {
+        "name": "辛麺屋 桝元 パークプレイス店",
+        "prefecture": "大分県",
+        "city": "大分市",
+        "opening_date": "2026-12-11",
+        "category": "辛麺専門店"
+      },
+      {
+        "name": "コメダ珈琲店 若江岩田店",
+        "prefecture": "大阪府",
+        "city": "東大阪市",
+        "opening_date": "2026-12-17",
+        "category": "カフェ"
+      },
+      {
+        "name": "マクドナルド 貴志川店",
+        "prefecture": "和歌山県",
+        "city": "紀の川市",
+        "opening_date": "2026-12-18",
+        "category": "ファストフード"
+      },
+      {
+        "name": "マクドナルド 氷川台店",
+        "prefecture": "東京都",
+        "city": "練馬区",
+        "opening_date": "2026-12-24",
+        "category": "ファストフード"
+      }
+    ],
+    "existing_records_preserved": true
+  },
+  "source_checks": [
+    {
+      "source": "広島空港 公式「タリーズコーヒー 広島空港ゲート店」",
+      "url": "https://www.hij.airport.jp/news/2026/11/shopinfo-newopen-tullys.html",
+      "published": "2026-11-25",
+      "opening_date": "2026-12-01",
+      "result": "空港公式案内で店舗名、開店日、国内線搭乗待合室内の場所を確認。所在地は広島空港（広島県三原市）。"
+    },
+    {
+      "source": "日本マクドナルド公式採用ページ「初芝駅前店」",
+      "url": "https://crewrecruiting.mcdonalds.co.jp/map/s27855",
+      "opening_date": "2026-12-10",
+      "location": "大阪府堺市東区日置荘西町2-4-5",
+      "result": "公式採用ページにグランドオープン日と店舗住所を掲載。"
+    },
+    {
+      "source": "オリーブの丘 公式採用ページ「札幌平岡店」",
+      "url": "https://work.olivenooka.jp/brand-jobfind/job/HokkaidoTohoku/35532",
+      "opening_date": "2026-12-10",
+      "location": "北海道札幌市清田区",
+      "result": "運営ブランドの公式求人ページで12月10日オープン募集を確認。市区は公式エリア情報と店舗名で照合。"
+    },
+    {
+      "source": "辛麺屋 桝元 公式「パークプレイス店」",
+      "url": "https://www.karamenya-masumoto.com/news/news-3166/",
+      "published": "2026-11-24",
+      "opening_date": "2026-12-11",
+      "location": "大分県大分市 パークプレイス大分 ガーデンウォーク2階フードテラス",
+      "result": "ブランド公式発表で12月11日開店と施設内の場所を確認。"
+    },
+    {
+      "source": "コメダ珈琲店 公式求人サイト「若江岩田店」",
+      "url": "https://komeda-recruit.net/jobfind-pc/job/All/14736",
+      "published": "2026-11-20",
+      "opening_date": "2026-12-17",
+      "location": "大阪府東大阪市岩田4丁目18-33",
+      "result": "公式求人ページで開店予定日、店舗名、住所を確認。"
+    },
+    {
+      "source": "日本マクドナルド公式採用ページ「貴志川店」",
+      "url": "https://crewrecruiting.mcdonalds.co.jp/map/g30538",
+      "published": "2026-11-05",
+      "opening_date": "2026-12-18",
+      "location": "和歌山県紀の川市貴志川町前田17",
+      "result": "公式採用ページでグランドオープン日と住所を確認。"
+    },
+    {
+      "source": "日本マクドナルド公式採用ページ「新店 氷川台店」",
+      "url": "https://crewrecruiting.mcdonalds.co.jp/map/a70525",
+      "published": "2026-10-15",
+      "opening_date": "2026-12-24",
+      "location": "東京都練馬区桜台3丁目14-18",
+      "result": "公式採用ページでグランドオープン日と住所を確認。JSON上の名称は「マクドナルド 氷川台店」とした。"
+    },
+    {
+      "source": "ローソン公式 全国新店情報",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "checked": "2026-11-29",
+      "result": "12月1日〜11日の新店一覧を照合。今回確認した対象は既存登録済み。"
+    },
+    {
+      "source": "株式会社ビーケー・ジャパン 公式発表「11月〜12月中旬の16店舗」",
+      "url": "https://www.burgerking.co.jp/images/notice/2026/11/e49b2157-4b58-4218-bd88-a1fb4d35ecc1.pdf",
+      "published": "2026-11-06",
+      "result": "16店舗すべてを照合。今回確認した店舗は既存登録済み。"
+    },
+    {
+      "source": "株式会社しまむら 公式店舗情報「しまむら FUKUOKA TENJIN」",
+      "url": "https://www.shimamura.gr.jp/shop/map_detail_2199.html",
+      "checked": "2026-11-29",
+      "result": "12月2日開店、しまむら本体・アベイル・バースデイの既存登録を照合。新規追加なし。"
+    }
+  ],
+  "quality": {
+    "json_parse": true,
+    "item_count": 2938,
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_records": 0,
+    "date_sorted": true,
+    "added_items_present": true,
+    "existing_records_preserved": true
+  },
+  "errors": [],
+  "unresolved": [
+    {
+      "item": "マクドナルド 篠山店",
+      "reason": "日本マクドナルド公式採用ページは2026-12-15を示す一方、二次報道には2026-12-16の記載もある。日付不一致のため今回は追加保留。",
+      "sources": [
+        "https://crewrecruiting.mcdonalds.co.jp/map/y28708",
+        "https://edit-stories.com/mcdonalds-tambasasama-open/"
+      ]
+    },
+    {
+      "item": "サイゼリヤ ゆめタウン倉敷店",
+      "reason": "二次記事は2026-12-10を示すが、根拠となる公式採用ページがHTTP 403で取得できず、今回は追加保留。",
+      "sources": [
+        "https://soja-kurashiki.okayama.jp/2026/10/19/saizeriya-youmetown-kurashiki-open-20261210-20261019/",
+        "https://saizeriya-job.jp/detail/okayama/ct_202/16541849/"
+      ]
+    },
+    {
+      "item": "はま寿司 姫路阿成店",
+      "reason": "確認できた情報は「2026年12月上旬」までで、具体的な開店日を確定できないため追加保留。",
+      "sources": [
+        "https://kaiten-heiten.saitama-magazine.co.jp/news/hamazushi-hyogo-202612-77a5ff53/"
+      ]
+    },
+    {
+      "item": "ドラッグストアコスモス 鍋山店",
+      "reason": "公式求人ページの現行表示は「今冬オープン予定」であり、検索結果に見られた12月5日を公式一次情報で再確認できないため追加保留。",
+      "sources": [
+        "https://cosmospc-job.net/jobfind-pc/job/All/127572"
+      ]
+    },
+    {
+      "item": "TSUTAYA Conditioning PILATES 南熊本店",
+      "reason": "検索で見つかった公式プレスリリースは2025年11月26日公開・2025年12月1日開店の情報であり、2026年12月の新店ではないため対象外。",
+      "sources": [
+        "https://www.ccc.co.jp/news/press/20251126_001933.html"
+      ]
+    }
+  ],
+  "persistence": {
+    "latest_json_modified": true,
+    "latest_json_blob_sha_before": "56fc8b1b9845de7b4daf88299c689be6c5116f7d",
+    "latest_json_blob_sha_after": "a1060cb063865f282cdb8b0aa6bd691d1d9234af",
+    "latest_json_commit_sha": "bc19e7dfa477799c9accf1345fd15d050e0c9193",
+    "latest_json_verified_by_refetch": true,
+    "log_saved": false,
+    "log_path": "json/logs/20261129T081522.json",
+    "log_verified_by_refetch": false
+  },
+  "automation_state_at_check": {
+    "automation_id": "6a9128a9e16c8191aab8712f0b016bd7",
+    "last_known_enabled": true,
+    "last_known_schedule": "HOURLY;BYMINUTE=15",
+    "last_known_timezone": "Asia/Tokyo",
+    "current_state_check": "Automations connector returned HTTP 404 before action invocation; current enabled state and schedule could not be re-verified. No schedule changes were attempted."
+  }
+}
