@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-11-29T05:11:07+09:00",
+  "updatetime": "2026-11-29T07:13:06+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -19532,6 +19532,13 @@
       "city": "さいたま市浦和区",
       "opening_date": "2026-12-16",
       "category": "焼鳥・居酒屋"
+    },
+    {
+      "name": "TXまるしぇ",
+      "prefecture": "東京都",
+      "city": "千代田区",
+      "opening_date": "2026-12-16",
+      "category": "沿線セレクトショップ"
     },
     {
       "name": "Jamie Kay（酒々井プレミアム・アウトレット・期間限定）",
