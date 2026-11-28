@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-11-29T02:17:07+09:00",
+  "updatetime": "2026-11-29T03:13:06+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -14144,6 +14144,13 @@
       "category": "ファッション・アパレル"
     },
     {
+      "name": "ABC-MART GRAND STAGEイオンモール伊達店",
+      "prefecture": "福島県",
+      "city": "伊達市",
+      "opening_date": "2026-11-27",
+      "category": "シューズ・アパレル"
+    },
+    {
       "name": "ABURI百貫 イオンモール伊達店",
       "prefecture": "福島県",
       "city": "伊達市",
@@ -14191,6 +14198,13 @@
       "city": "大阪市北区",
       "opening_date": "2026-11-27",
       "category": "期間限定ファッションポップアップ（2026-11-27〜2026-12-06）"
+    },
+    {
+      "name": "CALL&RESPONSE イオンモール伊達店",
+      "prefecture": "福島県",
+      "city": "伊達市",
+      "opening_date": "2026-11-27",
+      "category": "メンズファッション"
     },
     {
       "name": "Can★Do(キャンドゥ) イオンモール伊達店",
@@ -14373,6 +14387,13 @@
       "city": "さいたま市大宮区",
       "opening_date": "2026-11-27",
       "category": "ベーカリーカフェ"
+    },
+    {
+      "name": "Perfect Suit FActory イオンモール伊達店",
+      "prefecture": "福島県",
+      "city": "伊達市",
+      "opening_date": "2026-11-27",
+      "category": "ビジネスウェア・スーツ"
     },
     {
       "name": "PETEMO イオンモール伊達店",
@@ -14732,6 +14753,13 @@
       "category": "スポーツ用品"
     },
     {
+      "name": "スケッチャーズ イオンモール伊達店",
+      "prefecture": "福島県",
+      "city": "伊達市",
+      "opening_date": "2026-11-27",
+      "category": "シューズ専門店"
+    },
+    {
       "name": "スマートクール イオンモール伊達店",
       "prefecture": "福島県",
       "city": "伊達市",
@@ -14772,6 +14800,13 @@
       "city": "伊達市",
       "opening_date": "2026-11-27",
       "category": "カフェ・青果・スイーツ"
+    },
+    {
+      "name": "タイムステーションNEO イオンモール伊達店",
+      "prefecture": "福島県",
+      "city": "伊達市",
+      "opening_date": "2026-11-27",
+      "category": "時計専門店"
     },
     {
       "name": "ダイユーエイト（イオンモール伊達 外部棟）",
@@ -14893,6 +14928,13 @@
       "category": "ベーカリー"
     },
     {
+      "name": "バンダイナムコ Cross Spot TSUTAYA桑野店",
+      "prefecture": "福島県",
+      "city": "郡山市",
+      "opening_date": "2026-11-27",
+      "category": "キャラクターグッズ販売コーナー"
+    },
+    {
       "name": "ビーライン香取店",
       "prefecture": "千葉県",
       "city": "香取市",
@@ -14933,6 +14975,13 @@
       "city": "五泉市",
       "opening_date": "2026-11-27",
       "category": "コインランドリー"
+    },
+    {
+      "name": "ヘアカラー専門店fufu イオンモール伊達店",
+      "prefecture": "福島県",
+      "city": "伊達市",
+      "opening_date": "2026-11-27",
+      "category": "ヘアカラー専門店"
     },
     {
       "name": "ベーグルスタンド（コクーンシティ）",
@@ -15173,6 +15222,13 @@
       "category": "うどん専門店"
     },
     {
+      "name": "眼鏡市場 イオンモール伊達店",
+      "prefecture": "福島県",
+      "city": "伊達市",
+      "opening_date": "2026-11-27",
+      "category": "眼鏡・サングラス・補聴器"
+    },
+    {
       "name": "岩瀬書店 イオンモール伊達店",
       "prefecture": "福島県",
       "city": "伊達市",
@@ -15362,6 +15418,13 @@
       "category": "自動車ショールーム・販売相談"
     },
     {
+      "name": "保険クリニック イオンモール伊達店",
+      "prefecture": "福島県",
+      "city": "伊達市",
+      "opening_date": "2026-11-27",
+      "category": "保険相談・保険ショップ"
+    },
+    {
       "name": "味工房 極 イオンモール伊達店",
       "prefecture": "福島県",
       "city": "伊達市",
@@ -15383,69 +15446,6 @@
       "category": "生活雑貨・日用品"
     },
     {
-      "name": "ヘアカラー専門店fufu イオンモール伊達店",
-      "prefecture": "福島県",
-      "city": "伊達市",
-      "opening_date": "2026-11-27",
-      "category": "ヘアカラー専門店"
-    },
-    {
-      "name": "保険クリニック イオンモール伊達店",
-      "prefecture": "福島県",
-      "city": "伊達市",
-      "opening_date": "2026-11-27",
-      "category": "保険相談・保険ショップ"
-    },
-    {
-      "name": "タイムステーションNEO イオンモール伊達店",
-      "prefecture": "福島県",
-      "city": "伊達市",
-      "opening_date": "2026-11-27",
-      "category": "時計専門店"
-    },
-    {
-      "name": "CALL&RESPONSE イオンモール伊達店",
-      "prefecture": "福島県",
-      "city": "伊達市",
-      "opening_date": "2026-11-27",
-      "category": "メンズファッション"
-    },
-    {
-      "name": "Perfect Suit FActory イオンモール伊達店",
-      "prefecture": "福島県",
-      "city": "伊達市",
-      "opening_date": "2026-11-27",
-      "category": "ビジネスウェア・スーツ"
-    },
-    {
-      "name": "眼鏡市場 イオンモール伊達店",
-      "prefecture": "福島県",
-      "city": "伊達市",
-      "opening_date": "2026-11-27",
-      "category": "眼鏡・サングラス・補聴器"
-    },
-    {
-      "name": "ABC-MART GRAND STAGEイオンモール伊達店",
-      "prefecture": "福島県",
-      "city": "伊達市",
-      "opening_date": "2026-11-27",
-      "category": "シューズ・アパレル"
-    },
-    {
-      "name": "スケッチャーズ イオンモール伊達店",
-      "prefecture": "福島県",
-      "city": "伊達市",
-      "opening_date": "2026-11-27",
-      "category": "シューズ専門店"
-    },
-    {
-      "name": "バンダイナムコ Cross Spot TSUTAYA桑野店",
-      "prefecture": "福島県",
-      "city": "郡山市",
-      "opening_date": "2026-11-27",
-      "category": "キャラクターグッズ販売コーナー"
-    },
-    {
       "name": "『とある暗部の少女共棲』POP UP SHOP（新宿マルイ アネックス）",
       "prefecture": "東京都",
       "city": "新宿区",
@@ -15458,6 +15458,13 @@
       "city": "横浜市中区",
       "opening_date": "2026-11-28",
       "category": "クラフトティー専門店"
+    },
+    {
+      "name": "ANELLA CAFE 沼津原店",
+      "prefecture": "静岡県",
+      "city": "沼津市",
+      "opening_date": "2026-11-28",
+      "category": "保護犬猫カフェ・福祉複合施設"
     },
     {
       "name": "Beauty Road Plus アル・プラザ宇治東店",
@@ -15516,6 +15523,13 @@
       "category": "フィットネスジム"
     },
     {
+      "name": "CHOPPED SALAD DAY 明治安田新宿ビル店",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "opening_date": "2026-11-28",
+      "category": "チョップドサラダ専門店"
+    },
+    {
       "name": "CHOPPED SALAD DAY（明治安田新宿ビル）",
       "prefecture": "東京都",
       "city": "新宿区",
@@ -15535,6 +15549,13 @@
       "city": "高崎市",
       "opening_date": "2026-11-28",
       "category": "スポーツウェア・アクティブウェア"
+    },
+    {
+      "name": "FIT-EASY トナリエ久里浜店",
+      "prefecture": "神奈川県",
+      "city": "横須賀市",
+      "opening_date": "2026-11-28",
+      "category": "フィットネスクラブ（プレオープン、グランドオープン2026-12-08）"
     },
     {
       "name": "FIT-EASY（トナリエ久里浜パーク）",
@@ -15565,11 +15586,25 @@
       "category": "タイ料理"
     },
     {
+      "name": "LE FLEUR TOKYO",
+      "prefecture": "東京都",
+      "city": "目黒区",
+      "opening_date": "2026-11-28",
+      "category": "完全予約制スイーツカフェ"
+    },
+    {
       "name": "LifeFit アル・プラザ宇治東店",
       "prefecture": "京都府",
       "city": "宇治市",
       "opening_date": "2026-11-28",
       "category": "フィットネスジム"
+    },
+    {
+      "name": "LifeFit 行徳駅前店",
+      "prefecture": "千葉県",
+      "city": "市川市",
+      "opening_date": "2026-11-28",
+      "category": "24時間フィットネスジム"
     },
     {
       "name": "nishikawa shop ヒルトンプラザ大阪イースト",
@@ -15607,6 +15642,13 @@
       "category": "洋菓子（リニューアル）"
     },
     {
+      "name": "QB HOUSE トナリエ久里浜店",
+      "prefecture": "神奈川県",
+      "city": "横須賀市",
+      "opening_date": "2026-11-28",
+      "category": "ヘアカット専門店"
+    },
+    {
       "name": "QBハウス（トナリエ久里浜パーク）",
       "prefecture": "神奈川県",
       "city": "横須賀市",
@@ -15626,6 +15668,13 @@
       "city": "新宿区",
       "opening_date": "2026-11-28",
       "category": "ラーメン"
+    },
+    {
+      "name": "SHIPS any ららぽーとTOKYO-BAY店",
+      "prefecture": "千葉県",
+      "city": "船橋市",
+      "opening_date": "2026-11-28",
+      "category": "ファッション（リニューアル）"
     },
     {
       "name": "THE CITY BAKERY BISTRO RUBIN 新宿（明治安田新宿ビル）",
@@ -15649,11 +15698,25 @@
       "category": "期間限定アニメ公式ポップアップ（2026-11-28〜2026-12-06）"
     },
     {
+      "name": "ZEAL BOXING FITNESS 旭川大町店",
+      "prefecture": "北海道",
+      "city": "旭川市",
+      "opening_date": "2026-11-28",
+      "category": "ボクシングフィットネスジム"
+    },
+    {
       "name": "アップガレージライダース ナップス東大阪店",
       "prefecture": "大阪府",
       "city": "東大阪市",
       "opening_date": "2026-11-28",
       "category": "バイク用品リユース"
+    },
+    {
+      "name": "いぬカフェRio 平塚店",
+      "prefecture": "神奈川県",
+      "city": "平塚市",
+      "opening_date": "2026-11-28",
+      "category": "犬カフェ"
     },
     {
       "name": "うまいもの市（東急ストア大森店）",
@@ -15747,6 +15810,13 @@
       "category": "ショッピングセンター"
     },
     {
+      "name": "とんかつ田なか屋 赤坂",
+      "prefecture": "東京都",
+      "city": "港区",
+      "opening_date": "2026-11-28",
+      "category": "とんかつ専門店"
+    },
+    {
       "name": "ニュー・クイック洪福寺松原店",
       "prefecture": "神奈川県",
       "city": "横浜市保土ケ谷区",
@@ -15824,6 +15894,13 @@
       "category": "100円ショップ"
     },
     {
+      "name": "ワッツウィズ 岩田ニューライフフジ店",
+      "prefecture": "愛知県",
+      "city": "豊橋市",
+      "opening_date": "2026-11-28",
+      "category": "100円ショップ"
+    },
+    {
       "name": "ワッツウィズ 焼津大島杏林堂薬局店",
       "prefecture": "静岡県",
       "city": "焼津市",
@@ -15845,6 +15922,13 @@
       "category": "期間限定・牡蠣小屋（2026-11-28〜2027-03-28）"
     },
     {
+      "name": "回転寿司 根室花まる 明治安田新宿ビル店",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "opening_date": "2026-11-28",
+      "category": "回転寿司"
+    },
+    {
       "name": "回転寿司 根室花まる（明治安田新宿ビル）",
       "prefecture": "東京都",
       "city": "新宿区",
@@ -15864,6 +15948,13 @@
       "city": "新宿区",
       "opening_date": "2026-11-28",
       "category": "焼肉"
+    },
+    {
+      "name": "近江ちゃんぽん亭 アル・プラザ宇治東店",
+      "prefecture": "京都府",
+      "city": "宇治市",
+      "opening_date": "2026-11-28",
+      "category": "ちゃんぽん専門店"
     },
     {
       "name": "銀座 晴のちカツ 新宿店（明治安田新宿ビル）",
@@ -15894,6 +15985,13 @@
       "category": "焼き鳥"
     },
     {
+      "name": "生鮮市場TOP トナリエ久里浜店",
+      "prefecture": "神奈川県",
+      "city": "横須賀市",
+      "opening_date": "2026-11-28",
+      "category": "スーパーマーケット"
+    },
+    {
       "name": "生鮮市場TOP（トナリエ久里浜パーク）",
       "prefecture": "神奈川県",
       "city": "横須賀市",
@@ -15906,6 +16004,13 @@
       "city": "台東区",
       "opening_date": "2026-11-28",
       "category": "体験型推理ゲーム施設"
+    },
+    {
+      "name": "鳥ぶら 名古屋伏見店",
+      "prefecture": "愛知県",
+      "city": "名古屋市中区",
+      "opening_date": "2026-11-28",
+      "category": "焼鳥店"
     },
     {
       "name": "堂島ロールCanvas（大丸梅田店）",
@@ -15964,111 +16069,6 @@
       "category": "ラーメン"
     },
     {
-      "name": "生鮮市場TOP トナリエ久里浜店",
-      "prefecture": "神奈川県",
-      "city": "横須賀市",
-      "opening_date": "2026-11-28",
-      "category": "スーパーマーケット"
-    },
-    {
-      "name": "FIT-EASY トナリエ久里浜店",
-      "prefecture": "神奈川県",
-      "city": "横須賀市",
-      "opening_date": "2026-11-28",
-      "category": "フィットネスクラブ（プレオープン、グランドオープン2026-12-08）"
-    },
-    {
-      "name": "CHOPPED SALAD DAY 明治安田新宿ビル店",
-      "prefecture": "東京都",
-      "city": "新宿区",
-      "opening_date": "2026-11-28",
-      "category": "チョップドサラダ専門店"
-    },
-    {
-      "name": "鳥ぶら 名古屋伏見店",
-      "prefecture": "愛知県",
-      "city": "名古屋市中区",
-      "opening_date": "2026-11-28",
-      "category": "焼鳥店"
-    },
-    {
-      "name": "QB HOUSE トナリエ久里浜店",
-      "prefecture": "神奈川県",
-      "city": "横須賀市",
-      "opening_date": "2026-11-28",
-      "category": "ヘアカット専門店"
-    },
-    {
-      "name": "回転寿司 根室花まる 明治安田新宿ビル店",
-      "prefecture": "東京都",
-      "city": "新宿区",
-      "opening_date": "2026-11-28",
-      "category": "回転寿司"
-    },
-    {
-      "name": "近江ちゃんぽん亭 アル・プラザ宇治東店",
-      "prefecture": "京都府",
-      "city": "宇治市",
-      "opening_date": "2026-11-28",
-      "category": "ちゃんぽん専門店"
-    },
-    {
-      "name": "とんかつ田なか屋 赤坂",
-      "prefecture": "東京都",
-      "city": "港区",
-      "opening_date": "2026-11-28",
-      "category": "とんかつ専門店"
-    },
-    {
-      "name": "ANELLA CAFE 沼津原店",
-      "prefecture": "静岡県",
-      "city": "沼津市",
-      "opening_date": "2026-11-28",
-      "category": "保護犬猫カフェ・福祉複合施設"
-    },
-    {
-      "name": "SHIPS any ららぽーとTOKYO-BAY店",
-      "prefecture": "千葉県",
-      "city": "船橋市",
-      "opening_date": "2026-11-28",
-      "category": "ファッション（リニューアル）"
-    },
-    {
-      "name": "いぬカフェRio 平塚店",
-      "prefecture": "神奈川県",
-      "city": "平塚市",
-      "opening_date": "2026-11-28",
-      "category": "犬カフェ"
-    },
-    {
-      "name": "LifeFit 行徳駅前店",
-      "prefecture": "千葉県",
-      "city": "市川市",
-      "opening_date": "2026-11-28",
-      "category": "24時間フィットネスジム"
-    },
-    {
-      "name": "ZEAL BOXING FITNESS 旭川大町店",
-      "prefecture": "北海道",
-      "city": "旭川市",
-      "opening_date": "2026-11-28",
-      "category": "ボクシングフィットネスジム"
-    },
-    {
-      "name": "LE FLEUR TOKYO",
-      "prefecture": "東京都",
-      "city": "目黒区",
-      "opening_date": "2026-11-28",
-      "category": "完全予約制スイーツカフェ"
-    },
-    {
-      "name": "ワッツウィズ 岩田ニューライフフジ店",
-      "prefecture": "愛知県",
-      "city": "豊橋市",
-      "opening_date": "2026-11-28",
-      "category": "100円ショップ"
-    },
-    {
       "name": "PAÑPURI WELLNESS SUITE",
       "prefecture": "東京都",
       "city": "港区",
@@ -16090,18 +16090,18 @@
       "category": "中華レストラン"
     },
     {
-      "name": "京都北白川 ラーメン魁力屋 相模原中央店（リニューアル）",
-      "prefecture": "神奈川県",
-      "city": "相模原市中央区",
-      "opening_date": "2026-11-29",
-      "category": "ラーメン（リニューアル）"
-    },
-    {
       "name": "喫茶 白煙珈琲店 池袋西口店",
       "prefecture": "東京都",
       "city": "豊島区",
       "opening_date": "2026-11-29",
       "category": "喫茶店・カフェ"
+    },
+    {
+      "name": "京都北白川 ラーメン魁力屋 相模原中央店（リニューアル）",
+      "prefecture": "神奈川県",
+      "city": "相模原市中央区",
+      "opening_date": "2026-11-29",
+      "category": "ラーメン（リニューアル）"
     },
     {
       "name": "新時代 青森弘前店",
@@ -16172,6 +16172,13 @@
       "city": "木更津市",
       "opening_date": "2026-11-30",
       "category": "シューズ・バッグ（期間限定出店）"
+    },
+    {
+      "name": "どうとんぼり神座 箕面坊島店",
+      "prefecture": "大阪府",
+      "city": "箕面市",
+      "opening_date": "2026-11-30",
+      "category": "ラーメン"
     },
     {
       "name": "トンちゃんラーメン",
@@ -16258,6 +16265,13 @@
       "category": "製菓・製パン材料専門店（リニューアル）"
     },
     {
+      "name": "福恩麻辣湯 アクアウォーク大垣店",
+      "prefecture": "岐阜県",
+      "city": "大垣市",
+      "opening_date": "2026-11-30",
+      "category": "麻辣湯専門店"
+    },
+    {
       "name": "澤光青果（東京ソラマチ・リニューアル）",
       "prefecture": "東京都",
       "city": "墨田区",
@@ -16270,20 +16284,6 @@
       "city": "渋谷区",
       "opening_date": "2026-11-30",
       "category": "鮨割烹（リニューアル）"
-    },
-    {
-      "name": "どうとんぼり神座 箕面坊島店",
-      "prefecture": "大阪府",
-      "city": "箕面市",
-      "opening_date": "2026-11-30",
-      "category": "ラーメン"
-    },
-    {
-      "name": "福恩麻辣湯 アクアウォーク大垣店",
-      "prefecture": "岐阜県",
-      "city": "大垣市",
-      "opening_date": "2026-11-30",
-      "category": "麻辣湯専門店"
     },
     {
       "name": "9090 / 9090 girl（三井アウトレットパーク入間）",
@@ -16389,6 +16389,13 @@
       "city": "大阪市北区",
       "opening_date": "2026-12-01",
       "category": "ジュエリー"
+    },
+    {
+      "name": "Lawson Go 県立広島病院店",
+      "prefecture": "広島県",
+      "city": "広島市南区",
+      "opening_date": "2026-12-01",
+      "category": "コンビニエンスストア（職員専用・ウォークスルー決済）"
     },
     {
       "name": "MEGAドン・キホーテ Olympic 高井戸店",
@@ -16559,6 +16566,20 @@
       "category": "トランクルーム・レンタル収納"
     },
     {
+      "name": "スペラボ 佐世保松川町店",
+      "prefecture": "長崎県",
+      "city": "佐世保市",
+      "opening_date": "2026-12-01",
+      "category": "トランクルーム・レンタル収納"
+    },
+    {
+      "name": "スペラボ 福岡南高木町店",
+      "prefecture": "福岡県",
+      "city": "福岡市南区",
+      "opening_date": "2026-12-01",
+      "category": "トランクルーム・レンタル収納"
+    },
+    {
       "name": "ドラえもん未来デパート（リニューアル）",
       "prefecture": "東京都",
       "city": "江東区",
@@ -16592,6 +16613,20 @@
       "city": "旭川市",
       "opening_date": "2026-12-01",
       "category": "ハンバーガー"
+    },
+    {
+      "name": "パソコン教室かるん♪ イオンモール富津教室",
+      "prefecture": "千葉県",
+      "city": "富津市",
+      "opening_date": "2026-12-01",
+      "category": "パソコン教室"
+    },
+    {
+      "name": "パソコン教室かるん♪ 勝山サンプラザ教室",
+      "prefecture": "福井県",
+      "city": "勝山市",
+      "opening_date": "2026-12-01",
+      "category": "パソコン教室"
     },
     {
       "name": "はてな珈琲店 名古屋栄店",
@@ -16774,41 +16809,6 @@
       "city": "中央区",
       "opening_date": "2026-12-01",
       "category": "焼肉会席専門店"
-    },
-    {
-      "name": "パソコン教室かるん♪ イオンモール富津教室",
-      "prefecture": "千葉県",
-      "city": "富津市",
-      "opening_date": "2026-12-01",
-      "category": "パソコン教室"
-    },
-    {
-      "name": "パソコン教室かるん♪ 勝山サンプラザ教室",
-      "prefecture": "福井県",
-      "city": "勝山市",
-      "opening_date": "2026-12-01",
-      "category": "パソコン教室"
-    },
-    {
-      "name": "Lawson Go 県立広島病院店",
-      "prefecture": "広島県",
-      "city": "広島市南区",
-      "opening_date": "2026-12-01",
-      "category": "コンビニエンスストア（職員専用・ウォークスルー決済）"
-    },
-    {
-      "name": "スペラボ 佐世保松川町店",
-      "prefecture": "長崎県",
-      "city": "佐世保市",
-      "opening_date": "2026-12-01",
-      "category": "トランクルーム・レンタル収納"
-    },
-    {
-      "name": "スペラボ 福岡南高木町店",
-      "prefecture": "福岡県",
-      "city": "福岡市南区",
-      "opening_date": "2026-12-01",
-      "category": "トランクルーム・レンタル収納"
     },
     {
       "name": "3COINS+plus イオンモール京都桂川店",
@@ -17005,6 +17005,13 @@
       "city": "大阪市北区",
       "opening_date": "2026-12-03",
       "category": "期間限定コラボカフェ（アーティスト）"
+    },
+    {
+      "name": "ANDDELICAくずはモール店",
+      "prefecture": "大阪府",
+      "city": "枚方市",
+      "opening_date": "2026-12-03",
+      "category": "惣菜・弁当専門店"
     },
     {
       "name": "gashacoco イーアス高尾",
@@ -17238,18 +17245,18 @@
       "category": "期間限定ラーメン店（2026-12-03〜2027-05-30）"
     },
     {
+      "name": "笑咲屋 はなび",
+      "prefecture": "岡山県",
+      "city": "倉敷市",
+      "opening_date": "2026-12-03",
+      "category": "居酒屋"
+    },
+    {
       "name": "世界の山ちゃん 本店別館",
       "prefecture": "愛知県",
       "city": "名古屋市中区",
       "opening_date": "2026-12-03",
       "category": "居酒屋・手羽先料理"
-    },
-    {
-      "name": "中華そば専門 田中そば店（仙台PARCO2）",
-      "prefecture": "宮城県",
-      "city": "仙台市青葉区",
-      "opening_date": "2026-12-03",
-      "category": "ラーメン"
     },
     {
       "name": "成城石井 阪急塚口駅改札内店",
@@ -17259,18 +17266,11 @@
       "category": "スーパーマーケット"
     },
     {
-      "name": "笑咲屋 はなび",
-      "prefecture": "岡山県",
-      "city": "倉敷市",
+      "name": "中華そば専門 田中そば店（仙台PARCO2）",
+      "prefecture": "宮城県",
+      "city": "仙台市青葉区",
       "opening_date": "2026-12-03",
-      "category": "居酒屋"
-    },
-    {
-      "name": "ANDDELICAくずはモール店",
-      "prefecture": "大阪府",
-      "city": "枚方市",
-      "opening_date": "2026-12-03",
-      "category": "惣菜・弁当専門店"
+      "category": "ラーメン"
     },
     {
       "name": "「文豪ストレイドッグス × h.NAOTO」於 マルイ 脱獄遊戯 篇（博多マルイ）",
@@ -17299,6 +17299,13 @@
       "city": "渋谷区",
       "opening_date": "2026-12-04",
       "category": "時計専門店"
+    },
+    {
+      "name": "DAISO福井パリオ店",
+      "prefecture": "福井県",
+      "city": "福井市",
+      "opening_date": "2026-12-04",
+      "category": "100円ショップ（移転リニューアル）"
     },
     {
       "name": "foun",
@@ -17418,6 +17425,13 @@
       "city": "大阪市北区",
       "opening_date": "2026-12-04",
       "category": "体験型公式ショップ・キャラクターグッズ"
+    },
+    {
+      "name": "THREEPPY福井パリオ店",
+      "prefecture": "福井県",
+      "city": "福井市",
+      "opening_date": "2026-12-04",
+      "category": "300円ショップ・雑貨"
     },
     {
       "name": "TORY BURCH（三井アウトレットパーク 木更津・移転リニューアル）",
@@ -17581,6 +17595,13 @@
       "category": "リユースショップ"
     },
     {
+      "name": "セカンドストリート 長崎大学前店",
+      "prefecture": "長崎県",
+      "city": "長崎市",
+      "opening_date": "2026-12-04",
+      "category": "リユースショップ"
+    },
+    {
       "name": "タリーズコーヒー エトモ菊名店",
       "prefecture": "神奈川県",
       "city": "横浜市港北区",
@@ -17628,6 +17649,20 @@
       "city": "福井市",
       "opening_date": "2026-12-04",
       "category": "生活雑貨"
+    },
+    {
+      "name": "ブラリバ 浦和店",
+      "prefecture": "埼玉県",
+      "city": "さいたま市浦和区",
+      "opening_date": "2026-12-04",
+      "category": "ブランド品買取専門店"
+    },
+    {
+      "name": "ほけんの窓口 アリオ川口店",
+      "prefecture": "埼玉県",
+      "city": "川口市",
+      "opening_date": "2026-12-04",
+      "category": "保険相談窓口"
     },
     {
       "name": "ホリミヤ15th POP UP SHOP（有楽町マルイ）",
@@ -17721,6 +17756,13 @@
       "category": "100円ショップ"
     },
     {
+      "name": "ワンルーク 横浜都筑区仲町台店",
+      "prefecture": "神奈川県",
+      "city": "横浜市都筑区",
+      "opening_date": "2026-12-04",
+      "category": "ペットホテル"
+    },
+    {
       "name": "月島もんじゃ くうや本厚木",
       "prefecture": "神奈川県",
       "city": "厚木市",
@@ -17768,48 +17810,6 @@
       "city": "横浜市港北区",
       "opening_date": "2026-12-04",
       "category": "食品スーパー（リニューアル再開）"
-    },
-    {
-      "name": "セカンドストリート 長崎大学前店",
-      "prefecture": "長崎県",
-      "city": "長崎市",
-      "opening_date": "2026-12-04",
-      "category": "リユースショップ"
-    },
-    {
-      "name": "DAISO福井パリオ店",
-      "prefecture": "福井県",
-      "city": "福井市",
-      "opening_date": "2026-12-04",
-      "category": "100円ショップ（移転リニューアル）"
-    },
-    {
-      "name": "THREEPPY福井パリオ店",
-      "prefecture": "福井県",
-      "city": "福井市",
-      "opening_date": "2026-12-04",
-      "category": "300円ショップ・雑貨"
-    },
-    {
-      "name": "ワンルーク 横浜都筑区仲町台店",
-      "prefecture": "神奈川県",
-      "city": "横浜市都筑区",
-      "opening_date": "2026-12-04",
-      "category": "ペットホテル"
-    },
-    {
-      "name": "ほけんの窓口 アリオ川口店",
-      "prefecture": "埼玉県",
-      "city": "川口市",
-      "opening_date": "2026-12-04",
-      "category": "保険相談窓口"
-    },
-    {
-      "name": "ブラリバ 浦和店",
-      "prefecture": "埼玉県",
-      "city": "さいたま市浦和区",
-      "opening_date": "2026-12-04",
-      "category": "ブランド品買取専門店"
     },
     {
       "name": "ANTHOM POP UP STORE（新風館）",
@@ -18015,18 +18015,18 @@
       "category": "コンビニ"
     },
     {
-      "name": "ロビン・フッド亀戸店",
-      "prefecture": "東京都",
-      "city": "江東区",
-      "opening_date": "2026-12-08",
-      "category": "食品強化型ディスカウントストア"
-    },
-    {
       "name": "パソコン教室かるん♪ アル・プラザアミ教室",
       "prefecture": "福井県",
       "city": "坂井市",
       "opening_date": "2026-12-08",
       "category": "パソコン教室"
+    },
+    {
+      "name": "ロビン・フッド亀戸店",
+      "prefecture": "東京都",
+      "city": "江東区",
+      "opening_date": "2026-12-08",
+      "category": "食品強化型ディスカウントストア"
     },
     {
       "name": "３COINS＋plus（アトレ中野）",
@@ -18111,6 +18111,13 @@
       "city": "中野区",
       "opening_date": "2026-12-09",
       "category": "中華惣菜"
+    },
+    {
+      "name": "Patisserie L'art 桜新町駅店",
+      "prefecture": "東京都",
+      "city": "世田谷区",
+      "opening_date": "2026-12-09",
+      "category": "洋菓子店"
     },
     {
       "name": "RF1/神戸コロッケ（アトレ中野）",
@@ -18610,13 +18617,6 @@
       "category": "惣菜・和食"
     },
     {
-      "name": "Patisserie L'art 桜新町駅店",
-      "prefecture": "東京都",
-      "city": "世田谷区",
-      "opening_date": "2026-12-09",
-      "category": "洋菓子店"
-    },
-    {
       "name": "&TEAM CAFE～THE WOLF BUTLERS～（渋谷）",
       "prefecture": "東京都",
       "city": "渋谷区",
@@ -19079,6 +19079,13 @@
       "category": "土産物店"
     },
     {
+      "name": "HILLS BOWL 福岡久留米店",
+      "prefecture": "福岡県",
+      "city": "久留米市",
+      "opening_date": "2026-12-11",
+      "category": "アサイーボウル・サラダボウル専門店"
+    },
+    {
       "name": "Luck Rack アリオ川口店",
       "prefecture": "埼玉県",
       "city": "川口市",
@@ -19136,6 +19143,13 @@
     },
     {
       "name": "セカンドストリート 高松国分寺店",
+      "prefecture": "香川県",
+      "city": "高松市",
+      "opening_date": "2026-12-11",
+      "category": "リユースショップ"
+    },
+    {
+      "name": "セカンドストリート 高松西宝店",
       "prefecture": "香川県",
       "city": "高松市",
       "opening_date": "2026-12-11",
@@ -19233,25 +19247,18 @@
       "category": "和食レストラン（そば・うどん・和膳）"
     },
     {
-      "name": "セカンドストリート 高松西宝店",
-      "prefecture": "香川県",
-      "city": "高松市",
-      "opening_date": "2026-12-11",
-      "category": "リユースショップ"
-    },
-    {
-      "name": "HILLS BOWL 福岡久留米店",
-      "prefecture": "福岡県",
-      "city": "久留米市",
-      "opening_date": "2026-12-11",
-      "category": "アサイーボウル・サラダボウル専門店"
-    },
-    {
       "name": "『夢色パティシエール』POP UP SHOP in マルイ（上野マルイ）",
       "prefecture": "東京都",
       "city": "台東区",
       "opening_date": "2026-12-12",
       "category": "アニメ公式グッズ・期間限定ポップアップ（2026-12-12〜2026-12-20）"
+    },
+    {
+      "name": "BYD AUTO 調布",
+      "prefecture": "東京都",
+      "city": "調布市",
+      "opening_date": "2026-12-12",
+      "category": "EV正規ディーラー・ショールーム"
     },
     {
       "name": "FREITAG（三井アウトレットパーク 木更津・期間限定）",
@@ -19275,18 +19282,18 @@
       "category": "スーパーマーケット"
     },
     {
-      "name": "BYD AUTO 調布",
-      "prefecture": "東京都",
-      "city": "調布市",
-      "opening_date": "2026-12-12",
-      "category": "EV正規ディーラー・ショールーム"
-    },
-    {
       "name": "バーミヤン BiVi仙台駅東口店",
       "prefecture": "宮城県",
       "city": "仙台市宮城野区",
       "opening_date": "2026-12-13",
       "category": "中華レストラン"
+    },
+    {
+      "name": "福恩麻辣湯 イオンモール富谷店",
+      "prefecture": "宮城県",
+      "city": "富谷市",
+      "opening_date": "2026-12-13",
+      "category": "麻辣湯専門店"
     },
     {
       "name": "マクドナルド 池田本郷店",
@@ -19436,6 +19443,13 @@
       "category": "食品強化型ディスカウントストア"
     },
     {
+      "name": "神戸コロッケ 桜新町駅店",
+      "prefecture": "東京都",
+      "city": "世田谷区",
+      "opening_date": "2026-12-15",
+      "category": "コロッケ・惣菜専門店"
+    },
+    {
       "name": "富久栄珈琲 FUKUEI COFFEE and CHOCOLATE（エスパル仙台）",
       "prefecture": "宮城県",
       "city": "仙台市青葉区",
@@ -19448,13 +19462,6 @@
       "city": "仙台市青葉区",
       "opening_date": "2026-12-15",
       "category": "洋食"
-    },
-    {
-      "name": "神戸コロッケ 桜新町駅店",
-      "prefecture": "東京都",
-      "city": "世田谷区",
-      "opening_date": "2026-12-15",
-      "category": "コロッケ・惣菜専門店"
     },
     {
       "name": "Max Mara 75 Years: The Art of Making（岩田屋本店 POP UP STORE）",
@@ -19541,6 +19548,13 @@
       "category": "洋食レストラン"
     },
     {
+      "name": "劇安ワンダーランド ココトク！まえばし赤城モール店",
+      "prefecture": "群馬県",
+      "city": "前橋市",
+      "opening_date": "2026-12-17",
+      "category": "ディスカウントスーパー"
+    },
+    {
       "name": "炭火焼鳥 銀座惣菜店 イオンモール千葉ニュータウン店",
       "prefecture": "千葉県",
       "city": "印西市",
@@ -19555,11 +19569,11 @@
       "category": "焼鳥・居酒屋"
     },
     {
-      "name": "劇安ワンダーランド ココトク！まえばし赤城モール店",
-      "prefecture": "群馬県",
-      "city": "前橋市",
-      "opening_date": "2026-12-17",
-      "category": "ディスカウントスーパー"
+      "name": "ANELLA CAFE 出雲斐川店",
+      "prefecture": "島根県",
+      "city": "出雲市",
+      "opening_date": "2026-12-18",
+      "category": "保護犬猫カフェ・福祉複合施設"
     },
     {
       "name": "Celule（鳥栖プレミアム・アウトレット）",
@@ -19672,13 +19686,6 @@
       "city": "大田区",
       "opening_date": "2026-12-18",
       "category": "ラーメン店（業態転換・リニューアル）"
-    },
-    {
-      "name": "ANELLA CAFE 出雲斐川店",
-      "prefecture": "島根県",
-      "city": "出雲市",
-      "opening_date": "2026-12-18",
-      "category": "保護犬猫カフェ・福祉複合施設"
     },
     {
       "name": "BEYBLADE X POP UP SHOP mini in アニメイト（アニメイト岐阜）",
@@ -19798,6 +19805,13 @@
       "city": "京都市中京区",
       "opening_date": "2026-12-21",
       "category": "ファストフード"
+    },
+    {
+      "name": "冷麺 to カルビ",
+      "prefecture": "京都府",
+      "city": "京都市",
+      "opening_date": "2026-12-21",
+      "category": "韓国料理店（冷麺・カルビ）"
     },
     {
       "name": "冷麺toカルビ（京都・木屋町）",
