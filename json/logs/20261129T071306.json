@@ -1,0 +1,135 @@
+{
+  "run_at": "2026-11-29T07:13:06+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "status": "updated",
+  "target": "json/latest.json",
+  "before": {
+    "item_count": 2930,
+    "blob_sha": "88f085619033bea1c4fe4824b7d8a694be4e3b7b",
+    "updatetime": "2026-11-29T05:11:07+09:00"
+  },
+  "changes": {
+    "added": 1,
+    "corrected": 0,
+    "deleted": 0,
+    "after_item_count": 2931,
+    "added_items": [
+      {
+        "name": "TXまるしぇ",
+        "prefecture": "東京都",
+        "city": "千代田区",
+        "opening_date": "2026-12-16",
+        "category": "沿線セレクトショップ"
+      }
+    ],
+    "existing_records_preserved": true
+  },
+  "source_checks": [
+    {
+      "source": "首都圏新都市鉄道株式会社 公式発表「TXまるしぇ」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000077.000179531.html",
+      "published": "2026-11-16",
+      "opening_date": "2026-12-16",
+      "location": "東京都千代田区神田佐久間町1-6-5 AKIBA TOLIM 1階",
+      "result": "運営する鉄道会社の公式発表で店舗名、グランドオープン日、所在地を確認。12月15日はプレオープン、12月16日をグランドオープン日として追加。"
+    },
+    {
+      "source": "ローソン公式 全国・地域別新店情報",
+      "urls": [
+        "https://www.lawson.co.jp/newstore/index.html",
+        "https://www.lawson.co.jp/newstore/hokkaidou.html",
+        "https://www.lawson.co.jp/newstore/touhoku.html",
+        "https://www.lawson.co.jp/newstore/kantou.html",
+        "https://www.lawson.co.jp/newstore/chubu.html",
+        "https://www.lawson.co.jp/newstore/kinki.html",
+        "https://www.lawson.co.jp/newstore/chugokushikoku.html",
+        "https://www.lawson.co.jp/newstore/kyushu.html"
+      ],
+      "checked": "2026-11-29",
+      "result": "12月1日〜11日掲載の店舗を照合。確認した店舗は既存登録済み。パークタワー川口本町も同名・同日登録済みのため重複追加なし。"
+    },
+    {
+      "source": "株式会社セカンドリテイリング 2026年12月新規出店公式発表",
+      "url": "https://prtimes.jp/a/?c=141539&f=d141539-276-72c5394a9b2a3cdec5c2b2f14d6d58ae.pdf&r=276",
+      "published": "2026-11-27",
+      "result": "国内12店舗の新規出店情報を照合。すべて既存JSONに登録済み。海外台湾1店舗は日本対象外のため対象外。"
+    },
+    {
+      "source": "株式会社PAPABUBBLE 公式発表「PAPABUBBLE 大丸梅田店」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000602.000018984.html",
+      "published": "2026-11-24",
+      "opening_date": "2026-12-01",
+      "result": "店舗名、開店日、大阪市北区の所在地を確認。既存登録済み。"
+    },
+    {
+      "source": "株式会社JR東日本クロスステーション 公式発表「＆found」",
+      "url": "https://prtimes.jp/main/html/rd/p/000001291.000082978.html",
+      "published": "2026-11-18",
+      "opening_date": "2026-12-15",
+      "result": "グランスタ東京の常設店として開店日を確認。既存登録済み。"
+    },
+    {
+      "source": "株式会社KONA'S 公式発表「コナズ珈琲 福島駅店」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000063.000123082.html",
+      "published": "2026-11-24",
+      "opening_date": "2026-12-03",
+      "result": "店舗名、開店日、福島市の所在地を確認。既存登録済み。"
+    },
+    {
+      "source": "株式会社スープストックトーキョー 公式発表「秋野テーブル」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000159.000062610.html",
+      "published": "2026-11-06",
+      "opening_date": "2026-12-01",
+      "result": "渋谷ストリーム内の新業態店の開業日を確認。既存登録済み。"
+    },
+    {
+      "source": "株式会社パルコ 仙台PARCO2「パルイチ」公式発表",
+      "url": "https://prtimes.jp/main/html/rd/p/000004155.000003639.html",
+      "published": "2026-11-05",
+      "result": "ゴンチャ・田中そば店（12月3日）、韓美膳（12月10日）の開店日を照合。すべて既存登録済み。"
+    },
+    {
+      "source": "株式会社ニトリ 公式発表「ニトリ いわき店」",
+      "url": "https://www.nitorihd.co.jp/news/items/bea5ae053d9150a04abea9361b21f0a0.pdf",
+      "published": "2026-11-24",
+      "opening_date": "2026-11-27",
+      "result": "既存登録済み。発表本文冒頭に福島市とする記載がある一方、店舗概要は「いわき店」といわき市住所を示すため、既存レコードは訂正せず保持。"
+    }
+  ],
+  "quality": {
+    "json_parse": true,
+    "item_count": 2931,
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_records": 0,
+    "date_sorted": true,
+    "added_item_present": true,
+    "existing_records_preserved": true
+  },
+  "errors": [],
+  "unresolved": [
+    "ニトリ いわき店の公式PDF本文冒頭と店舗概要で市名表記が一致しない。既存登録は維持し、今回訂正なし。"
+  ],
+  "persistence": {
+    "latest_json_modified": true,
+    "latest_json_blob_sha_before": "88f085619033bea1c4fe4824b7d8a694be4e3b7b",
+    "latest_json_blob_sha_after": "56fc8b1b9845de7b4daf88299c689be6c5116f7d",
+    "latest_json_commit_sha": "32fbfdc8ce088b6882db9c7b66135990f8a4fb8e",
+    "latest_json_verified_by_refetch": true,
+    "log_saved": false,
+    "log_path": "json/logs/20261129T071306.json",
+    "log_verified_by_refetch": false
+  },
+  "automation_state_at_check": {
+    "automation_id": "6a9128a9e16c8191aab8712f0b016bd7",
+    "is_enabled": true,
+    "schedule": "HOURLY;BYMINUTE=15",
+    "timezone": "Asia/Tokyo",
+    "next_run_time_reported": "2026-11-29T07:15:00+09:00",
+    "last_run_recorded_status": "in_progress",
+    "last_run_completed_at": null,
+    "state_check": "peek succeeded before this run; automation remains enabled; previous run record was still in_progress and is not proof of current worker liveness"
+  }
+}
