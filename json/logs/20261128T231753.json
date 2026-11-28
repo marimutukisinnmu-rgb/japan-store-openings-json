@@ -98,9 +98,11 @@
     "latest_json_modified": false,
     "latest_json_blob_sha": "f3ca01801cf3a497b7a2058d634e06ff1d27ef47",
     "latest_json_refetched": true,
-    "log_saved": false,
+    "log_saved": true,
     "log_path": "json/logs/20261128T231753.json",
-    "log_verified_by_refetch": false
+    "log_verified_by_refetch": true,
+    "log_blob_sha_after_create": "a2ec8235c84e2b5c359c21bf6337667e60302a0f",
+    "log_create_commit_sha": "f6e60dd1a4e4e6c553353c3fe50588ee57edaa14"
   },
   "automation_state_at_check": {
     "automation_id": "6a9128a9e16c8191aab8712f0b016bd7",
