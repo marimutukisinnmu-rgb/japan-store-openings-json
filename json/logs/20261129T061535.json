@@ -73,6 +73,13 @@
       "published": "2026-11-20",
       "checked": "2026-11-29",
       "result": "サブウェイ イオンモール伊達店（2026-11-27、福島県伊達市）を確認。既存登録済み。"
+    },
+    {
+      "source": "三井不動産公式ニュースリリース 三井アウトレットパーク 福岡マリノア",
+      "url": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1029/",
+      "published": "2026-10-29",
+      "checked": "2026-11-29",
+      "result": "2027年4月開業予定と41店舗の先行発表を確認。施設の具体的な開業日は未発表のため追加保留。"
     }
   ],
   "quality": {
@@ -88,7 +95,8 @@
     "なんぽろジンギスカン大麻店（北海道江別市）：地域メディアは2026-11-28開店と報道。運営元の公式サイト・告知で当該支店の開店日を確認できず、追加保留。",
     "ウミトソラ碧（山形県天童市）：地域メディアは2026-12-04開店と報道。運営元の一次情報を確認できず、追加保留。",
     "中華そば 四つ葉（埼玉県川越市）：地域メディアは2026-12-28の業態転換開店と報道。運営元の一次情報を確認できず、追加保留。",
-    "ナムコ（LUCUA SOUTH）：施設公式発表は「12月上旬予定」のみで具体的な日付が未確定のため、日付必須のJSONには追加保留。"
+    "ナムコ（LUCUA SOUTH）：施設公式発表は「12月上旬予定」のみで具体的な日付が未確定のため、日付必須のJSONには追加保留。",
+    "三井アウトレットパーク 福岡マリノア：三井不動産公式発表で2027年4月開業と41店舗の先行発表を確認したが、施設の具体的な開業日が未発表のため、日付必須のJSONには追加保留。"
   ],
   "errors": [],
   "persistence": {
@@ -98,16 +106,16 @@
     "latest_json_refetched": true,
     "log_saved": true,
     "log_path": "json/logs/20261129T061535.json",
-    "log_verified_by_refetch": false
+    "log_verified_by_refetch": true
   },
   "automation_state_at_check": {
-    "automation_id": "6a9128a9e16c819190c0bc537a882389",
+    "automation_id": "6a9128a9e16c8191aab8712f0b016bd7",
     "is_enabled": true,
     "timezone": "Asia/Tokyo",
     "schedule": "HOURLY;BYMINUTE=15",
     "next_run_time_reported": "2026-11-29T06:15:00+09:00",
     "last_run_recorded_status": "in_progress",
     "last_run_completed_at": null,
-    "state_check": "task remains enabled; current scheduled run is recorded as in_progress and no completion timestamp is available yet"
+    "state_check": "task remains enabled; configured hourly at minute 15. The reported next_run_time is the current 06:15 slot while this scheduled run is in progress; no future occurrence or completion timestamp was exposed at check time."
   }
 }
