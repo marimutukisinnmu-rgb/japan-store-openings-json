@@ -1,0 +1,216 @@
+{
+  "run_at": "2026-11-29T00:19:02+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "status": "updated",
+  "target": "json/latest.json",
+  "before": {
+    "item_count": 2915,
+    "updatetime": "2026-11-28T22:13:30+09:00",
+    "blob_sha": "f3ca01801cf3a497b7a2058d634e06ff1d27ef47"
+  },
+  "changes": {
+    "added": 7,
+    "corrected": 1,
+    "deleted": 0,
+    "after_item_count": 2922,
+    "added_items": [
+      {
+        "name": "スケッチャーズ イオンモール伊達店",
+        "prefecture": "福島県",
+        "city": "伊達市",
+        "opening_date": "2026-11-27",
+        "category": "シューズ専門店"
+      },
+      {
+        "name": "バンダイナムコ Cross Spot TSUTAYA桑野店",
+        "prefecture": "福島県",
+        "city": "郡山市",
+        "opening_date": "2026-11-27",
+        "category": "キャラクターグッズ販売コーナー"
+      },
+      {
+        "name": "スペラボ 福岡南高木町店",
+        "prefecture": "福岡県",
+        "city": "福岡市南区",
+        "opening_date": "2026-12-01",
+        "category": "トランクルーム・レンタル収納"
+      },
+      {
+        "name": "ワンルーク 横浜都筑区仲町台店",
+        "prefecture": "神奈川県",
+        "city": "横浜市都筑区",
+        "opening_date": "2026-12-04",
+        "category": "ペットホテル"
+      },
+      {
+        "name": "ほけんの窓口 アリオ川口店",
+        "prefecture": "埼玉県",
+        "city": "川口市",
+        "opening_date": "2026-12-04",
+        "category": "保険相談窓口"
+      },
+      {
+        "name": "ブラリバ 浦和店",
+        "prefecture": "埼玉県",
+        "city": "さいたま市浦和区",
+        "opening_date": "2026-12-04",
+        "category": "ブランド品買取専門店"
+      },
+      {
+        "name": "BYD AUTO 調布",
+        "prefecture": "東京都",
+        "city": "調布市",
+        "opening_date": "2026-12-12",
+        "category": "EV正規ディーラー・ショールーム"
+      }
+    ],
+    "corrected_items": [
+      {
+        "name": "ワッツウィズ 岩田ニューライフフジ店",
+        "from": "2026-11-29",
+        "to": "2026-11-28"
+      }
+    ],
+    "existing_records_preserved": true
+  },
+  "source_checks": [
+    {
+      "source": "SKECHERS JAPAN G.K. 公式プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000076.000074058.html",
+      "published": "2026-11-27",
+      "opening_date": "2026-11-27",
+      "result": "スケッチャーズ イオンモール伊達店の店舗名・開店日・福島県伊達市の所在地を確認し追加。"
+    },
+    {
+      "source": "株式会社バンダイナムコエクスペリエンス 公式プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000551.000159118.html",
+      "published": "2026-11-24",
+      "opening_date": "2026-11-27",
+      "result": "バンダイナムコ Cross Spot TSUTAYA桑野店の開店日・福島県郡山市下亀田16-16を確認し追加。"
+    },
+    {
+      "source": "株式会社UKCorporation 公式プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000890.000062166.html",
+      "published": "2026-11-28",
+      "opening_date": "2026-12-01",
+      "result": "スペラボ 福岡南高木町店の開店日・福岡県福岡市南区高木2-23-5を確認し追加。"
+    },
+    {
+      "source": "日本ペットホテル協会株式会社 公式プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000068.000142773.html",
+      "published": "2026-11-27",
+      "opening_date": "2026-12-04",
+      "result": "ワンルーク 横浜都筑区仲町台店の開設日・神奈川県横浜市都筑区仲町台を確認し追加。"
+    },
+    {
+      "source": "BYD JAPAN 株式会社 公式プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000259.000043078.html",
+      "published": "2026-11-27",
+      "opening_date": "2026-12-12",
+      "result": "BYD AUTO 調布のグランドオープン日・東京都調布市を確認し追加。"
+    },
+    {
+      "source": "ほけんの窓口グループ株式会社 公式発表",
+      "url": "https://www.hokennomadoguchi.co.jp/press/20261127.html",
+      "published": "2026-11-27",
+      "opening_date": "2026-12-04",
+      "result": "ほけんの窓口 アリオ川口店の開店日・埼玉県川口市並木元町1-79を確認し追加。"
+    },
+    {
+      "source": "株式会社STAYGOLD 公式プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000074.000128181.html",
+      "published": "2026-11-27",
+      "opening_date": "2026-12-04",
+      "result": "ブラリバ浦和店の開店日・埼玉県さいたま市浦和区高砂1-10-1を確認し追加。"
+    },
+    {
+      "source": "株式会社ワッツ 公式プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000444.000084599.html",
+      "published": "2026-11-28",
+      "opening_date": "2026-11-28",
+      "result": "ワッツウィズ 岩田ニューライフフジ店の開店日を2026-11-28と確認。既存レコードの2026-11-29を訂正。"
+    },
+    {
+      "source": "株式会社東急ストア 公式プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000095.000081528.html",
+      "published": "2026-11-27",
+      "opening_date": "2026-12-04",
+      "result": "東急ストア菊名店を確認。既存JSONの「東急ストア菊名店（エトモ菊名・リニューアル再開）」として登録済み。"
+    },
+    {
+      "source": "株式会社GrandFusion 公式プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000014.000152382.html",
+      "published": "2026-11-27",
+      "opening_date": "2026-12-21",
+      "result": "monet 本通り院を確認。既存JSONに登録済み。"
+    },
+    {
+      "source": "株式会社ルルアーク 公式発表（ValuePress）",
+      "url": "https://www.value-press.com/pressrelease/385072",
+      "published": "2026-11-27",
+      "opening_date": "2026-12-04",
+      "result": "ガチャガチャの森 イオンタウン菰野店を確認。既存JSONに登録済み。"
+    },
+    {
+      "source": "株式会社セカンドリテイリング 公式プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000276.000141539.html",
+      "published": "2026-11-27",
+      "result": "2026年12月の国内12店舗分を表画像で確認。対象店舗はすべて既存JSONに登録済み。海外台湾店は全国データ対象外。"
+    },
+    {
+      "source": "フィットイージー株式会社 公式プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000001128.000099487.html",
+      "published": "2026-11-28",
+      "opening_date": "2026-11-28",
+      "result": "FIT-EASY トナリエ久里浜店の11月28日プレオープンと12月8日グランドオープンを確認。既存JSONに登録済み。"
+    },
+    {
+      "source": "株式会社ムーンスター 公式プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000368.000010541.html",
+      "published": "2026-11-27",
+      "opening_date": "2026-12-04",
+      "result": "MOONSTAR 三井アウトレットパーク木更津の期間限定出店を確認。既存JSONに登録済み。"
+    },
+    {
+      "source": "株式会社アミノ／SRSホールディングス 公式プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000001083.000122416.html",
+      "published": "2026-11-27",
+      "opening_date": "2026-12-04",
+      "result": "うまい鮨勘 ゆとろぎ高崎店を確認。既存JSONに登録済み。"
+    }
+  ],
+  "quality": {
+    "json_parse": true,
+    "item_count": 2922,
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_records": 0,
+    "date_sorted": true,
+    "added_items_present": true,
+    "existing_records_preserved": true
+  },
+  "errors": [],
+  "unresolved": [
+    "玉子焼・お出汁ひまわり アルプラザ宇治東店は、公式発表の見出しが2026-11-28、本文が2027-11-28となっているため、開店日を確定できず追加保留。",
+    "全国の全事業者を網羅した検索ではない。今回の確認範囲外の発表は未確認。"
+  ],
+  "persistence": {
+    "latest_json_modified": true,
+    "latest_json_blob_sha_before": "f3ca01801cf3a497b7a2058d634e06ff1d27ef47",
+    "latest_json_blob_sha_after": "2d0e9459c6e3641ba36bed254079387d58b8db17",
+    "latest_json_commit_sha": "b3384d79ea57fd3a458a640077fa2aefa3fc9032",
+    "latest_json_verified_by_refetch": true,
+    "log_saved": false,
+    "log_path": "json/logs/20261129T001902.json",
+    "log_verified_by_refetch": false
+  },
+  "automation_state_at_check": {
+    "automation_id": "6a9128a9e16c8191aab8712f0b016bd7",
+    "is_enabled": true,
+    "timezone": "Asia/Tokyo",
+    "schedule": "HOURLY;BYMINUTE=15",
+    "state_check": "peekで有効状態trueと毎時15分の設定を確認。今回の実行中の記録はin_progress。スケジュールは変更していない。"
+  }
+}
