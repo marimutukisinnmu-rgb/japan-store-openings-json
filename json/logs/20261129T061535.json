@@ -1,0 +1,113 @@
+{
+  "run_at": "2026-11-29T06:15:35+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "status": "no_change",
+  "target": "json/latest.json",
+  "before": {
+    "item_count": 2930,
+    "blob_sha": "88f085619033bea1c4fe4824b7d8a694be4e3b7b",
+    "updatetime": "2026-11-29T05:11:07+09:00"
+  },
+  "changes": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0,
+    "after_item_count": 2930,
+    "reason": "新たに確認した日付・店舗名が確定した候補はすべて既存JSONに登録済み。未確定候補は保留。",
+    "existing_records_preserved": true
+  },
+  "source_checks": [
+    {
+      "source": "ローソン公式 新店情報",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "checked": "2026-11-29",
+      "result": "2026-12-10/11掲載の新店（和泉府中駅西、敷津西一丁目、姫路北条一丁目、かざぐるま with LAWSON、台東清川二丁目、岐阜鏡島南二丁目、松山辻町、長崎新大工町）を照合。すべて既存登録済み。"
+    },
+    {
+      "source": "JR西日本SC開発株式会社 LUCUA SOUTH公式プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000247.000014414.html",
+      "published": "2026-09-30",
+      "checked": "2026-11-29",
+      "result": "11月24日開業の28ブランドと12月開業予定4ブランドを照合。日付が明示されたTAMASHII NATIONS STORE OSAKA（12/2）、THE★JOJO WORLD OSAKA（12/4）、SQUARE ENIX NEXUS（12/23）は登録済み。ナムコは「12月上旬予定」のみで日付が特定できず追加保留。"
+    },
+    {
+      "source": "JR東日本東北総合サービス株式会社 福島ピボット公式発表",
+      "url": "https://prtimes.jp/main/html/rd/p/000000310.000146951.html",
+      "published": "2026-11-24",
+      "checked": "2026-11-29",
+      "result": "コナズ珈琲（12/3）、GOZZO Fukushima、七宝麻辣湯、福島餃子 神楽、凍天処 木乃幡、買取店わかば（各12/11）を照合。すべて既存登録済み。"
+    },
+    {
+      "source": "イオンモール株式会社 ふくしまひらいビル公式発表",
+      "url": "https://kyodonewsprwire.jp/release/202611119913",
+      "published": "2026-11-12",
+      "checked": "2026-11-29",
+      "result": "施設および庵ど、バイセル、La pirates、ロレインアイ、Introduce A to Bの登録を照合。既存登録済み。"
+    },
+    {
+      "source": "株式会社コズミックホールディングス配信 とんかつ田なか屋 赤坂の発表",
+      "url": "https://prtimes.jp/main/html/rd/p/000000063.000033002.html",
+      "published": "2026-11-28",
+      "checked": "2026-11-29",
+      "result": "2026-11-28開店、東京都港区赤坂6-13-11 KDXレジデンス赤坂1Fを確認。既存登録済み。"
+    },
+    {
+      "source": "富澤商店公式 山形屋店案内",
+      "url": "https://tomiz.mom/information/detail/2771",
+      "published": "2026-11-12",
+      "checked": "2026-11-29",
+      "result": "2026-11-28開店、鹿児島県鹿児島市金生町3-1を確認。既存登録済み。"
+    },
+    {
+      "source": "サイプレス・ホールディングス株式会社 築地食堂 源ちゃん公式発表",
+      "url": "https://prtimes.jp/main/html/rd/p/000000016.000182170.html",
+      "published": "2026-10-20",
+      "checked": "2026-11-29",
+      "result": "築地食堂 源ちゃん イオンモール伊達店（2026-11-27、福島県伊達市）を確認。既存登録済み。"
+    },
+    {
+      "source": "ワタミ株式会社 サブウェイ公式発表",
+      "url": "https://prtimes.jp/main/html/rd/p/000001986.000009215.html",
+      "published": "2026-11-20",
+      "checked": "2026-11-29",
+      "result": "サブウェイ イオンモール伊達店（2026-11-27、福島県伊達市）を確認。既存登録済み。"
+    }
+  ],
+  "quality": {
+    "json_parse": true,
+    "item_count": 2930,
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_records": 0,
+    "date_sorted": true,
+    "existing_records_preserved": true
+  },
+  "unresolved": [
+    "なんぽろジンギスカン大麻店（北海道江別市）：地域メディアは2026-11-28開店と報道。運営元の公式サイト・告知で当該支店の開店日を確認できず、追加保留。",
+    "ウミトソラ碧（山形県天童市）：地域メディアは2026-12-04開店と報道。運営元の一次情報を確認できず、追加保留。",
+    "中華そば 四つ葉（埼玉県川越市）：地域メディアは2026-12-28の業態転換開店と報道。運営元の一次情報を確認できず、追加保留。",
+    "ナムコ（LUCUA SOUTH）：施設公式発表は「12月上旬予定」のみで具体的な日付が未確定のため、日付必須のJSONには追加保留。"
+  ],
+  "errors": [],
+  "persistence": {
+    "latest_json_modified": false,
+    "latest_json_blob_sha_before": "88f085619033bea1c4fe4824b7d8a694be4e3b7b",
+    "latest_json_blob_sha_after": "88f085619033bea1c4fe4824b7d8a694be4e3b7b",
+    "latest_json_refetched": true,
+    "log_saved": true,
+    "log_path": "json/logs/20261129T061535.json",
+    "log_verified_by_refetch": false
+  },
+  "automation_state_at_check": {
+    "automation_id": "6a9128a9e16c819190c0bc537a882389",
+    "is_enabled": true,
+    "timezone": "Asia/Tokyo",
+    "schedule": "HOURLY;BYMINUTE=15",
+    "next_run_time_reported": "2026-11-29T06:15:00+09:00",
+    "last_run_recorded_status": "in_progress",
+    "last_run_completed_at": null,
+    "state_check": "task remains enabled; current scheduled run is recorded as in_progress and no completion timestamp is available yet"
+  }
+}
