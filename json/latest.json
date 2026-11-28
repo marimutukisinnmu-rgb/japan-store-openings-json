@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-11-28T22:13:30+09:00",
+  "updatetime": "2026-11-29T00:19:02+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -15432,6 +15432,20 @@
       "category": "シューズ・アパレル"
     },
     {
+      "name": "スケッチャーズ イオンモール伊達店",
+      "prefecture": "福島県",
+      "city": "伊達市",
+      "opening_date": "2026-11-27",
+      "category": "シューズ専門店"
+    },
+    {
+      "name": "バンダイナムコ Cross Spot TSUTAYA桑野店",
+      "prefecture": "福島県",
+      "city": "郡山市",
+      "opening_date": "2026-11-27",
+      "category": "キャラクターグッズ販売コーナー"
+    },
+    {
       "name": "『とある暗部の少女共棲』POP UP SHOP（新宿マルイ アネックス）",
       "prefecture": "東京都",
       "city": "新宿区",
@@ -16048,6 +16062,13 @@
       "category": "完全予約制スイーツカフェ"
     },
     {
+      "name": "ワッツウィズ 岩田ニューライフフジ店",
+      "prefecture": "愛知県",
+      "city": "豊橋市",
+      "opening_date": "2026-11-28",
+      "category": "100円ショップ"
+    },
+    {
       "name": "PAÑPURI WELLNESS SUITE",
       "prefecture": "東京都",
       "city": "港区",
@@ -16067,13 +16088,6 @@
       "city": "広島市西区",
       "opening_date": "2026-11-29",
       "category": "中華レストラン"
-    },
-    {
-      "name": "ワッツウィズ 岩田ニューライフフジ店",
-      "prefecture": "愛知県",
-      "city": "豊橋市",
-      "opening_date": "2026-11-29",
-      "category": "100円ショップ"
     },
     {
       "name": "京都北白川 ラーメン魁力屋 相模原中央店（リニューアル）",
@@ -16779,6 +16793,13 @@
       "name": "スペラボ 佐世保松川町店",
       "prefecture": "長崎県",
       "city": "佐世保市",
+      "opening_date": "2026-12-01",
+      "category": "トランクルーム・レンタル収納"
+    },
+    {
+      "name": "スペラボ 福岡南高木町店",
+      "prefecture": "福岡県",
+      "city": "福岡市南区",
       "opening_date": "2026-12-01",
       "category": "トランクルーム・レンタル収納"
     },
@@ -17761,6 +17782,27 @@
       "city": "福井市",
       "opening_date": "2026-12-04",
       "category": "300円ショップ・雑貨"
+    },
+    {
+      "name": "ワンルーク 横浜都筑区仲町台店",
+      "prefecture": "神奈川県",
+      "city": "横浜市都筑区",
+      "opening_date": "2026-12-04",
+      "category": "ペットホテル"
+    },
+    {
+      "name": "ほけんの窓口 アリオ川口店",
+      "prefecture": "埼玉県",
+      "city": "川口市",
+      "opening_date": "2026-12-04",
+      "category": "保険相談窓口"
+    },
+    {
+      "name": "ブラリバ 浦和店",
+      "prefecture": "埼玉県",
+      "city": "さいたま市浦和区",
+      "opening_date": "2026-12-04",
+      "category": "ブランド品買取専門店"
     },
     {
       "name": "ANTHOM POP UP STORE（新風館）",
@@ -19217,6 +19259,13 @@
       "city": "大阪市北区",
       "opening_date": "2026-12-12",
       "category": "スーパーマーケット"
+    },
+    {
+      "name": "BYD AUTO 調布",
+      "prefecture": "東京都",
+      "city": "調布市",
+      "opening_date": "2026-12-12",
+      "category": "EV正規ディーラー・ショールーム"
     },
     {
       "name": "バーミヤン BiVi仙台駅東口店",
