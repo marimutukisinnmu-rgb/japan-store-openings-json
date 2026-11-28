@@ -199,9 +199,7 @@
     "latest_json_verified_by_refetch": true,
     "log_saved": true,
     "log_path": "json/logs/20261129T081522.json",
-    "log_verified_by_refetch": true,
-    "log_commit_sha": "63c4032a0e3d05aa5362f62d49a2e7e8b0c73d92",
-    "log_blob_sha": "10995f44552eb74176a3930edf258c5b54ea8b99"
+    "log_verified_by_refetch": true
   },
   "automation_state_at_check": {
     "automation_id": "6a9128a9e16c8191aab8712f0b016bd7",
