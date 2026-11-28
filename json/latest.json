@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-11-28T21:20:03+09:00",
+  "updatetime": "2026-11-28T22:13:30+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -16039,6 +16039,13 @@
       "city": "旭川市",
       "opening_date": "2026-11-28",
       "category": "ボクシングフィットネスジム"
+    },
+    {
+      "name": "LE FLEUR TOKYO",
+      "prefecture": "東京都",
+      "city": "目黒区",
+      "opening_date": "2026-11-28",
+      "category": "完全予約制スイーツカフェ"
     },
     {
       "name": "PAÑPURI WELLNESS SUITE",
