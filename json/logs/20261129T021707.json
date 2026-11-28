@@ -1,0 +1,143 @@
+{
+  "run_at": "2026-11-29T02:17:07+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "status": "updated",
+  "target": "json/latest.json",
+  "before": {
+    "item_count": 2923,
+    "blob_sha": "f544642d6a1de9353a430e860af07fb47faa7f23",
+    "updatetime": "2026-11-29T01:13:12+09:00"
+  },
+  "changes": {
+    "added": 2,
+    "corrected": 0,
+    "deleted": 0,
+    "after_item_count": 2925,
+    "added_items": [
+      {
+        "name": "Patisserie L'art 桜新町駅店",
+        "prefecture": "東京都",
+        "city": "世田谷区",
+        "opening_date": "2026-12-09",
+        "category": "洋菓子店"
+      },
+      {
+        "name": "神戸コロッケ 桜新町駅店",
+        "prefecture": "東京都",
+        "city": "世田谷区",
+        "opening_date": "2026-12-15",
+        "category": "コロッケ・惣菜専門店"
+      }
+    ],
+    "existing_records_preserved": true
+  },
+  "source_checks": [
+    {
+      "source": "東急株式会社「桜新町駅リニューアル工事が竣工し、12月9日から店舗が順次開業」",
+      "url": "https://prtimes.jp/main/html/rd/p/000001409.000010686.html",
+      "published": "2026-11-11",
+      "verified_details": [
+        "Patisserie L'art：2026-12-09開業予定、東京都世田谷区桜新町2-8の桜新町駅構内",
+        "神戸コロッケ：2026-12-15開業予定、同じ桜新町駅構内",
+        "THE STAND BY KOBEYA：2026-12-10開業予定、既存登録済み"
+      ],
+      "result": "新規2店舗を追加。既存登録済みの1店舗は重複追加なし。"
+    },
+    {
+      "source": "株式会社パルコ「仙台PARCO2/1Fレストランフロア パルイチ NEW&RENEWAL」",
+      "url": "https://prtimes.jp/main/html/rd/p/000004155.000003639.html",
+      "published": "2026-11-05",
+      "verified_details": [
+        "中華そば専門 田中そば店：2026-12-03、既存登録済み",
+        "ゴンチャ：2026-12-03、既存登録済み",
+        "韓美膳：2026-12-10、既存登録済み",
+        "2027-01-28の3店舗も既存登録済み"
+      ],
+      "result": "照合のみ。新規追加なし。"
+    },
+    {
+      "source": "ローソン公式 全国の新店情報",
+      "url": "https://www.lawson.co.jp/newstore/",
+      "checked": "2026-11-29",
+      "result": "掲載中の2026年12月11日までの新店情報を照合。確認した店舗は既存登録済み。"
+    },
+    {
+      "source": "日本KFC公式 12月の新店情報",
+      "url": "https://japan.kfc.co.jp/news_release/8200",
+      "checked": "2026-11-29",
+      "result": "12月の11店舗を照合。既存登録済み。"
+    },
+    {
+      "source": "株式会社うちだ屋公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000007.000178931.html",
+      "published": "2026-11-12",
+      "result": "うちだ屋 新宮店（2026-12-15）は既存登録済み。"
+    },
+    {
+      "source": "株式会社コシダカ公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000122.000178734.html",
+      "published": "2026-11-27",
+      "result": "カラオケまねきねこ 鳥取安長店（2026-12-03）は既存登録済み。"
+    },
+    {
+      "source": "株式会社スープストックトーキョー公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000159.000062610.html",
+      "published": "2026-11-06",
+      "result": "秋野テーブル（2026-12-01）は既存登録済み。"
+    },
+    {
+      "source": "株式会社POP MART JAPAN公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000043.000062707.html",
+      "published": "2026-10-30",
+      "result": "POP MART LUCUA SOUTH店（2026-11-24）は既存登録済み。"
+    },
+    {
+      "source": "キルフェボン公式発表",
+      "url": "https://www.quil-fait-bon.com/blogs/news/shinjuku-open-2026",
+      "published": "2026-10-01",
+      "result": "キル フェ ボン新宿（2026-11-28）は既存登録済み。"
+    },
+    {
+      "source": "株式会社トランジットホールディングス公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000498.000040062.html",
+      "published": "2026-10-21",
+      "result": "Guzman y Gomez 西新宿店（2026-11-28）は既存登録済み。"
+    }
+  ],
+  "quality": {
+    "json_parse": true,
+    "item_count": 2925,
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_records": 0,
+    "date_sorted": true,
+    "added_items_present": true,
+    "existing_records_preserved": true
+  },
+  "errors": [],
+  "unresolved": [
+    "タリーズコーヒー MORIOKA TSUTAYA店（2026-12-05との二次情報あり）：今回、運営会社または施設の一次情報を確認できなかったため追加保留。"
+  ],
+  "persistence": {
+    "latest_json_modified": true,
+    "latest_json_commit_sha": "9421ea6e11384088caa0296509f5fb71a0da113a",
+    "latest_json_blob_sha_before": "f544642d6a1de9353a430e860af07fb47faa7f23",
+    "latest_json_blob_sha_after": "19913540ebf7b8a38b4a64edd156e346d998feb1",
+    "latest_json_verified_by_refetch": true,
+    "log_saved": false,
+    "log_path": "json/logs/20261129T021707.json",
+    "log_verified_by_refetch": false
+  },
+  "automation_state_at_check": {
+    "automation_id": "6a9128a9e16c8191aab8712f0b016bd7",
+    "is_enabled": true,
+    "timezone": "Asia/Tokyo",
+    "schedule": "HOURLY;BYMINUTE=15",
+    "next_run_time_reported": "2026-11-29T02:15:00+09:00",
+    "last_run_recorded_status": "in_progress",
+    "last_run_completed_at": null,
+    "state_check": "peek succeeded; task remains enabled; next_run_time is earlier than current run time and last run remains in_progress"
+  }
+}
