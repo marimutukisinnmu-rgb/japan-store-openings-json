@@ -1,0 +1,141 @@
+{
+  "run_at": "2026-11-29T05:11:07+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "status": "updated",
+  "target": "json/latest.json",
+  "before": {
+    "item_count": 2927,
+    "blob_sha": "b36e49fd60781a58e01d38cd933eee51e4294ae2",
+    "updatetime": "2026-11-29T03:13:06+09:00"
+  },
+  "changes": {
+    "added": 3,
+    "corrected": 0,
+    "deleted": 0,
+    "after_item_count": 2930,
+    "added_items": [
+      {
+        "name": "とりいちず 難波千日前店",
+        "prefecture": "大阪府",
+        "city": "大阪市中央区",
+        "opening_date": "2026-11-27",
+        "category": "鶏料理・大衆居酒屋"
+      },
+      {
+        "name": "KENDRICKS BASED ON SHONAN",
+        "prefecture": "神奈川県",
+        "city": "藤沢市",
+        "opening_date": "2026-12-01",
+        "category": "ミックスマーケット（古着・ファッション・アクセサリー・雑貨・アート）"
+      },
+      {
+        "name": "OTAICHI!! POP!! WORLD!! イオンタウン野洲店",
+        "prefecture": "滋賀県",
+        "city": "野洲市",
+        "opening_date": "2026-12-05",
+        "category": "アミューズメント施設（クレーンゲーム・カプセルトイ）"
+      }
+    ],
+    "existing_records_preserved": true
+  },
+  "source_checks": [
+    {
+      "source": "株式会社FS.shake 公式発表「とりいちず 難波千日前店」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000265.000035671.html",
+      "published": "2026-11-24",
+      "opening_date": "2026-11-27",
+      "result": "運営会社の発表で店名・開店日・大阪府大阪市中央区難波千日前3-10を確認。既存未登録のため追加。"
+    },
+    {
+      "source": "Kanoa株式会社 公式発表「KENDRICKS BASED ON SHONAN」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000004.000189666.html",
+      "published": "2026-11-27",
+      "opening_date": "2026-12-01",
+      "result": "運営会社の発表でミックスマーケットの開業日・神奈川県藤沢市大庭5681-12を確認。既存未登録のため追加。"
+    },
+    {
+      "source": "OTAICHI!! POP!! WORLD!! 公式「イオンタウン野洲店」グランドオープンのお知らせ",
+      "url": "https://otaichi-pop-world.com/post-813/",
+      "published": "2026-11-28",
+      "opening_date": "2026-12-05",
+      "result": "運営ブランド公式ページで12月5日グランドオープンを確認。イオンタウン公式施設情報で滋賀県野洲市乙窪480-1を照合し、既存未登録のため追加。11月29日〜12月2日はプレオープンとして別扱い。"
+    },
+    {
+      "source": "株式会社UKCorporation 公式発表「スペラボ 佐世保松川町店」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000889.000062166.html",
+      "published": "2026-11-28",
+      "opening_date": "2026-12-01",
+      "result": "公式発表を確認。既存JSONの「スペラボ 佐世保松川町店」と一致するため重複追加なし。"
+    },
+    {
+      "source": "株式会社ケンエレファント 公式発表「KENELE STAND ルクア イーレ店」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000168.000166988.html",
+      "published": "2026-11-27",
+      "opening_date": "2026-12-01",
+      "result": "公式発表で開店日・施設内所在地を確認。既存JSONの「ケンエレスタンド（ルクア イーレ）」と一致するため重複追加なし。"
+    },
+    {
+      "source": "株式会社セカンドリテイリング 2026年12月新規出店発表",
+      "url": "https://prtimes.jp/main/html/rd/p/000000276.000141539.html",
+      "published": "2026-11-27",
+      "result": "添付店舗一覧を確認。国内12店舗は既存JSONに登録済み。台湾の1店舗は対象範囲外のため追加なし。"
+    },
+    {
+      "source": "ローソン公式 全国の新店情報",
+      "url": "https://www.lawson.co.jp/newstore/",
+      "checked": "2026-11-29",
+      "result": "公式一覧の50件を照合し、すべて既存JSONに一致する店舗レコードを確認。"
+    },
+    {
+      "source": "日本KFC公式 12月の新店情報",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "published": "2026-11-20",
+      "result": "12月の11店舗を照合し、すべて既存JSONに一致する店舗レコードを確認。"
+    },
+    {
+      "source": "GYRO HOLDINGS / BAKERIES LAB. 砂町銀座店",
+      "url": "https://prtimes.jp/main/html/rd/p/000001083.000005340.html",
+      "published": "2026-11-20",
+      "opening_date": "2026-11-21",
+      "result": "運営ブランドの発表を確認。既存登録済みのため追加なし。"
+    }
+  ],
+  "quality": {
+    "json_parse": true,
+    "item_count": 2930,
+    "missing_required_fields": 0,
+    "invalid_date_format": 0,
+    "exact_duplicate_records": 0,
+    "date_sorted": true,
+    "added_items_present": true,
+    "existing_records_preserved": true
+  },
+  "errors": [],
+  "unresolved": [
+    "ウミトソラ碧（山形県天童市）：地域メディアは2026-12-04開店と報道しているが、今回の確認では運営元または施設の一次情報を確認できず追加保留。",
+    "セレイエ藤沢：2026年12月オープンとの発表のみで具体的な開業日が未確認のため追加保留。",
+    "OTAICHI!! POP!! WORLD!! イオンタウン野洲店は公式発表のグランドオープン日2026-12-05を登録。11月29日〜12月2日のプレオープン日程はopening_dateには採用していない。"
+  ],
+  "persistence": {
+    "latest_json_modified": true,
+    "latest_json_blob_sha_before": "b36e49fd60781a58e01d38cd933eee51e4294ae2",
+    "latest_json_blob_sha_after": "88f085619033bea1c4fe4824b7d8a694be4e3b7b",
+    "latest_json_commit_sha": "c2362e81b2fdc6a2d47151ee1dda4b028e03d844",
+    "latest_json_verified_by_refetch": true,
+    "log_saved": false,
+    "log_path": "json/logs/20261129T051107.json",
+    "log_verified_by_refetch": false
+  },
+  "automation_state_at_check": {
+    "automation_id": "6a9128a9e16c8191aab8712f0b016bd7",
+    "is_enabled": true,
+    "timezone": "Asia/Tokyo",
+    "schedule": "HOURLY;BYMINUTE=15",
+    "next_run_time_reported": "2026-11-29T05:15:00+09:00",
+    "last_run_recorded_status": "in_progress",
+    "last_run_completed_at": null,
+    "state_check": "task remains enabled; current run is shown as in_progress during execution; schedule unchanged"
+  }
+}
