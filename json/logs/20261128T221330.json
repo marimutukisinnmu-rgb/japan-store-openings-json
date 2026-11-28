@@ -1,0 +1,121 @@
+{
+  "run_at": "2026-11-28T22:13:30+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "status": "updated",
+  "target": "json/latest.json",
+  "before": {
+    "item_count": 2913,
+    "blob_sha": "97b44b303f63ad33cb6df09baa66bb84bc2f7e47",
+    "updatetime": "2026-11-28T22:13:30+09:00"
+  },
+  "changes": {
+    "added": 2,
+    "corrected": 0,
+    "deleted": 0,
+    "after_item_count": 2915,
+    "added_items": [
+      {
+        "name": "LE FLEUR TOKYO",
+        "prefecture": "東京都",
+        "city": "目黒区",
+        "opening_date": "2026-11-28",
+        "category": "完全予約制スイーツカフェ"
+      },
+      {
+        "name": "HILLS BOWL 福岡久留米店",
+        "prefecture": "福岡県",
+        "city": "久留米市",
+        "opening_date": "2026-12-11",
+        "category": "アサイーボウル・サラダボウル専門店"
+      }
+    ],
+    "existing_records_preserved": true
+  },
+  "source_checks": [
+    {
+      "source": "株式会社and's 発表（PR TIMES）「LE FLEUR TOKYO」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000004.000195488.html",
+      "published": "2026-11-28T09:00:00+09:00",
+      "opening_date": "2026-11-28",
+      "address": "東京都目黒区三田1-2-1",
+      "result": "運営会社の発表本文で店名、11月28日開業、所在地を確認。未登録のため追加。"
+    },
+    {
+      "source": "Acai & Salad HILLS BOWL 発表（ValuePress配信の転載ページ）",
+      "url": "https://www.checker-s.com/release_384282_1.html",
+      "original_release_url": "https://www.value-press.com/pressrelease/384282",
+      "published": "2026-11-11T17:00:00+09:00",
+      "opening_date": "2026-12-11",
+      "address": "福岡県久留米市六ツ門町7-52",
+      "corroborating_official_url": "https://hillsbowl.jp/fukuoka/",
+      "result": "ブランド発表のプレスリリース本文で店名、正式決定した開業日、所在地を確認。公式店舗ページの検索インデックスにも同日・同住所が表示され、未登録のため追加。"
+    },
+    {
+      "source": "株式会社てふ 発表（PR TIMES）「てふ 横浜店」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000002.000192120.html",
+      "published": "2026-11-27T15:55:00+09:00",
+      "opening_date": "2026-11-28",
+      "address": "神奈川県横浜市中区海岸通1-1",
+      "result": "開店日・所在地を再確認。既存JSON登録済みのため追加なし。"
+    },
+    {
+      "source": "すかいらーくグループ公式 バーミヤン新店舗一覧",
+      "url": "https://store-info.skylark.co.jp/bamiyan/list/",
+      "result": "バーミヤン広島アルパーク店（2026-11-29）とBiVi仙台駅東口店（2026-12-13）を確認。いずれも既存JSON登録済み。"
+    },
+    {
+      "source": "ローソン公式 全国の新店情報",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "result": "公式一覧に掲載された今後の42店舗を既存JSONと照合。未登録候補なし。"
+    },
+    {
+      "source": "日本KFC公式 12月の新店情報",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "published": "2026-11-20",
+      "result": "12月の新店11店舗を既存JSONと照合。未登録候補なし。"
+    },
+    {
+      "source": "流山暮らしガイド「スイーツ ハナ」開店案内",
+      "url": "https://www.nagareyama.link/articles/sweets-hana-nishihatsuishi-opening-20261130",
+      "published": "2026-11-23",
+      "opening_date": "2026-11-30",
+      "result": "二次情報では開店日・住所が掲載され、公式プロフィールへの言及もあるが、今回直接確認できる運営元の一次情報を取得できなかったため追加保留。"
+    }
+  ],
+  "quality": {
+    "json_parse": true,
+    "item_count": 2915,
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_records": 0,
+    "date_sorted": true,
+    "added_items_present": true,
+    "existing_records_preserved": true
+  },
+  "errors": [
+    "HILLS BOWL公式店舗ページ https://hillsbowl.jp/fukuoka/ はWeb取得時に500リダイレクトエラー。ブランド発表のプレスリリース本文と公式ページの検索インデックスで日付・住所を照合したため追加は実施。"
+  ],
+  "unresolved": [
+    "スイーツ ハナ：2026-11-30開店予定という二次情報は確認したが、一次情報の直接確認ができず追加保留。"
+  ],
+  "persistence": {
+    "latest_json_modified": true,
+    "latest_json_blob_sha_before": "97b44b303f63ad33cb6df09baa66bb84bc2f7e47",
+    "latest_json_blob_sha_after": "f3ca01801cf3a497b7a2058d634e06ff1d27ef47",
+    "latest_json_commit_sha": "d432fe99313b3a63898930d74e17b39d87af9523",
+    "latest_json_verified_by_refetch": true,
+    "log_saved": "pending",
+    "log_path": "json/logs/20261128T221330.json",
+    "log_verified_by_refetch": false
+  },
+  "automation_state_at_check": {
+    "automation_id": "6a9128a9e16c8191aab8712f0b016bd7",
+    "is_enabled": true,
+    "timezone": "Asia/Tokyo",
+    "schedule": "HOURLY;BYMINUTE=15",
+    "next_run_time_reported": "2026-11-28T22:15:00+09:00",
+    "state_check": "peek succeeded; automation remains enabled and its hourly schedule is unchanged"
+  }
+}
