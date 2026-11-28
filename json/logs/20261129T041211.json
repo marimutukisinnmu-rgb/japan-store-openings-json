@@ -1,0 +1,183 @@
+{
+  "run_at": "2026-11-29T04:12:11+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "status": "no_change",
+  "target": "json/latest.json",
+  "before": {
+    "item_count": 2927,
+    "blob_sha": "b36e49fd60781a58e01d38cd933eee51e4294ae2",
+    "updatetime": "2026-11-29T03:13:06+09:00"
+  },
+  "changes": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0,
+    "already_present": 0,
+    "after_item_count": 2927,
+    "added_items": [],
+    "existing_records_preserved": true,
+    "reason": "今回確認した公式発表・公式新店一覧の候補は既存JSONに登録済み。新規・訂正を確実に立証できる未登録候補はなかったため、latest.jsonは変更しない。"
+  },
+  "source_checks": [
+    {
+      "source": "ローソン公式 全国の新店情報",
+      "url": "https://www.lawson.co.jp/newstore/",
+      "checked": "2026-11-29",
+      "result": "2026-12-01〜2026-12-11を中心に42候補を照合。全候補が既存JSONに登録済み。"
+    },
+    {
+      "source": "日本KFC公式「12月の新店情報（更新）」",
+      "url": "https://japan.kfc.co.jp/news_release/8200",
+      "published": "2026-11-20",
+      "checked": "2026-11-29",
+      "result": "2026年12月の11店舗を照合。全店舗が既存JSONに登録済み。"
+    },
+    {
+      "source": "株式会社セカンドリテイリング公式プレスリリース「2026年12月新規出店」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000276.000141539.html",
+      "published": "2026-11-27",
+      "checked": "2026-11-29",
+      "result": "掲載画像の国内12店舗（セカンドストリート、Luck Rack、カプセル楽局）を照合。全店舗が既存JSONに登録済み。台湾の海外店舗は日本国内データの対象外。"
+    },
+    {
+      "source": "PPIH公式「MEGAドン・キホーテ Olympic 洋光台店」",
+      "url": "https://ppih.co.jp/news/pdf/news261124_yokodai.pdf",
+      "published": "2026-11-24",
+      "checked": "2026-11-29",
+      "result": "2026-12-10開店、神奈川県横浜市磯子区の登録済みレコードを確認。"
+    },
+    {
+      "source": "PPIH公式「ロビン・フッド亀戸店・朝霞泉水店」",
+      "url": "https://ppih.co.jp/news/pdf/221120_news_RHkameido,RHasakasenzui.pdf",
+      "published": "2026-11-20",
+      "checked": "2026-11-29",
+      "result": "2026-12-08亀戸店、2026-12-15朝霞泉水店の両方が既存JSONに登録済み。"
+    },
+    {
+      "source": "PPIH公式「ロビン・フッド北新宿店」",
+      "url": "https://ppih.co.jp/news/pdf/news261116_rhkitashinjyuku.pdf",
+      "published": "2026-11-16",
+      "checked": "2026-11-29",
+      "result": "2026-12-01開店、東京都新宿区の登録済みレコードを確認。"
+    },
+    {
+      "source": "株式会社フレスタ公式「よりみちフレスタ」",
+      "url": "https://www.fresta.co.jp/info/32935",
+      "published": "2026-11-18",
+      "checked": "2026-11-29",
+      "opening_date": "2026-11-28",
+      "result": "広島県山県郡北広島町の店舗名・所在地・開店日が既存JSONに登録済み。"
+    },
+    {
+      "source": "株式会社アトレ公式「アトレ中野」開業案内",
+      "url": "https://prtimes.jp/main/html/rd/p/000000429.000070988.html",
+      "published": "2026-11-25",
+      "checked": "2026-11-29",
+      "opening_date": "2026-12-09",
+      "result": "施設本体および確認したテナントのレコードは既存JSONに登録済み。"
+    },
+    {
+      "source": "株式会社beagle公式プレスリリース「焼鶏 瞬 -shun-」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000035.000152766.html",
+      "published": "2026-11-25",
+      "checked": "2026-11-29",
+      "opening_date": "2026-12-01",
+      "result": "東京都港区の店舗名・開店日が既存JSONに登録済み。"
+    },
+    {
+      "source": "株式会社KISSUI GROUP公式プレスリリース「浅草もんじゃ ぜんや 浅草エキミセ」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000017.000186441.html",
+      "published": "2026-11-20",
+      "checked": "2026-11-29",
+      "opening_date": "2026-12-05",
+      "result": "東京都台東区の店舗名・開店日が既存JSONに登録済み。"
+    },
+    {
+      "source": "株式会社ゴンチャ ジャパン公式プレスリリース「ゴンチャ イオンモール船橋店」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000460.000048503.html",
+      "published": "2026-11-24",
+      "checked": "2026-11-29",
+      "opening_date": "2026-12-01",
+      "result": "千葉県船橋市の店舗名・開店日が既存JSONに登録済み。"
+    },
+    {
+      "source": "株式会社PAPABUBBLE公式プレスリリース「PAPABUBBLE 大丸梅田店」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000602.000018984.html",
+      "published": "2026-11-24",
+      "checked": "2026-11-29",
+      "opening_date": "2026-12-01",
+      "result": "大阪府大阪市北区の店舗は既存JSONに登録済み。表記揺れを含む類似レコードがあるため、今回は削除・統合しない。"
+    },
+    {
+      "source": "グレイス株式会社公式プレスリリース「wanna manna大阪梅田店」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000142.000036360.html",
+      "published": "2026-11-18",
+      "checked": "2026-11-29",
+      "opening_date": "2026-12-02",
+      "result": "大阪府大阪市北区の店舗名・開店日が既存JSONに登録済み。"
+    },
+    {
+      "source": "株式会社スープストックトーキョー公式プレスリリース「秋野テーブル」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000159.000062610.html",
+      "published": "2026-11-06",
+      "checked": "2026-11-29",
+      "opening_date": "2026-12-01",
+      "result": "東京都渋谷区の店舗名・開店日が既存JSONに登録済み。"
+    }
+  ],
+  "quality": {
+    "parsed": true,
+    "count": 2927,
+    "requiredMissing": 0,
+    "invalidDates": 0,
+    "exactDuplicateRecords": 0,
+    "normalizedNearDuplicateGroups": 14,
+    "sorted": true,
+    "existingRecordsPreserved": true,
+    "latestJsonSha": "b36e49fd60781a58e01d38cd933eee51e4294ae2"
+  },
+  "near_duplicate_notes": [
+    "らかんスタジオ Finelight 前橋店 / らかんスタジオ Finelight前橋店",
+    "ロンハーマン タカシマヤ ゲートタワーモール店 / ロンハーマン タカシマヤゲートタワーモール店",
+    "スープカレーSAMA 羽田空港店 / スープカレーSAMA羽田空港店",
+    "無印良品 久喜吉羽 / 無印良品久喜吉羽",
+    "高価買取おたからや サンリブきふね店 / 高価買取おたからやサンリブきふね店",
+    "LAWSON＋toks等々力緑地 / ＬＡＷＳＯＮ＋ｔｏｋｓ等々力緑地",
+    "ゴンチャ 豊田 T-FACE店 / ゴンチャ 豊田T-FACE店",
+    "ビッグ・エー 清瀬駅北口店 / ビッグ・エー清瀬駅北口店",
+    "北野エース 山形屋店 / 北野エース山形屋店",
+    "PAPABUBBLE 大丸梅田店 / PAPABUBBLE（大丸梅田店）",
+    "バースデイ FUKUOKA TENJIN(しまむら FUKUOKA TENJIN内)店 / バースデイ FUKUOKA TENJIN(しまむらFUKUOKA TENJIN内)店",
+    "うなぎ四代目菊川 新宿東口店 / うなぎ四代目菊川（新宿東口店）",
+    "MEGA ドン・キホーテ Olympic 洋光台店 / MEGAドン・キホーテ Olympic 洋光台店",
+    "ゴンチャ 富山 MAROOT店 / ゴンチャ 富山MAROOT店"
+  ],
+  "errors": [],
+  "unresolved": [
+    "上記14組は名称・空白・括弧等の正規化後に同一候補となるが、カテゴリ差や正式名称の表記差を含む。個別の一次情報に基づく確認なしに削除・統合すると正しい情報を失う可能性があるため、今回は全件保持。"
+  ],
+  "persistence": {
+    "latest_json_modified": false,
+    "latest_json_sha_before": "b36e49fd60781a58e01d38cd933eee51e4294ae2",
+    "latest_json_sha_after": "b36e49fd60781a58e01d38cd933eee51e4294ae2",
+    "latest_json_verified_by_refetch": true,
+    "latest_json_commit_sha": null,
+    "log_saved": false,
+    "log_path": "json/logs/20261129T041211.json",
+    "log_verified_by_refetch": false
+  },
+  "automation_state_at_check": {
+    "automation_id": "6a9128a9e16c8191aab8712f0b016bd7",
+    "is_enabled": true,
+    "timezone": "Asia/Tokyo",
+    "schedule": "HOURLY;BYMINUTE=15",
+    "next_run_time_reported": "2026-11-29T04:15:00+09:00",
+    "last_run_recorded_status": "in_progress",
+    "last_run_scheduled_for": "2026-11-29T04:15:00+09:00",
+    "last_run_started_at": "2026-11-29T04:12:10+09:00",
+    "last_run_completed_at": null,
+    "state_check": "peek succeeded; task is enabled; current run is in progress, so completion has not yet been recorded."
+  }
+}
