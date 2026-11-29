@@ -1,0 +1,118 @@
+{
+  "run_at": "2026-11-29T11:16:55+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "status": "updated",
+  "target": "json/latest.json",
+  "before": {
+    "item_count": 2943,
+    "blob_sha": "e7204376fcc0072b8d1481099ce8e24c4d6efa13",
+    "updatetime": "2026-11-29T10:18:06+09:00"
+  },
+  "changes": {
+    "added": 2,
+    "corrected": 0,
+    "deleted": 0,
+    "after_item_count": 2945,
+    "added_items": [
+      {
+        "name": "ちいかわベーカリー mini",
+        "prefecture": "東京都",
+        "city": "千代田区",
+        "opening_date": "2026-12-18",
+        "category": "ベーカリー・キャラクターパン専門店"
+      },
+      {
+        "name": "雅叙園東京 LXR ホテルズ&リゾーツ",
+        "prefecture": "東京都",
+        "city": "目黒区",
+        "opening_date": "2026-12-03",
+        "category": "ラグジュアリーホテル（リブランド・グランドオープン）"
+      }
+    ],
+    "existing_records_preserved": true
+  },
+  "source_checks": [
+    {
+      "source": "株式会社エルティーアール 公式発表「ちいかわベーカリー mini」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000341.000086964.html",
+      "published": "2026-11-27",
+      "opening_date": "2026-12-18",
+      "result": "店名、開業日、大丸東京店地下1階の所在地（東京都千代田区丸の内1-9-1）を確認。"
+    },
+    {
+      "source": "雅叙園東京 公式発表「LXRホテルズ&リゾーツとしてグランドオープン」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000003.000185182.html",
+      "published": "2026-10-21",
+      "opening_date": "2026-12-03",
+      "result": "東京都目黒区下目黒1-8-1、LXRブランドとしてのグランドオープン日を確認。2026-07-27から先行営業している既存ホテルのブランド転換として登録し、新規建物の開業とは区別した。"
+    },
+    {
+      "source": "ローソン公式 全国新店情報・関東エリア新店情報",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "checked": "2026-11-29",
+      "result": "12月1日〜12月4日の掲載候補を既存JSONと照合。該当するローソン店舗は登録済み。"
+    },
+    {
+      "source": "株式会社メゾン・キツネ・ジャパン 公式発表「Matcha Kitsuné」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000069.000117228.html",
+      "published": "2026-11-27",
+      "opening_date": "2026-12-04",
+      "result": "既存JSONに登録済みであることを確認。"
+    },
+    {
+      "source": "株式会社甲羅 公式発表「大東園石和店」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000192.000126693.html",
+      "published": "2026-11-19",
+      "opening_date": "2026-12-04",
+      "result": "既存JSONに登録済みであることを確認。"
+    },
+    {
+      "source": "株式会社てふ 公式発表「てふ 横浜店」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000002.000192120.html",
+      "published": "2026-11-27",
+      "opening_date": "2026-11-28",
+      "result": "既存JSONに登録済みであることを確認。"
+    },
+    {
+      "source": "株式会社ひらまつ 公式発表「カフェ・ミケランジェロ 日本橋」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000280.000097330.html",
+      "published": "2026-11-27",
+      "opening_date": "2027-01-25",
+      "result": "既存JSONに登録済みであることを確認。"
+    }
+  ],
+  "quality": {
+    "json_parse": true,
+    "item_count": 2945,
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_records": 0,
+    "date_sorted": true,
+    "added_items_present": true,
+    "existing_records_preserved": true
+  },
+  "errors": [],
+  "unresolved": [],
+  "persistence": {
+    "latest_json_modified": true,
+    "latest_json_blob_sha_before": "e7204376fcc0072b8d1481099ce8e24c4d6efa13",
+    "latest_json_blob_sha_after": "406769d3a64d4fb1599f4bba9b0fabfc9a7f6c71",
+    "latest_json_commit_sha": "b7d85072947ad65231fe38173f0d8021ab46d228",
+    "latest_json_verified_by_refetch": true,
+    "log_saved": true,
+    "log_path": "json/logs/20261129T111655.json",
+    "log_verified_by_refetch": false
+  },
+  "automation_state_at_check": {
+    "automation_id": "6a9128a9e16c8191aab8712f0b016bd7",
+    "enabled": true,
+    "schedule": "FREQ=HOURLY;BYMINUTE=15",
+    "timezone": "Asia/Tokyo",
+    "next_run_time": "2026-11-29T11:15:00+09:00",
+    "last_run_recorded_status": "in_progress",
+    "last_run_completed_at": null,
+    "note": "At inspection, the task is enabled. The recorded next_run_time still points to the current 11:15 slot and the run remains in_progress; platform-side completion and the next future run time are not yet confirmed."
+  }
+}
