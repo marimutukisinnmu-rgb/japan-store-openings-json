@@ -1,0 +1,51 @@
+{
+  "run_at": "2026-11-29T18:19:40+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "source_checks": [
+    {
+      "name": "Lawson official new-store list",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "scope": "visible December 1-11 candidates on current national list",
+      "result": "checked against latest.json; candidates matched existing records"
+    },
+    {
+      "name": "Kirimatsuya official opening notice",
+      "url": "https://www.kirimatsuya.com/news-newopen",
+      "scope": "December 1 grand opening and November 28 pre-opening",
+      "result": "December 1 candidate already present in latest.json"
+    },
+    {
+      "name": "Hiramatsu official release for Cafe Michelangelo Nihonbashi",
+      "url": "https://prtimes.jp/main/html/rd/p/000000280.000097330.html",
+      "scope": "January 25, 2027 opening announcement",
+      "result": "candidate already present in latest.json"
+    },
+    {
+      "name": "Tokyu official release",
+      "url": "https://prtimes.jp/main/html/rd/p/000001405.000010686.html",
+      "scope": "December 9, 2026 opening announcement",
+      "result": "candidate excluded from this run due to age-restricted alcohol-related venue content"
+    }
+  ],
+  "counts": {
+    "before": 2945,
+    "after": 2945,
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "validation": {
+    "json_parse": "success",
+    "item_count": 2945,
+    "existing_items_preserved": true,
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicates": 0,
+    "date_sorted": true,
+    "updatetime_refreshed": true
+  },
+  "notes": "No eligible newly confirmed candidates were added. One age-restricted alcohol-related venue candidate was not included. Targeted sources checked; this is not an exhaustive nationwide scan.",
+  "latest_sha_after_update": "8cd6e41c62a9524098df452b71d11ab035bac4d2",
+  "latest_commit": "c72622a62ccb0d0e7a178472dd0b566c6ce2be46"
+}
