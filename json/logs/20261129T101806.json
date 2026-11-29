@@ -128,5 +128,22 @@
     "log_saved": false,
     "log_path": "json/logs/20261129T101806.json",
     "log_verified_by_refetch": false
+  },
+  "automation_state_at_check": {
+    "automation_id": "6a9128a9e16c8191aab8712f0b016bd7",
+    "enabled": true,
+    "schedule": "FREQ=HOURLY;BYMINUTE=15",
+    "timezone": "Asia/Tokyo",
+    "next_run_time": "2026-11-29T10:15:00+09:00",
+    "last_run_recorded_status": "in_progress",
+    "last_run_completed_at": null,
+    "note": "At inspection, the scheduled run was still recorded as in_progress and its next_run_time was already past."
+  },
+  "automation_state_after_run": {
+    "enabled": false,
+    "schedule": "FREQ=HOURLY;BYMINUTE=15",
+    "timezone": "Asia/Tokyo",
+    "next_run_time": "2026-11-29T11:15:00+09:00",
+    "note": "The automation was disabled after this run; no further scheduled executions will occur unless re-enabled."
   }
 }
