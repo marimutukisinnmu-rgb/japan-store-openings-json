@@ -1,0 +1,106 @@
+{
+  "run_at": "2026-11-29T09:14:27+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "status": "updated",
+  "target": "json/latest.json",
+  "before": {
+    "item_count": 2938,
+    "blob_sha": "a1060cb063865f282cdb8b0aa6bd691d1d9234af",
+    "updatetime": "2026-11-29T08:15:22+09:00"
+  },
+  "changes": {
+    "added": 1,
+    "corrected": 0,
+    "deleted": 0,
+    "after_item_count": 2939,
+    "added_items": [
+      {
+        "name": "クリスプサラダワークス 秋葉原UDX店",
+        "prefecture": "東京都",
+        "city": "千代田区",
+        "opening_date": "2026-12-10",
+        "category": "カスタムサラダ専門店"
+      }
+    ],
+    "existing_records_preserved": true
+  },
+  "source_checks": [
+    {
+      "source": "株式会社CRISP 公式プレスリリース「クリスプサラダワークス 秋葉原UDX店」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000138.000037550.html",
+      "published": "2026-11-26",
+      "opening_date": "2026-12-10",
+      "location": "東京都千代田区外神田4-14-1 秋葉原UDX 2F",
+      "result": "運営会社の公式発表で店舗名、開店日、住所、業態を確認。既存JSONに同一店舗なし。"
+    },
+    {
+      "source": "ローソン公式 全国新店情報",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "checked": "2026-11-29",
+      "result": "12月1日〜11日の掲載店舗を照合。名称表記差を含め、確認対象は既存登録済み。"
+    },
+    {
+      "source": "株式会社ビーケー・ジャパン 公式発表「11月〜12月中旬の16店舗」",
+      "url": "https://www.burgerking.co.jp/images/notice/2026/11/e49b2157-4b58-4218-bd88-a1fb4d35ecc1.pdf",
+      "published": "2026-11-06",
+      "result": "16店舗すべて照合。既存登録済み。"
+    },
+    {
+      "source": "株式会社セカンドリテイリング 公式発表「2026年12月新規出店13店舗」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000276.000141539.html",
+      "published": "2026-11-27",
+      "result": "国内12店舗を添付一覧画像で照合。全店舗登録済み。海外台湾店は国内データ対象外。"
+    },
+    {
+      "source": "日本マクドナルド公式採用ページ「緑橋店」「フレスポ与野店」",
+      "url": "https://crewrecruiting.mcdonalds.co.jp/map/27861",
+      "checked": "2026-11-29",
+      "result": "12月16日・12月23日の両店舗とも既存登録済み。"
+    }
+  ],
+  "quality": {
+    "json_parse": true,
+    "item_count": 2939,
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_records": 0,
+    "date_sorted": true,
+    "added_item_present": true,
+    "existing_records_preserved": true
+  },
+  "errors": [],
+  "unresolved": [
+    {
+      "item": "資さんうどん 熱田一番店",
+      "reason": "公式発表は2027年1月下旬予定のみ。JSONは日単位のopening_dateを要求するため追加保留。",
+      "source": "https://prtimes.jp/main/html/rd/p/000000411.000037031.html"
+    },
+    {
+      "item": "スーパーセンタートライアル勝央店",
+      "reason": "確認できた公式情報は2027年1月中の予定までで、具体的な日付未確定のため追加保留。",
+      "source": "https://www.trial-net.co.jp/"
+    }
+  ],
+  "persistence": {
+    "latest_json_modified": true,
+    "latest_json_blob_sha_before": "a1060cb063865f282cdb8b0aa6bd691d1d9234af",
+    "latest_json_blob_sha_after": "d2ebc40f81d54ee56cc4186f43385bbe3d1d012d",
+    "latest_json_commit_sha": "24d7ca8847344c0dccd595ff768d5174f12332d7",
+    "latest_json_verified_by_refetch": true,
+    "log_saved": false,
+    "log_path": "json/logs/20261129T091427.json",
+    "log_verified_by_refetch": false
+  },
+  "automation_state_at_check": {
+    "automation_id": "6a9128a9e16c8191aab8712f0b016bd7",
+    "enabled": true,
+    "schedule": "FREQ=HOURLY;BYMINUTE=15",
+    "timezone": "Asia/Tokyo",
+    "next_run_time": "2026-11-29T09:15:00+09:00",
+    "last_run_recorded_status": "in_progress",
+    "last_run_completed_at": null,
+    "note": "Current run is still recorded as in_progress at the time of inspection; no automation settings were changed."
+  }
+}
