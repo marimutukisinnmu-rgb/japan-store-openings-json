@@ -76,11 +76,14 @@
     "invalid_dates": 0,
     "exact_duplicates": 0,
     "date_sorted": true,
-    "post_update_fetch": false
+    "post_update_fetch": true
   },
   "saved": {
     "latest_commit": "04769ba1ad60fe1d92df8276ba38faaed61e29fa",
     "latest_blob_sha": "5fd5f816c7a5b48befa48d0f865252cc807e735d",
-    "latest_fetch_verified": false
+    "latest_fetch_verified": true,
+    "log_commit": "2b66472ab93cc7ccef2deccdb4dee89e4b19c69d",
+    "log_blob_sha": "b870f1f8024db8f8365b164dcdd827e1f5fe1c25",
+    "log_fetch_verified": true
   }
 }
