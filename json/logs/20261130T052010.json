@@ -90,19 +90,20 @@
     "exact_duplicate_keys": 0,
     "sorted_by_opening_date": true,
     "normalized_duplicate_groups": 14,
-    "refetch_verified_pending": true,
-    "refetch_verified": false
+    "refetch_verified_pending": false,
+    "refetch_verified": true
   },
   "latest_json": {
     "path": "json/latest.json",
     "blob_sha": "afc5c86b57d9633685429657a610b68354c0f963",
     "commit_sha": "6fdb7ba87666f47af89369cca7655ea05734dd44",
-    "verified": false
+    "verified": true
   },
   "task_status": {
     "checked": "enabled",
     "schedule": "hourly at minute 15",
     "schedule_changed": false,
-    "run_state": "in_progress at check"
+    "run_state": "in_progress at check",
+    "next_run_display": "current run scheduled at 05:15 is still recorded in_progress; next recurrence not confirmed by peek"
   }
 }
