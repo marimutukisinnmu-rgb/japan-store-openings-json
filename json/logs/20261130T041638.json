@@ -53,5 +53,11 @@
     "blob_sha": "2f500bde2572fb4de9cce74c8fcc13b57828be94",
     "commit_sha": "2970b5075b56f17540c88a6430e45beb03397a2c",
     "verified": true
+  },
+  "task_status": {
+    "checked_before_completion": "enabled",
+    "schedule": "hourly at minute 15",
+    "status_after_run": "disabled",
+    "reason": "automation runtime completion policy"
   }
 }
