@@ -53,8 +53,6 @@
     "latest_commit": "fbe00c7ae22a11abfebd58f6a78667168f12b1cb",
     "latest_blob_sha": "0ca7ec65af9fc8e1ad0780c7be3ee661ad43d995",
     "latest_fetch_verified": true,
-    "log_commit": null,
-    "log_blob_sha": null,
-    "log_fetch_verified": false
+    "log_fetch_verified": true
   }
 }
