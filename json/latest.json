@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-11-29T09:14:27+09:00",
+  "updatetime": "2026-11-29T10:18:06+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -17294,6 +17294,13 @@
       "category": "コンビニ"
     },
     {
+      "name": "OLD ENGLAND（AVA・期間限定ポップアップ）",
+      "prefecture": "愛媛県",
+      "city": "松山市",
+      "opening_date": "2026-12-03",
+      "category": "ファッション・セレクトショップ（期間限定ポップアップ）"
+    },
+    {
       "name": "Beisia Foods Park 玉ノ井店",
       "prefecture": "愛知県",
       "city": "一宮市",
@@ -17831,6 +17838,13 @@
       "city": "帯広市",
       "opening_date": "2026-12-04",
       "category": "コンビニ"
+    },
+    {
+      "name": "The Stellar Holiday Co. POP-UP（渋谷PARCO）",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "opening_date": "2026-12-04",
+      "category": "期間限定ポップアップ（オリジナルブランド）"
     },
     {
       "name": "喫茶リコリコ出張所2026 POP UP SHOP（ジーストア名古屋）",
@@ -19338,6 +19352,13 @@
       "category": "EV正規ディーラー・ショールーム"
     },
     {
+      "name": "サンキューマート イオンモール和歌山店",
+      "prefecture": "和歌山県",
+      "city": "和歌山市",
+      "opening_date": "2026-12-12",
+      "category": "キャラクターグッズ・生活雑貨（期間限定ポップアップ）"
+    },
+    {
       "name": "バーミヤン BiVi仙台駅東口店",
       "prefecture": "宮城県",
       "city": "仙台市宮城野区",
@@ -19763,6 +19784,13 @@
       "city": "紀の川市",
       "opening_date": "2026-12-18",
       "category": "ファストフード"
+    },
+    {
+      "name": "The Stellar Holiday Co. POP-UP（心斎橋PARCO）",
+      "prefecture": "大阪府",
+      "city": "大阪市中央区",
+      "opening_date": "2026-12-18",
+      "category": "期間限定ポップアップ（オリジナルブランド）"
     },
     {
       "name": "アニメ「ぼっち・ざ・ろっく！」ポップアップショップ～Winter 2026/2027～（ジーストア名古屋）",
