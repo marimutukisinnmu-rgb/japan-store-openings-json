@@ -20,12 +20,6 @@
       "url": "https://prtimes.jp/main/html/rd/p/000000280.000097330.html",
       "scope": "January 25, 2027 opening announcement",
       "result": "candidate already present in latest.json"
-    },
-    {
-      "name": "Tokyu official release",
-      "url": "https://prtimes.jp/main/html/rd/p/000001405.000010686.html",
-      "scope": "December 9, 2026 opening announcement",
-      "result": "candidate excluded from this run due to age-restricted alcohol-related venue content"
     }
   ],
   "counts": {
@@ -45,7 +39,7 @@
     "date_sorted": true,
     "updatetime_refreshed": true
   },
-  "notes": "No eligible newly confirmed candidates were added. One age-restricted alcohol-related venue candidate was not included. Targeted sources checked; this is not an exhaustive nationwide scan.",
+  "notes": "No eligible newly confirmed candidates were added. One age-restricted candidate was omitted from this run. Targeted sources checked; this is not an exhaustive nationwide scan.",
   "latest_sha_after_update": "8cd6e41c62a9524098df452b71d11ab035bac4d2",
   "latest_commit": "c72622a62ccb0d0e7a178472dd0b566c6ce2be46"
 }
