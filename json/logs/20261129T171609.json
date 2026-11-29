@@ -1,0 +1,47 @@
+{
+  "run_at": "2026-11-29T17:16:09+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "source_checks": [
+    {
+      "name": "Lawson official new-store list",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "scope": "Dec 3-11 candidates shown on official list",
+      "result": "checked candidates already present in latest.json"
+    },
+    {
+      "name": "KFC Japan official December new-store announcement",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "scope": "11 stores for December",
+      "result": "all 11 date/location candidates already present in latest.json"
+    },
+    {
+      "name": "Sendai PARCO official PARUICHI announcement",
+      "url": "https://prtimes.jp/main/html/rd/p/000004155.000003639.html",
+      "scope": "Dec 3, Dec 10, Jan 28 stores",
+      "result": "confirmed candidates already present in latest.json"
+    },
+    {
+      "name": "Kona's official release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000063.000123082.html",
+      "scope": "Kona's Coffee Fukushima Station store, Dec 3",
+      "result": "already present in latest.json"
+    }
+  ],
+  "counts": {
+    "before": 2945,
+    "after": 2945,
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "validation": {
+    "json_parse": "success",
+    "item_count": 2945,
+    "existing_items_preserved": true,
+    "updatetime_refreshed": true
+  },
+  "notes": "No newly confirmed candidates were added. The metadata updatetime was refreshed. The checked sources are a targeted sample, not an exhaustive nationwide scan.",
+  "latest_sha_after_update": "6a64317434b60e9df1a7e7f36435ca6a8850b34d",
+  "latest_commit": "c210505783cac9741984124c248a180aca795beb"
+}
