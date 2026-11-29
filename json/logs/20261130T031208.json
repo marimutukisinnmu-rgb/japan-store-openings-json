@@ -1,0 +1,57 @@
+{
+  "run_at": "2026-11-30T03:12:08+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "source_checks": [
+    {
+      "name": "ローソン公式全国新店情報",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "scope": "2026-12-01〜2026-12-11掲載の42候補",
+      "result": "42件すべて日付・名称で既存JSONと一致。追加なし"
+    },
+    {
+      "name": "KFC公式12月新店情報",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "scope": "2026年12月の11店舗",
+      "result": "11件すべて日付・店名で既存JSONと一致。追加なし"
+    },
+    {
+      "name": "セカンドリテイリング公式",
+      "url": "https://prtimes.jp/a/?c=141539&f=d141539-276-72c5394a9b2a3cdec5c2b2f14d6d58ae.pdf&r=276",
+      "scope": "2026年12月の13候補（国内12・海外1）",
+      "result": "国内12候補すべて既存JSONに一致。海外候補は国内対象外"
+    }
+  ],
+  "additional_checks": [
+    {
+      "name": "新店候補の追加照合",
+      "result": "直近発表の候補を追加確認。対象確認が未完了の候補2件は未追加・保留"
+    },
+    {
+      "name": "既存データ",
+      "result": "新規追加・訂正・削除なし。既存店舗データは変更せず保持"
+    }
+  ],
+  "counts": {
+    "before": 2963,
+    "after": 2963,
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "added": [],
+  "validation": {
+    "json_parse": "success",
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_keys": 0,
+    "sorted_by_opening_date": true,
+    "refetch_verified": true
+  },
+  "latest_json": {
+    "path": "json/latest.json",
+    "blob_sha": "68976713a144deb5d9269e5f5cae2bdc8439ef47",
+    "commit_sha": "39ae1c74be9522ed21934f1a5a89470377c7938d",
+    "verified": true
+  }
+}
