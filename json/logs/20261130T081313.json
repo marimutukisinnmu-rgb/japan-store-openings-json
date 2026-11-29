@@ -1,0 +1,60 @@
+{
+  "run_at": "2026-11-30T08:13:13+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "source_file": "json/latest.json",
+  "previous_count": 2969,
+  "updated_count": 2969,
+  "added": [],
+  "corrected": [],
+  "deleted": [],
+  "sources": [
+    {
+      "name": "Lawson official new-store listings",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "evidence": "12/1-12/11 candidate list checked; items in range are already represented in the dataset."
+    },
+    {
+      "name": "KFC Japan official new-store release",
+      "url": "https://japan.kfc.co.jp/news_release/8199",
+      "evidence": "November store announcement checked; no verified unregistered item identified."
+    },
+    {
+      "name": "Big-A official new-store listing",
+      "url": "https://www.biga.co.jp/newshop/",
+      "evidence": "Big-A Kiyose station north exit listing checked; dataset entry already exists."
+    },
+    {
+      "name": "MYDELI new-store roundup",
+      "url": "https://www.my-delicious.net/archives/category/newopen/",
+      "evidence": "Paul's Tea Shop and other candidates surfaced; not added without direct official confirmation."
+    }
+  ],
+  "pending": [
+    {
+      "name": "スイーツ ハナ",
+      "opening_date": "2026-11-30",
+      "status": "Secondary sources identify opening date and address, but official Instagram/profile evidence could not be directly verified in this run; deferred."
+    },
+    {
+      "name": "Paul's Tea Shop A Pop up Café by Paul Smith",
+      "opening_date": "2026-12-01",
+      "status": "Secondary roundup found; direct brand/venue announcement not verified in this run; deferred."
+    }
+  ],
+  "validation": {
+    "json_parse": true,
+    "required_missing": 0,
+    "invalid_dates": 0,
+    "exact_duplicates": 0,
+    "date_sorted": true,
+    "post_update_fetch": true
+  },
+  "saved": {
+    "latest_commit": "fbe00c7ae22a11abfebd58f6a78667168f12b1cb",
+    "latest_blob_sha": "0ca7ec65af9fc8e1ad0780c7be3ee661ad43d995",
+    "latest_fetch_verified": true,
+    "log_commit": null,
+    "log_blob_sha": null,
+    "log_fetch_verified": false
+  }
+}
