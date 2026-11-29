@@ -103,7 +103,8 @@
     "latest_json_verified_by_refetch": true,
     "log_saved": true,
     "log_path": "json/logs/20261129T111655.json",
-    "log_verified_by_refetch": false
+    "log_verified_by_refetch": true,
+    "log_initial_commit_sha": "387f99628dabec0b0f36e0719b46ec1207e70a16"
   },
   "automation_state_at_check": {
     "automation_id": "6a9128a9e16c8191aab8712f0b016bd7",
