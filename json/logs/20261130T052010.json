@@ -1,0 +1,108 @@
+{
+  "run_at": "2026-11-30T05:20:10+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "source_checks": [
+    {
+      "name": "ローソン公式全国新店情報",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "scope": "掲載中の2026年12月1日〜11日候補",
+      "result": "既存JSONに照合し、今回追加対象なし。日付・店舗名・所在地の候補を確認"
+    },
+    {
+      "name": "KFC公式12月新店情報",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "scope": "2026年12月の11店舗",
+      "result": "11店舗すべて既存JSONに一致。追加なし"
+    },
+    {
+      "name": "Paul's Tea Shop公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000039.000064119.html",
+      "scope": "Paul’s Tea Shop A Pop up café by Paul Smith（2026-12-01）",
+      "result": "既存JSON登録済み"
+    },
+    {
+      "name": "Yann Couvreur候補",
+      "url": "https://www.my-delicious.net/archives/1002/",
+      "scope": "伊勢丹新宿店（2026-12-02）",
+      "result": "既存JSON登録済み。二次情報と運営元PRへの参照を照合"
+    },
+    {
+      "name": "シリル リニャック公式",
+      "url": "https://www.kataoka.com/lapatisseriecyrillignac/",
+      "scope": "伊勢丹新宿店（2026-12-02）",
+      "result": "既存JSON登録済み"
+    },
+    {
+      "name": "はてな珈琲店候補",
+      "url": "https://news.dellows.jp/1333881/",
+      "scope": "名古屋栄店（2026-12-01）",
+      "result": "既存JSON登録済み。今回追加なし"
+    },
+    {
+      "name": "CARINITO OKINAWA | KOZA候補",
+      "url": "https://news.cube-soft.jp/article/4118151",
+      "scope": "沖縄市（2026-12-20）",
+      "result": "既存JSON登録済み。今回追加なし"
+    },
+    {
+      "name": "ちいかわベーカリー mini公式発表",
+      "url": "https://prtimes.jp/main/html/rd/p/000000341.000086964.html",
+      "scope": "大丸東京店（2026-12-18）",
+      "result": "既存JSON登録済み"
+    },
+    {
+      "name": "プロント珈琲庭園公式発表",
+      "url": "https://prtimes.jp/main/html/rd/p/000000355.000018877.html",
+      "scope": "nonowa国立WEST（2026-12-15）",
+      "result": "既存JSON登録済み"
+    },
+    {
+      "name": "SMAAK博多候補",
+      "url": "https://www.my-delicious.net/archives/923/",
+      "scope": "博多（2026-12-10）",
+      "result": "既存JSON登録済み"
+    },
+    {
+      "name": "くし葉新静岡セノバ候補",
+      "url": "https://report.iko-yo.net/articles/35107",
+      "scope": "静岡市葵区（2026-12-15）",
+      "result": "既存JSON登録済み"
+    }
+  ],
+  "counts": {
+    "before": 2963,
+    "after": 2963,
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "added": [],
+  "notes": [
+    "今回の重点照合では新規追加対象なし。未確認情報を推測で追加していない。",
+    "表記正規化による重複候補14組を検出。既存データ保護のため削除・統合は行わず保留。",
+    "全国すべての情報源を網羅した調査ではない。"
+  ],
+  "validation": {
+    "json_parse": "success",
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_keys": 0,
+    "sorted_by_opening_date": true,
+    "normalized_duplicate_groups": 14,
+    "refetch_verified_pending": true,
+    "refetch_verified": false
+  },
+  "latest_json": {
+    "path": "json/latest.json",
+    "blob_sha": "afc5c86b57d9633685429657a610b68354c0f963",
+    "commit_sha": "6fdb7ba87666f47af89369cca7655ea05734dd44",
+    "verified": false
+  },
+  "task_status": {
+    "checked": "enabled",
+    "schedule": "hourly at minute 15",
+    "schedule_changed": false,
+    "run_state": "in_progress at check"
+  }
+}
