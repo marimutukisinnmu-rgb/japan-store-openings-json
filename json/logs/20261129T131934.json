@@ -264,6 +264,8 @@
   ],
   "latest_json_write": false,
   "latest_json_refetch_verified": true,
-  "log_saved": false,
-  "log_verified_by_refetch": false
+  "log_saved": true,
+  "log_verified_by_refetch": true,
+  "log_commit_sha": "c419fcdca131fb2a4750ec1e9c6fd961bfb07808",
+  "log_blob_sha": "ef4695e5bf877b8d984dfe51b517f72e3269b4bb"
 }
