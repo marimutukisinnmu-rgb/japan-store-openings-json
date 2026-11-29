@@ -1,0 +1,79 @@
+{
+  "run_at": "2026-11-29T15:13:18+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "status": "no_change",
+  "target": "json/latest.json",
+  "before": {
+    "item_count": 2945,
+    "blob_sha": "406769d3a64d4fb1599f4bba9b0fabfc9a7f6c71",
+    "updatetime": "2026-11-29T11:16:55+09:00"
+  },
+  "changes": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0,
+    "after_item_count": 2945,
+    "added_items": [],
+    "existing_records_preserved": true
+  },
+  "source_checks": [
+    {
+      "source": "ローソン公式全国新店情報",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "checked": "2026-11-29",
+      "result": "掲載中の12月1〜11日候補を照合。すべて既存JSONに登録済み。"
+    },
+    {
+      "source": "ANELLA CAFE 沼津原店・運営元公式発表",
+      "url": "https://prtimes.jp/main/html/rd/p/000000053.000049799.html",
+      "published": "2026-11-28",
+      "result": "11月28日開店・沼津市の候補は既存JSONに登録済み。"
+    },
+    {
+      "source": "aardvark TEA 横浜元町・運営元公式発表",
+      "url": "https://prtimes.jp/main/html/rd/p/000000018.000080731.html",
+      "published": "2026-11-28",
+      "result": "11月28日開店・横浜市中区の候補は既存JSONに登録済み。"
+    },
+    {
+      "source": "nishikawa shop ヒルトンプラザ大阪イースト・公式",
+      "url": "https://www.nishikawa1566.com/stores/detail/osaka/374880000",
+      "checked": "2026-11-29",
+      "result": "11月28日開店・大阪市北区の候補は既存JSONに登録済み。"
+    },
+    {
+      "source": "Big-A公式新店情報",
+      "url": "https://www.biga.co.jp/newshop/",
+      "checked": "2026-11-29",
+      "result": "Big-A清瀬駅北口店（11月28日開店）は表記違いの既存レコード2件を確認。統合・削除は行わず保護。"
+    },
+    {
+      "source": "笑咲屋 はなび・運営元発表を転載した報道",
+      "url": "https://news.dellows.jp/1408118/",
+      "checked": "2026-11-29",
+      "result": "12月3日開店・倉敷市の候補は既存JSONに登録済み。"
+    }
+  ],
+  "validation": {
+    "json_parse": true,
+    "item_count": 2945,
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "date_sort_violations": 0,
+    "exact_duplicates": 0,
+    "normalized_name_duplicate_groups": 12,
+    "existing_records_preserved": true
+  },
+  "errors": [],
+  "unconfirmed": [],
+  "task_state_check": {
+    "is_enabled": true,
+    "schedule": "hourly at minute 15",
+    "timezone": "Asia/Tokyo",
+    "next_run_time": "2026-11-29T15:15:00+09:00",
+    "last_run_time": "2026-11-29T05:19:26.701557+00:00",
+    "note": "現行管理情報は有効状態。履歴には過去のin_progress記録が残るが、今回の実行状態と混同しない。"
+  }
+}
