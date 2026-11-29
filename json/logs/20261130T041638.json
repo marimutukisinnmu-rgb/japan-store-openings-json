@@ -45,12 +45,13 @@
     "invalid_dates": 0,
     "exact_duplicate_keys": 0,
     "sorted_by_opening_date": true,
-    "refetch_verified_pending": true
+    "refetch_verified_pending": true,
+    "refetch_verified": true
   },
   "latest_json": {
     "path": "json/latest.json",
     "blob_sha": "2f500bde2572fb4de9cce74c8fcc13b57828be94",
     "commit_sha": "2970b5075b56f17540c88a6430e45beb03397a2c",
-    "verified": false
+    "verified": true
   }
 }
