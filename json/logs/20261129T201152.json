@@ -1,0 +1,95 @@
+{
+  "run_at": "2026-11-29T20:11:52+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "source_checks": [
+    {
+      "name": "AllAboutLifeMarketing / Sample Department Store official release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000107.000044279.html",
+      "scope": "Sample Department Store LaLaport Shonan Hiratsuka, opening Dec 9 2026",
+      "result": "confirmed and added"
+    },
+    {
+      "name": "Acalie official release",
+      "url": "https://ali-jp.com/news/acalietokyo-open/",
+      "scope": "Acalie Tokyo, Kita-ku Tokyo, opening Dec 5 2026",
+      "result": "confirmed and added"
+    },
+    {
+      "name": "Wendy's First Kitchen official news",
+      "url": "https://wendys-firstkitchen.co.jp/news/",
+      "scope": "Kobe Sannomiya store, opening Dec 16 2026",
+      "result": "confirmed and added"
+    },
+    {
+      "name": "Anker Store official release",
+      "url": "https://corp.ankerjapan.com/news/661",
+      "scope": "Tokyo Midtown Dec 23; LaLaport Izumi Dec 24; Marinepia Kobe Dec 25 2026",
+      "result": "all 3 confirmed and added"
+    }
+  ],
+  "counts": {
+    "before": 2945,
+    "after": 2951,
+    "added": 6,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "added_items": [
+    {
+      "name": "サンプル百貨店 ららぽーと湘南平塚店",
+      "prefecture": "神奈川県",
+      "city": "平塚市",
+      "opening_date": "2026-12-09",
+      "category": "体験型小売店（食品・日用品・化粧品等）"
+    },
+    {
+      "name": "Acalie Tokyo（アカリエ トウキョウ）",
+      "prefecture": "東京都",
+      "city": "北区",
+      "opening_date": "2026-12-05",
+      "category": "体験型ショールーム（電動モビリティ・AI製品等）"
+    },
+    {
+      "name": "ウェンディーズ・ファーストキッチン 神戸三宮店",
+      "prefecture": "兵庫県",
+      "city": "神戸市中央区",
+      "opening_date": "2026-12-16",
+      "category": "ハンバーガー・ファストフード"
+    },
+    {
+      "name": "Anker Store 東京ミッドタウン",
+      "prefecture": "東京都",
+      "city": "港区",
+      "opening_date": "2026-12-23",
+      "category": "モバイル・家電アクセサリー専門店"
+    },
+    {
+      "name": "Anker Store Select ららぽーと和泉",
+      "prefecture": "大阪府",
+      "city": "和泉市",
+      "opening_date": "2026-12-24",
+      "category": "モバイル・家電アクセサリー専門店"
+    },
+    {
+      "name": "Anker Store マリンピア神戸",
+      "prefecture": "兵庫県",
+      "city": "神戸市垂水区",
+      "opening_date": "2026-12-25",
+      "category": "モバイル・家電アクセサリー専門店"
+    }
+  ],
+  "validation": {
+    "json_parse": "success",
+    "item_count": 2951,
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicates": 0,
+    "date_sorted": true,
+    "existing_items_preserved": true,
+    "post_write_refetch": "success"
+  },
+  "notes": "Targeted source checks, not an exhaustive nationwide scan. Other candidates including prism gate as a facility and its tenants were not added because individual store opening dates/eligibility were not sufficiently confirmed from a primary source in this run.",
+  "latest_sha_after_update": "031264c3764ed1588727bc0ca9acaee315318fe7",
+  "latest_commit": "5ddfc56eaac7a696d04963f422114e95e75dcf83"
+}
