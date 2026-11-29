@@ -1,0 +1,74 @@
+{
+  "run_at": "2026-11-30T02:12:17+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "source_checks": [
+    {
+      "name": "ローソン公式全国新店情報",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "scope": "2026-12-01〜2026-12-11掲載の42候補",
+      "result": "日付・店舗名を照合。既存JSONに一致（表記差の候補も確認）"
+    },
+    {
+      "name": "KFC公式12月新店情報",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "scope": "2026年12月11店舗",
+      "result": "全11店舗を日付・店名で照合し既存JSONに一致"
+    },
+    {
+      "name": "セカンドリテイリング公式",
+      "url": "https://prtimes.jp/a/?c=141539&f=d141539-276-72c5394a9b2a3cdec5c2b2f14d6d58ae.pdf&r=276",
+      "scope": "2026年12月国内新店12件（海外1件除外）",
+      "result": "国内12候補すべて既存JSONに一致"
+    },
+    {
+      "name": "スープストックトーキョー公式",
+      "url": "https://prtimes.jp/main/html/rd/p/000000159.000062610.html",
+      "scope": "秋野テーブル・2026-12-01",
+      "result": "既存JSONに登録済み"
+    },
+    {
+      "name": "KONA'S公式",
+      "url": "https://prtimes.jp/main/html/rd/p/000000063.000123082.html",
+      "scope": "コナズ珈琲 福島駅店・2026-12-03",
+      "result": "既存JSONに登録済み"
+    }
+  ],
+  "additional_checks": [
+    {
+      "name": "スイーツ ハナ（流山市）",
+      "url": "https://www.nagareyama.link/articles/sweets-hana-nishihatsuishi-opening-20261130",
+      "result": "二次情報で2026-11-30開店候補を確認。直接の公式発表を確認できず、未追加・保留"
+    },
+    {
+      "name": "ローソン かざぐるま with LAWSON",
+      "result": "名称表記差を確認し、既存JSONの2026-12-11項目と一致"
+    },
+    {
+      "name": "KFC イオンモール幕張新都心エキマエモール店",
+      "result": "既存JSONの2026-12-30項目と一致"
+    }
+  ],
+  "counts": {
+    "before": 2963,
+    "after": 2963,
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "added": [],
+  "validation": {
+    "json_parse": "success",
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_keys": 0,
+    "sorted_by_opening_date": true,
+    "refetch_verified": true
+  },
+  "latest_json": {
+    "path": "json/latest.json",
+    "blob_sha": "c06450229d45a93fc3a6f1316301489ad3dd8956",
+    "commit_sha": "44429988e18f1c591e5abe5afab585a902f46205",
+    "verified": true
+  }
+}
