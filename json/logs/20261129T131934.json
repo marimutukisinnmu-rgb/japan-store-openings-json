@@ -260,12 +260,16 @@
   "errors": [],
   "unconfirmed": [
     "新規追加候補は確認されず。",
-    "表記ゆれの正規化重複候補は12組。削除・統合は行わず保留。"
+    "表記ゆれの正規化重複候補は14組。削除・統合は行わず保留。"
   ],
   "latest_json_write": false,
   "latest_json_refetch_verified": true,
   "log_saved": true,
   "log_verified_by_refetch": true,
-  "log_commit_sha": "c419fcdca131fb2a4750ec1e9c6fd961bfb07808",
-  "log_blob_sha": "ef4695e5bf877b8d984dfe51b517f72e3269b4bb"
+  "log_verification": {
+    "saved": true,
+    "refetched_and_json_parsed": true,
+    "initial_commit_sha": "c419fcdca131fb2a4750ec1e9c6fd961bfb07808",
+    "initial_blob_sha": "ef4695e5bf877b8d984dfe51b517f72e3269b4bb"
+  }
 }
