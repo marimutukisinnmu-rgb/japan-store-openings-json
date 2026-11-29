@@ -286,6 +286,12 @@
   ],
   "latest_json_write": false,
   "latest_json_refetch_verified": true,
-  "log_saved": false,
-  "log_verified_by_refetch": false
+  "log_saved": true,
+  "log_verified_by_refetch": true,
+  "log_verification": {
+    "saved": true,
+    "refetched_and_json_parsed": true,
+    "initial_commit_sha": "83b954683ab4a772ae0acedd567fb58cfb34ddec",
+    "initial_blob_sha": "cae48a4e7fc482141dfe0d8e1e31108612b973e1"
+  }
 }
