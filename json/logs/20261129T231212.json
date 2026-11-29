@@ -1,0 +1,73 @@
+{
+  "run_at": "2026-11-29T23:12:12+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "source_checks": [
+    {
+      "name": "株式会社T&C official PR TIMES release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000007.000186433.html",
+      "scope": "TRUE FORM PILATES 西川口スタジオ; December 1 opening in Kawaguchi, Saitama",
+      "result": "new record added"
+    },
+    {
+      "name": "Local on-site report and official brand/site references",
+      "url": "https://yashion.jp/news/47850",
+      "scope": "らあめん花月嵐Express 島忠ホームズ草加舎人店; December 3 opening in Soka, Saitama; on-site opening poster reported",
+      "result": "new record added from corroborated on-site report; source is secondary, not a direct operator press release"
+    },
+    {
+      "name": "株式会社コメ兵 official PR TIMES release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000401.000000884.html",
+      "scope": "KOMEHYO VINTAGE TOKYO Current; December 15 opening in Shibuya, Tokyo",
+      "result": "new record added"
+    }
+  ],
+  "counts": {
+    "before": 2954,
+    "after": 2957,
+    "added": 3,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "added": [
+    {
+      "name": "TRUE FORM PILATES 西川口スタジオ",
+      "prefecture": "埼玉県",
+      "city": "川口市",
+      "opening_date": "2026-12-01",
+      "category": "マシンピラティススタジオ"
+    },
+    {
+      "name": "らあめん花月嵐Express 島忠ホームズ草加舎人店",
+      "prefecture": "埼玉県",
+      "city": "草加市",
+      "opening_date": "2026-12-03",
+      "category": "ラーメン・フードコート"
+    },
+    {
+      "name": "KOMEHYO VINTAGE TOKYO Current",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "opening_date": "2026-12-15",
+      "category": "ブランドヴィンテージ専門店"
+    }
+  ],
+  "validation": {
+    "json_parse": "success",
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_keys": 0,
+    "sorted_by_opening_date": true,
+    "refetch_verified": true
+  },
+  "latest_json": {
+    "path": "json/latest.json",
+    "blob_sha": "5961aa87d7f0712a14ff75272034f6a25a07fa1b",
+    "commit_sha": "ce17f9260554b2cc139826cf4d11a56d65946993",
+    "verified": true
+  },
+  "notes": [
+    "Focused source check, not exhaustive nationwide coverage.",
+    "No existing records were deleted or corrected."
+  ]
+}
