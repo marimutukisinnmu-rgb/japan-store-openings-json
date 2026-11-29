@@ -1,0 +1,132 @@
+{
+  "run_at": "2026-11-29T10:18:06+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "status": "updated",
+  "target": "json/latest.json",
+  "before": {
+    "item_count": 2939,
+    "blob_sha": "d2ebc40f81d54ee56cc4186f43385bbe3d1d012d",
+    "updatetime": "2026-11-29T09:14:27+09:00"
+  },
+  "changes": {
+    "added": 4,
+    "corrected": 0,
+    "deleted": 0,
+    "after_item_count": 2943,
+    "added_items": [
+      {
+        "name": "サンキューマート イオンモール和歌山店",
+        "prefecture": "和歌山県",
+        "city": "和歌山市",
+        "opening_date": "2026-12-12",
+        "category": "キャラクターグッズ・生活雑貨（期間限定ポップアップ）"
+      },
+      {
+        "name": "OLD ENGLAND（AVA・期間限定ポップアップ）",
+        "prefecture": "愛媛県",
+        "city": "松山市",
+        "opening_date": "2026-12-03",
+        "category": "ファッション・セレクトショップ（期間限定ポップアップ）"
+      },
+      {
+        "name": "The Stellar Holiday Co. POP-UP（渋谷PARCO）",
+        "prefecture": "東京都",
+        "city": "渋谷区",
+        "opening_date": "2026-12-04",
+        "category": "期間限定ポップアップ（オリジナルブランド）"
+      },
+      {
+        "name": "The Stellar Holiday Co. POP-UP（心斎橋PARCO）",
+        "prefecture": "大阪府",
+        "city": "大阪市中央区",
+        "opening_date": "2026-12-18",
+        "category": "期間限定ポップアップ（オリジナルブランド）"
+      }
+    ],
+    "existing_records_preserved": true
+  },
+  "source_checks": [
+    {
+      "source": "エルソニック株式会社 公式発表「サンキューマート イオンモール和歌山店」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000853.000002319.html",
+      "published": "2026-11-27",
+      "opening_date": "2026-12-12",
+      "result": "店名、期間限定出店期間、所在地を確認。開始日12月12日を採用。本文中に曜日表記の不一致があるため、日付表記と他の同一発表箇所を照合した。"
+    },
+    {
+      "source": "株式会社パルコ 公式発表「The Stellar Holiday Co. POP-UP 2026」",
+      "url": "https://prtimes.jp/main/html/rd/p/000004166.000003639.html",
+      "published": "2026-11-13",
+      "opening_dates": [
+        "2026-12-04",
+        "2026-12-18"
+      ],
+      "result": "渋谷PARCO会場と心斎橋PARCO会場の会期開始日、施設住所を確認し、2会場を別レコードとして追加。"
+    },
+    {
+      "source": "AVA 公式イベント情報「POPUPストア OLD ENGLAND」",
+      "url": "https://www.ana-ava.com/news/popup%E3%82%B9%E3%83%88%E3%82%A2-%E3%80%8Cold-england%E3%80%8D%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9Aopen/",
+      "published": "2026-11-26",
+      "opening_date": "2026-12-03",
+      "result": "期間、AVA 2階イベントスペース、松山市一番町3丁目2-1の所在地を施設公式情報で確認。"
+    },
+    {
+      "source": "ローソン公式 全国新店情報",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "checked": "2026-11-29",
+      "result": "12月1日〜12月8日の公式掲載店舗を照合。パークタワー川口本町（12月8日）は既存登録済み。"
+    },
+    {
+      "source": "日本ケンタッキー・フライド・チキン公式 12月新店情報",
+      "url": "https://japan.kfc.co.jp/news_release/8200",
+      "published": "2026-11-20",
+      "result": "掲載11店舗を照合し、すべて既存登録済み。"
+    },
+    {
+      "source": "株式会社NANKAI 公式発表「HiViE堺東」",
+      "url": "https://prtimes.jp/main/html/rd/p/000000160.000076595.html",
+      "published": "2026-11-25",
+      "result": "ライフ（HiViE堺東）は12月9日開店として既存登録済み。"
+    }
+  ],
+  "quality": {
+    "json_parse": true,
+    "item_count": 2943,
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_records": 0,
+    "date_sorted": true,
+    "added_items_present": true,
+    "existing_records_preserved": true
+  },
+  "errors": [],
+  "unresolved": [
+    {
+      "item": "JPCスポーツ教室 鈴川店",
+      "reason": "地域記事に11月29日のオープン記念見学会は記載されているが、店舗の正式な開店日そのものを明示した一次情報を確認できず、日付を推定しないため保留。",
+      "source": "https://fullpokko.com/yamagura-partner/pickup-20261120-jpc/"
+    },
+    {
+      "item": "ディープラス加古川店",
+      "reason": "「2026年12月NEW OPEN」「この冬」の案内までで、具体的な開店日は未公表。",
+      "source": "https://kakogawa-note.com/open/20261129-dplus-kakogawa/"
+    },
+    {
+      "item": "キャラスト（ニットーモール）",
+      "reason": "移転・リニューアルの情報は見つかったが、具体的な開店日を確認できず。",
+      "source": "https://saitama-city-marathon.jp/2026/11/29/kumagayasi-402/"
+    }
+  ],
+  "persistence": {
+    "latest_json_modified": true,
+    "latest_json_blob_sha_before": "d2ebc40f81d54ee56cc4186f43385bbe3d1d012d",
+    "latest_json_blob_sha_after": "e7204376fcc0072b8d1481099ce8e24c4d6efa13",
+    "latest_json_commit_sha": "c73f864fb801d820cf35bc9b19280a13712bf37b",
+    "latest_json_verified_by_refetch": true,
+    "log_saved": false,
+    "log_path": "json/logs/20261129T101806.json",
+    "log_verified_by_refetch": false
+  }
+}
