@@ -1,0 +1,63 @@
+{
+  "run_at": "2026-11-29T21:11:24+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "source_checks": [
+    {
+      "name": "Lawson official new-store list",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "scope": "42 listed candidates from Dec 1–11, including the Dec 8 Park Tower Kawaguchi Honcho listing",
+      "result": "all checked candidates already represented in latest.json"
+    },
+    {
+      "name": "Shabuyo / Skylark official store list",
+      "url": "https://store-info.skylark.co.jp/syabuyo/list/",
+      "scope": "Current new-store list including Nov 29 and December openings",
+      "result": "checked candidates already represented"
+    },
+    {
+      "name": "Sendai PARCO official announcement",
+      "url": "https://prtimes.jp/main/html/rd/p/000004155.000003639.html",
+      "scope": "December 3, December 10 and January 28 openings",
+      "result": "checked candidates already represented"
+    },
+    {
+      "name": "Kirimatsuya official announcement",
+      "url": "https://www.kirimatsuya.com/news-newopen",
+      "scope": "Grand opening December 1",
+      "result": "already represented"
+    },
+    {
+      "name": "Gong Cha official press-release archive",
+      "url": "https://www.gongcha.co.jp/pressrelease/",
+      "scope": "Recent store openings and relocations including December 1 and December 10",
+      "result": "checked candidates already represented"
+    }
+  ],
+  "counts": {
+    "before": 2951,
+    "after": 2951,
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "validation": {
+    "json_parse": "success",
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_groups": 0,
+    "sorted_by_opening_date": true,
+    "refetch_verified": true
+  },
+  "latest_json": {
+    "path": "json/latest.json",
+    "updating_timestamp_only": true,
+    "blob_sha": "58ecfec3742e86b3390c2441555df5919da3a04a",
+    "commit_sha": "8f416bfaaf61e085c6f16cf3c38881314df3ddfe",
+    "verified": true
+  },
+  "notes": [
+    "14 normalized name-variation groups remain unmerged; no deletion or correction was made.",
+    "This was a focused source check, not exhaustive nationwide coverage."
+  ]
+}
