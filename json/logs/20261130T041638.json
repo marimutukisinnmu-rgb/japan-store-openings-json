@@ -1,0 +1,56 @@
+{
+  "run_at": "2026-11-30T04:16:38+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "source_checks": [
+    {
+      "name": "ローソン公式全国新店情報",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "scope": "2026-12-01〜2026-12-11の42候補",
+      "result": "照合した42候補すべて日付・名称で既存JSONに一致。追加なし"
+    },
+    {
+      "name": "ビッグ・エー公式",
+      "url": "https://www.biga.co.jp/open-renewal/11%E6%9C%8828%E6%97%A5%EF%BC%88%E5%9C%9F%EF%BC%89%E3%83%93%E3%83%83%E3%82%B0%E3%83%BB%E3%82%A8%E3%83%BC%E6%B8%85%E7%80%AC%E9%A7%85%E5%8C%97%E5%8F%A3%E5%BA%97%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3/",
+      "scope": "ビッグ・エー清瀬駅北口店（2026-11-28）",
+      "result": "既存JSONに同日・同店舗の表記違い2件を確認。追加なし"
+    },
+    {
+      "name": "キルフェボン公式",
+      "url": "https://www.quil-fait-bon.com/blogs/news/shinjuku-open-2026",
+      "scope": "キル フェ ボン新宿（2026-11-28）",
+      "result": "既存JSONに登録済み。追加なし"
+    },
+    {
+      "name": "ファッズ発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000284.000070373.html",
+      "scope": "新時代 西新宿1丁目店（2026-11-30）",
+      "result": "既存JSONに登録済み。追加なし"
+    }
+  ],
+  "counts": {
+    "before": 2963,
+    "after": 2963,
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "added": [],
+  "notes": [
+    "ビッグ・エー清瀬駅北口店は同日・同店舗の表記違い2件が既存登録。正規化重複候補として記録するが、今回削除・統合は行わない。"
+  ],
+  "validation": {
+    "json_parse": "success",
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_keys": 0,
+    "sorted_by_opening_date": true,
+    "refetch_verified_pending": true
+  },
+  "latest_json": {
+    "path": "json/latest.json",
+    "blob_sha": "2f500bde2572fb4de9cce74c8fcc13b57828be94",
+    "commit_sha": "2970b5075b56f17540c88a6430e45beb03397a2c",
+    "verified": false
+  }
+}
