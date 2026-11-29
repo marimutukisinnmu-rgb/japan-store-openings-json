@@ -1,0 +1,61 @@
+{
+  "run_at": "2026-11-30T01:18:00+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "source_checks": [
+    {
+      "name": "ローソン公式全国新店情報",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "scope": "2026-12-01〜2026-12-11掲載の42候補",
+      "result": "全42候補を既存JSONと日付・都道府県・市区・店名で照合し、すべて一致。追加なし"
+    },
+    {
+      "name": "カッパ・クリエイト公式発表",
+      "url": "https://www.kappa-create.co.jp/blog/wp-content/uploads/2026/10/m20261030_shimoakae-1.pdf",
+      "scope": "かっぱ寿司 富山下赤江店; 2026-12-04 opening in Toyama city",
+      "result": "公式発表確認。既存JSONに登録済み、重複追加なし"
+    },
+    {
+      "name": "地域報道・盛岡TSUTAYA候補",
+      "url": "https://morioka.goguynet.jp/2026/11/27/tullys-morioka-tsutaya/",
+      "scope": "タリーズコーヒー MORIOKA TSUTAYA店; 2026-12-04 opening reported",
+      "result": "二次情報で候補確認。直接の運営元発表を確認できず未追加・未確認扱い"
+    }
+  ],
+  "additional_checks": [
+    {
+      "name": "ローソン42候補",
+      "result": "すべて既存データと一致。重複なし"
+    },
+    {
+      "name": "かっぱ寿司 富山下赤江店",
+      "result": "公式発表照合済み、既存登録済み"
+    },
+    {
+      "name": "タリーズコーヒー MORIOKA TSUTAYA店",
+      "result": "二次情報のみで直接公式確認不足のため追加保留"
+    }
+  ],
+  "counts": {
+    "before": 2963,
+    "after": 2963,
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "added": [],
+  "validation": {
+    "json_parse": "success",
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_keys": 0,
+    "sorted_by_opening_date": true,
+    "refetch_verified": true
+  },
+  "latest_json": {
+    "path": "json/latest.json",
+    "blob_sha": "429498a453915ec1c4e4f32a95e9cc52bafc02fd",
+    "commit_sha": "2e7c2b6c737a33780173416bb1e8d073e3b07c66",
+    "verified": true
+  }
+}
