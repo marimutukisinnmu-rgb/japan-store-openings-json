@@ -1,0 +1,126 @@
+{
+  "run_at": "2026-11-30T00:14:14+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "source_checks": [
+    {
+      "name": "株式会社MRホールディングス公式発表",
+      "url": "https://prtimes.jp/main/html/rd/p/000000046.000103105.html",
+      "scope": "大衆焼肉屋まるよし 四ツ橋店; 2026-11-29 opening in Osaka-shi Nishi-ku",
+      "result": "new record added"
+    },
+    {
+      "name": "JPCスポーツ教室公式店舗一覧・鈴川店ページ",
+      "url": "https://jpc-sports.com/stores/; https://jpc-sports.com/suzukawa/",
+      "scope": "JPCスポーツ教室 鈴川店; 2026-11-29 opening in Yamagata-shi Suzukawa",
+      "result": "new record added"
+    },
+    {
+      "name": "串カツ田中公式発表・公式店舗情報",
+      "url": "https://www.kushi-tanaka.com/news/entry/3397; https://restaurant.kushi-tanaka.com/detail/0254/",
+      "scope": "串カツ田中 横須賀中央東口店; 2026-11-30 opening in Yokosuka, Kanagawa",
+      "result": "new record added"
+    },
+    {
+      "name": "埼玉マガジン現地掲示確認記事",
+      "url": "https://saitama-city-marathon.jp/2026/11/29/sakadosi-612/",
+      "scope": "買取大吉 坂戸千代田店; 2026-12-01 opening in Sakado, Saitama; opening date sign reported",
+      "result": "new record added; secondary local source"
+    },
+    {
+      "name": "埼玉マガジン移転スケジュール記事",
+      "url": "https://saitama-city-marathon.jp/2026/11/29/kumagayasi-402/",
+      "scope": "キャラスト; 2026-12-04 relocation/reopening within Nitto Mall 2F, Kumagaya, Saitama",
+      "result": "new record added; secondary local source"
+    },
+    {
+      "name": "埼玉マガジン現地休業掲示確認記事",
+      "url": "https://saitama-city-marathon.jp/2026/11/27/kawagoesi-1085/",
+      "scope": "中華そば 四つ葉（川越藤間店）; 2026-12-28 conversion/reopening in Kawagoe, Saitama",
+      "result": "new record added; secondary local source"
+    }
+  ],
+  "additional_checks": [
+    {
+      "name": "トンちゃんラーメン",
+      "result": "already present; no duplicate"
+    },
+    {
+      "name": "串カツ田中 本八戸店",
+      "result": "already present; no duplicate"
+    },
+    {
+      "name": "ドラえもん未来デパート（リニューアル）",
+      "result": "already present; no duplicate"
+    },
+    {
+      "name": "アエナ フレスポ八潮",
+      "result": "not added; date/location surfaced from a recruitment listing via secondary report, not sufficiently corroborated with a direct official announcement"
+    }
+  ],
+  "counts": {
+    "before": 2957,
+    "after": 2963,
+    "added": 6,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "added": [
+    {
+      "name": "大衆焼肉屋まるよし 四ツ橋店",
+      "prefecture": "大阪府",
+      "city": "大阪市西区",
+      "opening_date": "2026-11-29",
+      "category": "焼肉店"
+    },
+    {
+      "name": "JPCスポーツ教室 鈴川店",
+      "prefecture": "山形県",
+      "city": "山形市",
+      "opening_date": "2026-11-29",
+      "category": "スポーツ教室"
+    },
+    {
+      "name": "串カツ田中 横須賀中央東口店",
+      "prefecture": "神奈川県",
+      "city": "横須賀市",
+      "opening_date": "2026-11-30",
+      "category": "串カツ・居酒屋"
+    },
+    {
+      "name": "買取大吉 坂戸千代田店",
+      "prefecture": "埼玉県",
+      "city": "坂戸市",
+      "opening_date": "2026-12-01",
+      "category": "買取専門店"
+    },
+    {
+      "name": "キャラスト（ニットーモール移転リニューアル）",
+      "prefecture": "埼玉県",
+      "city": "熊谷市",
+      "opening_date": "2026-12-04",
+      "category": "キャラクターグッズ店（館内移転・リニューアル）"
+    },
+    {
+      "name": "中華そば 四つ葉（川越藤間店）",
+      "prefecture": "埼玉県",
+      "city": "川越市",
+      "opening_date": "2026-12-28",
+      "category": "ラーメン店（業態転換・リニューアル）"
+    }
+  ],
+  "validation": {
+    "json_parse": "success",
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_keys": 0,
+    "sorted_by_opening_date": true,
+    "refetch_verified": true
+  },
+  "latest_json": {
+    "path": "json/latest.json",
+    "blob_sha": "fa7cbe6dc0f791891be045bfc87579f494b09942",
+    "commit_sha": "d8770e29a5f6549164f651aa9422e2402be4845c",
+    "verified": true
+  }
+}
