@@ -1,0 +1,269 @@
+{
+  "run_at": "2026-11-29T13:19:34+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "status": "no_change",
+  "target": "json/latest.json",
+  "before": {
+    "item_count": 2945,
+    "blob_sha": "406769d3a64d4fb1599f4bba9b0fabfc9a7f6c71",
+    "updatetime": "2026-11-29T11:16:55+09:00"
+  },
+  "changes": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0,
+    "after_item_count": 2945,
+    "added_items": [],
+    "existing_records_preserved": true
+  },
+  "source_checks": [
+    {
+      "source": "ローソン公式 全国新店情報",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "checked": "2026-11-29",
+      "result": "12月1〜11日の掲載候補を照合。該当候補は既存JSONに登録済み。"
+    },
+    {
+      "source": "日本ケンタッキー・フライド・チキン公式",
+      "url": "https://japan.kfc.co.jp/news_release/8200",
+      "published": "2026-11-20",
+      "result": "12月の11店舗一覧を照合。該当候補は既存JSONに登録済み。"
+    },
+    {
+      "source": "東急株式会社公式発表 エトモ菊名",
+      "url": "https://prtimes.jp/main/html/rd/p/000001406.000010686.html",
+      "published": "2026-11-05",
+      "opening_date": "2026-12-04",
+      "result": "新規・リニューアル6店舗と継続営業3店舗を照合。登録対象は既存JSONに記録済み。"
+    },
+    {
+      "source": "仙台PARCO公式発表 パルイチ",
+      "url": "https://prtimes.jp/main/html/rd/p/000004155.000003639.html",
+      "published": "2026-11-05",
+      "result": "12月3日・10日、2027年1月28日の店舗候補を照合。既存JSONに登録済み。"
+    },
+    {
+      "source": "その他公式発表・公式店舗情報",
+      "checked": "2026-11-29",
+      "result": "Paul’s Tea Shop、冷麺 to カルビなど前回から確認した候補も既存JSONに登録済み。新規追加候補なし。"
+    }
+  ],
+  "validation": {
+    "json_parse": true,
+    "item_count": 2945,
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "date_sort_violations": 0,
+    "normalized_name_duplicate_groups": 14,
+    "duplicate_groups": [
+      [
+        {
+          "name": "らかんスタジオ Finelight 前橋店",
+          "opening_date": "2026-11-02",
+          "prefecture": "群馬県",
+          "city": "前橋市"
+        },
+        {
+          "name": "らかんスタジオ Finelight前橋店",
+          "opening_date": "2026-11-02",
+          "prefecture": "群馬県",
+          "city": "前橋市"
+        }
+      ],
+      [
+        {
+          "name": "ロンハーマン タカシマヤ ゲートタワーモール店",
+          "opening_date": "2026-11-13",
+          "prefecture": "愛知県",
+          "city": "名古屋市中村区"
+        },
+        {
+          "name": "ロンハーマン タカシマヤゲートタワーモール店",
+          "opening_date": "2026-11-13",
+          "prefecture": "愛知県",
+          "city": "名古屋市中村区"
+        }
+      ],
+      [
+        {
+          "name": "無印良品 久喜吉羽",
+          "opening_date": "2026-11-20",
+          "prefecture": "埼玉県",
+          "city": "久喜市"
+        },
+        {
+          "name": "無印良品久喜吉羽",
+          "opening_date": "2026-11-20",
+          "prefecture": "埼玉県",
+          "city": "久喜市"
+        }
+      ],
+      [
+        {
+          "name": "スープカレーSAMA 羽田空港店",
+          "opening_date": "2026-11-20",
+          "prefecture": "東京都",
+          "city": "大田区"
+        },
+        {
+          "name": "スープカレーSAMA羽田空港店",
+          "opening_date": "2026-11-20",
+          "prefecture": "東京都",
+          "city": "大田区"
+        }
+      ],
+      [
+        {
+          "name": "高価買取おたからや サンリブきふね店",
+          "opening_date": "2026-11-23",
+          "prefecture": "福岡県",
+          "city": "北九州市小倉北区"
+        },
+        {
+          "name": "高価買取おたからやサンリブきふね店",
+          "opening_date": "2026-11-23",
+          "prefecture": "福岡県",
+          "city": "北九州市小倉北区"
+        }
+      ],
+      [
+        {
+          "name": "ゴンチャ 豊田 T-FACE店",
+          "opening_date": "2026-11-27",
+          "prefecture": "愛知県",
+          "city": "豊田市"
+        },
+        {
+          "name": "ゴンチャ 豊田T-FACE店",
+          "opening_date": "2026-11-27",
+          "prefecture": "愛知県",
+          "city": "豊田市"
+        }
+      ],
+      [
+        {
+          "name": "北野エース 山形屋店",
+          "opening_date": "2026-11-28",
+          "prefecture": "鹿児島県",
+          "city": "鹿児島市"
+        },
+        {
+          "name": "北野エース山形屋店",
+          "opening_date": "2026-11-28",
+          "prefecture": "鹿児島県",
+          "city": "鹿児島市"
+        }
+      ],
+      [
+        {
+          "name": "堂島ロールCanvas（大丸梅田店）",
+          "opening_date": "2026-11-28",
+          "prefecture": "大阪府",
+          "city": "大阪市北区"
+        },
+        {
+          "name": "堂島ロール Canvas（大丸梅田店）",
+          "opening_date": "2026-12-01",
+          "prefecture": "大阪府",
+          "city": "大阪市北区"
+        }
+      ],
+      [
+        {
+          "name": "ビッグ・エー 清瀬駅北口店",
+          "opening_date": "2026-11-28",
+          "prefecture": "東京都",
+          "city": "清瀬市"
+        },
+        {
+          "name": "ビッグ・エー清瀬駅北口店",
+          "opening_date": "2026-11-28",
+          "prefecture": "東京都",
+          "city": "清瀬市"
+        }
+      ],
+      [
+        {
+          "name": "PAPABUBBLE 大丸梅田店",
+          "opening_date": "2026-12-01",
+          "prefecture": "大阪府",
+          "city": "大阪市北区"
+        },
+        {
+          "name": "PAPABUBBLE（大丸梅田店）",
+          "opening_date": "2026-12-01",
+          "prefecture": "大阪府",
+          "city": "大阪市北区"
+        }
+      ],
+      [
+        {
+          "name": "バースデイ FUKUOKA TENJIN(しまむら FUKUOKA TENJIN内)店",
+          "opening_date": "2026-12-02",
+          "prefecture": "福岡県",
+          "city": "福岡市中央区"
+        },
+        {
+          "name": "バースデイ FUKUOKA TENJIN(しまむらFUKUOKA TENJIN内)店",
+          "opening_date": "2026-12-02",
+          "prefecture": "福岡県",
+          "city": "福岡市中央区"
+        }
+      ],
+      [
+        {
+          "name": "うなぎ四代目菊川 新宿東口店",
+          "opening_date": "2026-12-04",
+          "prefecture": "東京都",
+          "city": "新宿区"
+        },
+        {
+          "name": "うなぎ四代目菊川（新宿東口店）",
+          "opening_date": "2026-12-04",
+          "prefecture": "東京都",
+          "city": "新宿区"
+        }
+      ],
+      [
+        {
+          "name": "MEGA ドン・キホーテ Olympic 洋光台店",
+          "opening_date": "2026-12-10",
+          "prefecture": "神奈川県",
+          "city": "横浜市磯子区"
+        },
+        {
+          "name": "MEGAドン・キホーテ Olympic 洋光台店",
+          "opening_date": "2026-12-10",
+          "prefecture": "神奈川県",
+          "city": "横浜市磯子区"
+        }
+      ],
+      [
+        {
+          "name": "ゴンチャ 富山 MAROOT店",
+          "opening_date": "2026-12-10",
+          "prefecture": "富山県",
+          "city": "富山市"
+        },
+        {
+          "name": "ゴンチャ 富山MAROOT店",
+          "opening_date": "2026-12-10",
+          "prefecture": "富山県",
+          "city": "富山市"
+        }
+      ]
+    ],
+    "existing_records_preserved": true
+  },
+  "errors": [],
+  "unconfirmed": [
+    "新規追加候補は確認されず。",
+    "表記ゆれの正規化重複候補は12組。削除・統合は行わず保留。"
+  ],
+  "latest_json_write": false,
+  "latest_json_refetch_verified": true,
+  "log_saved": false,
+  "log_verified_by_refetch": false
+}
