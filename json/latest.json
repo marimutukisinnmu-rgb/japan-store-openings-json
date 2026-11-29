@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-11-30T05:20:10+09:00",
+  "updatetime": "2026-11-30T06:10:36+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -16083,6 +16083,13 @@
       "category": "油そば専門店"
     },
     {
+      "name": "JPCスポーツ教室 鈴川店",
+      "prefecture": "山形県",
+      "city": "山形市",
+      "opening_date": "2026-11-29",
+      "category": "スポーツ教室"
+    },
+    {
       "name": "PAÑPURI WELLNESS SUITE",
       "prefecture": "東京都",
       "city": "港区",
@@ -16118,13 +16125,6 @@
       "category": "喫茶店・カフェ"
     },
     {
-      "name": "新時代 青森弘前店",
-      "prefecture": "青森県",
-      "city": "弘前市",
-      "opening_date": "2026-11-29",
-      "category": "居酒屋"
-    },
-    {
       "name": "大衆焼肉屋まるよし 四ツ橋店",
       "prefecture": "大阪府",
       "city": "大阪市西区",
@@ -16132,11 +16132,11 @@
       "category": "焼肉店"
     },
     {
-      "name": "JPCスポーツ教室 鈴川店",
-      "prefecture": "山形県",
-      "city": "山形市",
+      "name": "新時代 青森弘前店",
+      "prefecture": "青森県",
+      "city": "弘前市",
       "opening_date": "2026-11-29",
-      "category": "スポーツ教室"
+      "category": "居酒屋"
     },
     {
       "name": "chocoZAP 足立西保木間",
@@ -16167,6 +16167,13 @@
       "category": "カフェ・レストラン"
     },
     {
+      "name": "PISOLAひばりが丘店",
+      "prefecture": "東京都",
+      "city": "西東京市",
+      "opening_date": "2026-11-30",
+      "category": "イタリアンレストラン"
+    },
+    {
       "name": "The Visitor Place",
       "prefecture": "東京都",
       "city": "千代田区",
@@ -16186,6 +16193,13 @@
       "city": "大阪市阿倍野区",
       "opening_date": "2026-11-30",
       "category": "洋菓子店（リフレッシュオープン）"
+    },
+    {
+      "name": "ゴディバ アーバンドック ららぽーと豊洲店",
+      "prefecture": "東京都",
+      "city": "江東区",
+      "opening_date": "2026-11-30",
+      "category": "チョコレート専門店（新スタイル店舗）"
     },
     {
       "name": "すき家 札幌平岡店",
@@ -16251,6 +16265,13 @@
       "category": "串カツ・居酒屋"
     },
     {
+      "name": "串カツ田中 横須賀中央東口店",
+      "prefecture": "神奈川県",
+      "city": "横須賀市",
+      "opening_date": "2026-11-30",
+      "category": "串カツ・居酒屋"
+    },
+    {
       "name": "天神シャングリラ",
       "prefecture": "福岡県",
       "city": "福岡市中央区",
@@ -16312,13 +16333,6 @@
       "city": "渋谷区",
       "opening_date": "2026-11-30",
       "category": "鮨割烹（リニューアル）"
-    },
-    {
-      "name": "串カツ田中 横須賀中央東口店",
-      "prefecture": "神奈川県",
-      "city": "横須賀市",
-      "opening_date": "2026-11-30",
-      "category": "串カツ・居酒屋"
     },
     {
       "name": "9090 / 9090 girl（三井アウトレットパーク入間）",
@@ -16867,18 +16881,18 @@
       "category": "レストラン（新業態）"
     },
     {
-      "name": "鳥〇食堂×タニタカフェ イオンモール広島府中店",
-      "prefecture": "広島県",
-      "city": "安芸郡府中町",
-      "opening_date": "2026-12-01",
-      "category": "鶏料理・定食・カフェ"
-    },
-    {
       "name": "買取大吉 坂戸千代田店",
       "prefecture": "埼玉県",
       "city": "坂戸市",
       "opening_date": "2026-12-01",
       "category": "買取専門店"
+    },
+    {
+      "name": "鳥〇食堂×タニタカフェ イオンモール広島府中店",
+      "prefecture": "広島県",
+      "city": "安芸郡府中町",
+      "opening_date": "2026-12-01",
+      "category": "鶏料理・定食・カフェ"
     },
     {
       "name": "3COINS+plus イオンモール京都桂川店",
@@ -17637,6 +17651,13 @@
       "category": "トレーディングカードゲーム公式ショップ"
     },
     {
+      "name": "キャラスト（ニットーモール移転リニューアル）",
+      "prefecture": "埼玉県",
+      "city": "熊谷市",
+      "opening_date": "2026-12-04",
+      "category": "キャラクターグッズ店（館内移転・リニューアル）"
+    },
+    {
       "name": "ケンタッキーフライドチキン アピタ刈谷店",
       "prefecture": "愛知県",
       "city": "刈谷市",
@@ -17908,13 +17929,6 @@
       "city": "中央区",
       "opening_date": "2026-12-04",
       "category": "食品専門店・体験型ショップ"
-    },
-    {
-      "name": "キャラスト（ニットーモール移転リニューアル）",
-      "prefecture": "埼玉県",
-      "city": "熊谷市",
-      "opening_date": "2026-12-04",
-      "category": "キャラクターグッズ店（館内移転・リニューアル）"
     },
     {
       "name": "Acalie Tokyo（アカリエ トウキョウ）",
