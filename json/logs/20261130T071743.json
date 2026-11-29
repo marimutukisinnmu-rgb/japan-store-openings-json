@@ -1,0 +1,86 @@
+{
+  "run_at": "2026-11-30T07:17:43+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "source_file": "json/latest.json",
+  "previous_count": 2965,
+  "updated_count": 2969,
+  "added": [
+    {
+      "name": "NUIR VINTAGE SHIBUYA",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "opening_date": "2026-12-01",
+      "category": "ヴィンテージブランドショップ（グランドオープン）"
+    },
+    {
+      "name": "カインズ 八潮店",
+      "prefecture": "埼玉県",
+      "city": "八潮市",
+      "opening_date": "2026-12-02",
+      "category": "ホームセンター"
+    },
+    {
+      "name": "国産牛焼肉あみやき亭 千種店",
+      "prefecture": "愛知県",
+      "city": "名古屋市千種区",
+      "opening_date": "2026-12-02",
+      "category": "焼肉店（移転リニューアル）"
+    },
+    {
+      "name": "マクドナルド 山形西バイパス店",
+      "prefecture": "山形県",
+      "city": "山形市",
+      "opening_date": "2026-12-10",
+      "category": "ファストフード（移転）"
+    }
+  ],
+  "corrected": [],
+  "deleted": [],
+  "sources": [
+    {
+      "name": "NUIR VINTAGE公式・株式会社ペンギントレード発表",
+      "url": "https://prtimes.jp/main/html/rd/p/000000048.000106551.html",
+      "evidence": "2026-12-01グランドオープン、渋谷センター街"
+    },
+    {
+      "name": "カインズ公式店舗ページ",
+      "url": "https://map.cainz.com/detail/126/",
+      "evidence": "2026-12-02グランドオープン、埼玉県八潮市八條1567-8"
+    },
+    {
+      "name": "あみやき亭公式発表",
+      "url": "https://prtimes.jp/main/html/rd/p/000000413.000130952.html",
+      "evidence": "2026-12-02移転グランドオープン、名古屋市千種区。住所は公式発表の店舗概要に掲載"
+    },
+    {
+      "name": "株式会社ノモト（マクドナルドフランチャイズ運営）公式店舗情報",
+      "url": "https://www.nomoto-mcd.jp/store",
+      "evidence": "山形西バイパス店、2026-12-10 7時開店、山形市城西町5-35"
+    }
+  ],
+  "pending": [
+    {
+      "name": "銀だこハイボール酒場 柏西口店",
+      "opening_date": "2026-12-01",
+      "status": "酒場業態のため今回は対象外"
+    },
+    {
+      "name": "スイーツ ハナ",
+      "opening_date": "2026-11-30",
+      "status": "公式確認未完了のため追加保留"
+    }
+  ],
+  "validation": {
+    "json_parse": true,
+    "required_missing": 0,
+    "invalid_dates": 0,
+    "exact_duplicates": 0,
+    "date_sorted": true,
+    "post_update_fetch": false
+  },
+  "saved": {
+    "latest_commit": "04769ba1ad60fe1d92df8276ba38faaed61e29fa",
+    "latest_blob_sha": "5fd5f816c7a5b48befa48d0f865252cc807e735d",
+    "latest_fetch_verified": false
+  }
+}
