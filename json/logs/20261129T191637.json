@@ -1,0 +1,63 @@
+{
+  "run_at": "2026-11-29T19:16:37+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "source_checks": [
+    {
+      "name": "Lawson official nationwide new-store list",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "scope": "42 candidates listed for Dec 1-11 in current official listing",
+      "result": "all 42 matched existing latest.json records"
+    },
+    {
+      "name": "KFC Japan official December opening list",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "scope": "11 listed December openings",
+      "result": "all 11 matched existing latest.json records"
+    },
+    {
+      "name": "Kirimatsuya official opening notice",
+      "url": "https://www.kirimatsuya.com/news-newopen",
+      "scope": "December 1 grand opening",
+      "result": "candidate already present in latest.json"
+    },
+    {
+      "name": "Soup Stock Tokyo official release for 秋野テーブル",
+      "url": "https://prtimes.jp/main/html/rd/p/000000159.000062610.html",
+      "scope": "December 1 opening at Shibuya Stream",
+      "result": "candidate already present in latest.json"
+    },
+    {
+      "name": "Wendy's First Kitchen official release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000307.000059385.html",
+      "scope": "December 5 opening at Wakaba Walk",
+      "result": "candidate already present in latest.json"
+    },
+    {
+      "name": "Skylark official Shabuyo new-store list",
+      "url": "https://store-info.skylark.co.jp/syabuyo/list/",
+      "scope": "November 29 Shabuyo Ikeda Ekimae opening",
+      "result": "candidate already present in latest.json"
+    }
+  ],
+  "counts": {
+    "before": 2945,
+    "after": 2945,
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "validation": {
+    "json_parse": "success",
+    "item_count": 2945,
+    "existing_items_preserved": true,
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicates": 0,
+    "date_sorted": true,
+    "updatetime_refreshed": true
+  },
+  "notes": "No newly confirmed eligible candidates were added. The checks were targeted, not an exhaustive nationwide scan.",
+  "latest_sha_after_update": "67827620b4ff55d023abcfa23a3156029c1fd597",
+  "latest_commit": "80c8c802bf018c7d0c27b75dbe2621824c42f39f"
+}
