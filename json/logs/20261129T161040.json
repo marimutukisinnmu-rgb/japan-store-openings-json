@@ -1,0 +1,92 @@
+{
+  "run_at": "2026-11-29T16:10:40+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "status": "no_change",
+  "target": "json/latest.json",
+  "before": {
+    "item_count": 2945,
+    "blob_sha": "406769d3a64d4fb1599f4bba9b0fabfc9a7f6c71",
+    "updatetime": "2026-11-29T11:16:55+09:00"
+  },
+  "changes": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0,
+    "after_item_count": 2945,
+    "added_items": [],
+    "existing_records_preserved": true
+  },
+  "source_checks": [
+    {
+      "source": "ローソン公式全国新店情報",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "checked": "2026-11-29",
+      "result": "12月1〜11日の掲載候補を照合。確認した候補はすべて既存JSONに登録済み。"
+    },
+    {
+      "source": "フレスタ公式・よりみちフレスタ",
+      "url": "https://www.fresta.co.jp/info/32935",
+      "published": "2026-11-18",
+      "result": "11月28日開店・北広島町の候補は既存JSONに登録済み。"
+    },
+    {
+      "source": "KFC公式・12月新店情報",
+      "url": "https://japan.kfc.co.jp/news_release/8200",
+      "published": "2026-11-20",
+      "result": "公式発表の11店舗すべて既存JSONに登録済み。"
+    },
+    {
+      "source": "新時代 西新宿1丁目店・運営元公式発表",
+      "url": "https://prtimes.jp/main/html/rd/p/000000284.000070373.html",
+      "published": "2026-11-17",
+      "result": "11月30日開店の候補は既存JSONに登録済み。"
+    },
+    {
+      "source": "キル フェ ボン新宿・運営元公式発表",
+      "url": "https://prtimes.jp/main/html/rd/p/000000105.000117972.html",
+      "published": "2026-10-01",
+      "result": "11月28日開店の候補は既存JSONに登録済み。"
+    },
+    {
+      "source": "ANELLA CAFE 沼津原店・運営元公式発表",
+      "url": "https://prtimes.jp/main/html/rd/p/000000053.000049799.html",
+      "published": "2026-11-28",
+      "result": "11月28日開店の候補は既存JSONに登録済み。"
+    },
+    {
+      "source": "CRISP SALAD WORKS 秋葉原UDX店・運営元公式発表",
+      "url": "https://prtimes.jp/main/html/rd/p/000000138.000037550.html",
+      "published": "2026-11-26",
+      "result": "12月10日開店の候補は既存JSONに登録済み。"
+    },
+    {
+      "source": "WithGreen 光が丘IMA店・運営元公式発表",
+      "url": "https://prtimes.jp/main/html/rd/p/000000126.000018848.html",
+      "published": "2026-11-04",
+      "result": "11月26日開店の候補は既存JSONに登録済み。"
+    }
+  ],
+  "validation": {
+    "json_parse": true,
+    "item_count": 2945,
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "date_sort_violations": 0,
+    "exact_duplicates": 0,
+    "normalized_name_duplicate_groups": 14,
+    "existing_records_preserved": true
+  },
+  "errors": [],
+  "unconfirmed": [],
+  "task_state_check": {
+    "is_enabled": true,
+    "schedule": "hourly at minute 15",
+    "timezone": "Asia/Tokyo",
+    "next_run_time": "2026-11-29T16:15:00+09:00",
+    "last_run_status": "in_progress",
+    "last_run_started_at": "2026-11-29T16:10:39.520975+00:00",
+    "note": "今回の実行は管理情報上in_progress。タスクは有効状態で、スケジュール設定は変更していない。"
+  }
+}
