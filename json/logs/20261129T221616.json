@@ -1,0 +1,91 @@
+{
+  "run_at": "2026-11-29T22:16:16+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "branch": "main",
+  "source_checks": [
+    {
+      "name": "Lawson official new-store list",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "scope": "December 1–11 listed stores",
+      "result": "checked candidate records already represented"
+    },
+    {
+      "name": "KFC Japan official December store-opening release",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "scope": "December store list",
+      "result": "checked candidate records already represented"
+    },
+    {
+      "name": "Sendai PARCO official announcement",
+      "url": "https://prtimes.jp/main/html/rd/p/000004155.000003639.html",
+      "scope": "December 3, December 10 and January 28 openings",
+      "result": "checked candidate records already represented"
+    },
+    {
+      "name": "Beyond Tsukiji Holdings announcement",
+      "url": "https://adv.tokyo-np.co.jp/prtimes/article234539/",
+      "scope": "炭火焼肉 一宮; December 1 opening in Tokyo Chuo-ku",
+      "result": "new record added"
+    },
+    {
+      "name": "新富商事 official press release via PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000001.000194923.html",
+      "scope": "キングマート糸島店; December 19 opening in Itoshima, Fukuoka",
+      "result": "new record added"
+    },
+    {
+      "name": "SRS Holdings official release and store list",
+      "url": "https://prtimes.jp/main/html/rd/p/000001084.000122416.html",
+      "scope": "玉子焼・お出汁ひまわり アルプラザ宇治東店; date confirmed as 2026-11-28 via title and store list",
+      "result": "new record added; body contains a year inconsistency, so 2026 date was cross-checked with store listing"
+    }
+  ],
+  "counts": {
+    "before": 2951,
+    "after": 2954,
+    "added": 3,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "added": [
+    {
+      "name": "玉子焼・お出汁ひまわり アルプラザ宇治東店",
+      "prefecture": "京都府",
+      "city": "宇治市",
+      "opening_date": "2026-11-28",
+      "category": "和食・玉子焼（明石焼）"
+    },
+    {
+      "name": "炭火焼肉 一宮",
+      "prefecture": "東京都",
+      "city": "中央区",
+      "opening_date": "2026-12-01",
+      "category": "焼肉店"
+    },
+    {
+      "name": "キングマート糸島店",
+      "prefecture": "福岡県",
+      "city": "糸島市",
+      "opening_date": "2026-12-19",
+      "category": "クレーンゲーム専門店"
+    }
+  ],
+  "validation": {
+    "json_parse": "success",
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_keys": 0,
+    "sorted_by_opening_date": true,
+    "refetch_verified": true
+  },
+  "latest_json": {
+    "path": "json/latest.json",
+    "blob_sha": "d6e6a8feaa9aee698d6ed3565351a68cfdb6d35f",
+    "commit_sha": "be2c63024d10438717fc75901b1ee6f9a42552c4",
+    "verified": true
+  },
+  "notes": [
+    "Focused source check, not exhaustive nationwide coverage.",
+    "No existing records were deleted or corrected."
+  ]
+}
