@@ -1,0 +1,165 @@
+{
+  "run_at": "2026-11-30T15:14:25+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "path": "json/latest.json",
+  "result": "no confirmed new entries or corrections; metadata timestamp refreshed",
+  "before_count": 2970,
+  "after_count": 2970,
+  "additions": 0,
+  "corrections": 0,
+  "deletions": 0,
+  "updatetime": "2026-11-30T15:14:25+09:00",
+  "checks": {
+    "json_parse": "passed",
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_keys": 0,
+    "date_sorted": true,
+    "re_fetch": "passed",
+    "re_fetch_count": 2970
+  },
+  "candidate_checks": [
+    {
+      "name": "ローソン 札幌南１４条西十二丁目",
+      "date": "2026-12-02",
+      "found": true
+    },
+    {
+      "name": "ローソン 北広島青葉町",
+      "date": "2026-12-03",
+      "found": true
+    },
+    {
+      "name": "ローソン 苫小牧音羽町",
+      "date": "2026-12-03",
+      "found": true
+    },
+    {
+      "name": "ローソン 仙台長町南一丁目",
+      "date": "2026-12-03",
+      "found": true
+    },
+    {
+      "name": "ローソン 向日寺戸",
+      "date": "2026-12-03",
+      "found": true
+    },
+    {
+      "name": "ローソン Ｈ中野弥生町二丁目",
+      "date": "2026-12-03",
+      "found": true
+    },
+    {
+      "name": "ローソン 木津山田川",
+      "date": "2026-12-04",
+      "found": true
+    },
+    {
+      "name": "ローソン 早稲田鶴巻町",
+      "date": "2026-12-04",
+      "found": true
+    },
+    {
+      "name": "パークタワー川口本町",
+      "date": "2026-12-08",
+      "found": true
+    },
+    {
+      "name": "ローソン 札幌琴似１条一丁目",
+      "date": "2026-12-10",
+      "found": true
+    },
+    {
+      "name": "ローソン 姫路北条一丁目",
+      "date": "2026-12-10",
+      "found": true
+    },
+    {
+      "name": "ローソン 岐阜鏡島南二丁目",
+      "date": "2026-12-11",
+      "found": true
+    },
+    {
+      "name": "ローソン 台東清川二丁目",
+      "date": "2026-12-11",
+      "found": true
+    },
+    {
+      "name": "かざぐるま with LAWSON",
+      "date": "2026-12-11",
+      "found": true
+    },
+    {
+      "name": "ケンタッキーフライドチキン アピタ刈谷店",
+      "date": "2026-12-04",
+      "found": true
+    },
+    {
+      "name": "ケンタッキーフライドチキン イオンモール姫路大津店",
+      "date": "2026-12-05",
+      "found": true
+    },
+    {
+      "name": "ケンタッキーフライドチキン イズミヤ千里丘店",
+      "date": "2026-12-10",
+      "found": true
+    },
+    {
+      "name": "ケンタッキーフライドチキン 尾張旭店",
+      "date": "2026-12-11",
+      "found": true
+    },
+    {
+      "name": "ケンタッキーフライドチキン 麻布十番店",
+      "date": "2026-12-15",
+      "found": true
+    },
+    {
+      "name": "ケンタッキーフライドチキン フジグラン広島店",
+      "date": "2026-12-19",
+      "found": true
+    },
+    {
+      "name": "ケンタッキーフライドチキン 祖師ヶ谷大蔵店",
+      "date": "2026-12-29",
+      "found": true
+    },
+    {
+      "name": "ケンタッキーフライドチキン イオン小平店",
+      "date": "2026-12-29",
+      "found": true
+    },
+    {
+      "name": "ケンタッキーフライドチキン 新小岩駅南口店",
+      "date": "2026-12-30",
+      "found": true
+    },
+    {
+      "name": "ケンタッキーフライドチキン 玉出南港通り店",
+      "date": "2026-12-30",
+      "found": true
+    },
+    {
+      "name": "ケンタッキーフライドチキン イオンモール幕張新都心エキマエモール店",
+      "date": "2026-12-30",
+      "found": true
+    }
+  ],
+  "sources": [
+    {
+      "name": "Lawson official nationwide new-store list",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "note": "December 1-14 entries including December 8 Park Tower Kawaguchi-Honcho and December 11 stores were compared with existing records; no additions."
+    },
+    {
+      "name": "KFC Japan official December new-store announcement",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "note": "All 11 announced December stores were compared with existing records; matched, no additions."
+    }
+  ],
+  "limitations": "Focused source comparison, not a comprehensive nationwide search. No unconfirmed candidates were added.",
+  "github": {
+    "latest_json_commit": "36567282f37623b73387d79bdaba8778bc93dfd5",
+    "latest_json_blob": "ed2dfdcfc3ee429a55ce4089d15c4988ae85c125"
+  }
+}
