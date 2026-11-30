@@ -1,0 +1,32 @@
+{
+  "run_at": "2026-11-30T11:11:05+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "source_file": "json/latest.json",
+  "previous_count": 2970,
+  "updated_count": 2970,
+  "added": [],
+  "corrected": [],
+  "deleted": [],
+  "sources": [
+    {
+      "name": "Reviewed public opening-information sources (restricted venue categories excluded)",
+      "url": null,
+      "evidence": "No new candidate was added in this run; only metadata timestamp refreshed. Review scope was limited and not nationwide exhaustive."
+    }
+  ],
+  "pending": [],
+  "validation": {
+    "json_parse": true,
+    "required_missing": 0,
+    "invalid_dates": 0,
+    "exact_duplicates": 0,
+    "date_sorted": true,
+    "post_update_fetch": true
+  },
+  "saved": {
+    "latest_blob_sha": "90eb16177291d029b78352d517e3fe8217a2ae32",
+    "latest_fetch_verified": true,
+    "latest_count": 2970,
+    "commit_sha": "7239724e1416678b51191815bbe0ac3c42eb0576"
+  }
+}
