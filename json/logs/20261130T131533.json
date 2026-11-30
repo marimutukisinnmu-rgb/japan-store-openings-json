@@ -1,0 +1,48 @@
+{
+  "run_at": "2026-11-30T13:15:33+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "path": "json/latest.json",
+  "result": "no confirmed new entries or corrections; metadata timestamp refreshed",
+  "before_count": 2970,
+  "after_count": 2970,
+  "additions": 0,
+  "corrections": 0,
+  "deletions": 0,
+  "updatetime": "2026-11-30T13:15:33+09:00",
+  "checks": {
+    "json_parse": "passed",
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_keys": 0,
+    "date_sorted": true,
+    "re_fetch": "passed",
+    "re_fetch_count": 2970
+  },
+  "sources": [
+    {
+      "name": "Lawson official new-store listing",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "note": "December 1-11 candidate entries compared; candidates found in the JSON already."
+    },
+    {
+      "name": "Lawson official regional listings",
+      "url": "https://www.lawson.co.jp/newstore/",
+      "note": "Regional detail pages corroborated names, dates, and municipalities for sampled candidates."
+    },
+    {
+      "name": "Kappa Sushi Toyama Shimoakae official release distributed via PR Times/30min",
+      "url": "https://30min.jp/release/prtimes/detail/853428",
+      "note": "December 4 opening and address confirmed; entry already present in JSON."
+    },
+    {
+      "name": "PPIH Robin Hood Kitashinjuku official release",
+      "url": "https://ppih.co.jp/news/pdf/news261116_rhkitashinjyuku.pdf",
+      "note": "December 1 opening confirmed; entry already present in JSON."
+    }
+  ],
+  "limitations": "Focused source comparison, not a comprehensive nationwide search. Candidates not directly confirmed were not added.",
+  "github": {
+    "latest_json_commit": "e472ebdcb47bd4674677e162c81af122f452f690",
+    "latest_json_blob": "9adccc5f10ebb14d9deea95373091e0a5b95c5b6"
+  }
+}
