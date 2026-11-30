@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-11-30T09:18:42+09:00",
+  "updatetime": "2026-11-30T10:17:37+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -16900,6 +16900,13 @@
       "city": "静岡市葵区",
       "opening_date": "2026-12-01",
       "category": "振袖・袴専門店"
+    },
+    {
+      "name": "AsiAji EQUIA北千住店",
+      "prefecture": "東京都",
+      "city": "足立区",
+      "opening_date": "2026-12-01",
+      "category": "アジア料理デリ・惣菜"
     },
     {
       "name": "3COINS+plus イオンモール京都桂川店",
