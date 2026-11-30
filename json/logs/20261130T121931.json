@@ -1,0 +1,77 @@
+{
+  "run_at": "2026-11-30T12:19:31+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "source_file": "json/latest.json",
+  "previous_count": 2970,
+  "updated_count": 2970,
+  "added": [],
+  "corrected": [],
+  "deleted": [],
+  "sources": [
+    {
+      "name": "Lawson official new-store list",
+      "url": "https://mldata.lawson.co.jp/newstore/",
+      "evidence": "December 1–3 entries reviewed; matched existing records."
+    },
+    {
+      "name": "Subway official announcement",
+      "url": "https://subway.co.jp/news/20261127_01/",
+      "evidence": "Totsuka MODI store (2026-12-02) matched existing record."
+    },
+    {
+      "name": "Doraemon Channel official",
+      "url": "https://dora-world.com/contents/4406",
+      "evidence": "Doraemon Future Department renewal (2026-12-01) matched existing record."
+    },
+    {
+      "name": "Kenelephant official press release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000168.000166988.html",
+      "evidence": "KENELE STAND LUCUA IRE (2026-12-01) matched existing record."
+    },
+    {
+      "name": "Moomin official",
+      "url": "https://www.moomin.co.jp/news/products/6af19595a80c0",
+      "evidence": "MOOMIN SHOP CASUAL EDITION Tenjin Underground Mall (2026-12-04) matched existing record."
+    },
+    {
+      "name": "Maison Kitsune Japan press release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000069.000117228.html",
+      "evidence": "Matcha Kitsune at Shinpukan (2026-12-04) matched existing record."
+    },
+    {
+      "name": "Creative Yoko official press release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000164.000045781.html",
+      "evidence": "Shirotan Funwari Store Kamakura Komachi-dori (2026-12-04) matched existing record."
+    },
+    {
+      "name": "UKCorporation official press release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000889.000062166.html",
+      "evidence": "Spalab Sasebo Matsukawa-cho (2026-12-01) matched existing record."
+    },
+    {
+      "name": "Hamacyo official",
+      "url": "https://www.hamacyo.com/",
+      "evidence": "Official page states late November; exact date not confirmed, so not added."
+    }
+  ],
+  "pending": [
+    {
+      "name": "大徳寺 浜長",
+      "reason": "Official source gives late November only; exact opening date remains unconfirmed."
+    }
+  ],
+  "validation": {
+    "json_parse": true,
+    "required_missing": 0,
+    "invalid_dates": 0,
+    "exact_duplicates": 0,
+    "date_sorted": true,
+    "post_update_fetch": true
+  },
+  "saved": {
+    "latest_blob_sha": "3037a6d526af951f7a05b4ed61fe4f6e3d4e5848",
+    "latest_fetch_verified": true,
+    "latest_count": 2970,
+    "latest_commit_sha": "23a3336671d7ee6bd48c046fc08a4df757c217ab"
+  }
+}
