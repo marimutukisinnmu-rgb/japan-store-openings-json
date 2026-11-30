@@ -1,0 +1,110 @@
+{
+  "run_at": "2026-11-30T14:11:00+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "path": "json/latest.json",
+  "result": "no confirmed new entries or corrections; metadata timestamp refreshed",
+  "before_count": null,
+  "after_count": 2970,
+  "additions": 0,
+  "corrections": 0,
+  "deletions": 0,
+  "updatetime": "2026-11-30T14:11:00+09:00",
+  "checks": {
+    "json_parse": "passed",
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_keys": 0,
+    "date_sorted": true,
+    "re_fetch": "passed",
+    "re_fetch_count": 2970,
+    "candidate_checks": [
+      {
+        "name": "ローソン 札幌川沿２条",
+        "date": "2026-12-01",
+        "found": true
+      },
+      {
+        "name": "ローソン 稲毛駅東口通",
+        "date": "2026-12-01",
+        "found": true
+      },
+      {
+        "name": "ローソン Ｓシーサイドライン新杉田駅",
+        "date": "2026-12-01",
+        "found": true
+      },
+      {
+        "name": "wanna manna大阪梅田店",
+        "date": "2026-12-02",
+        "found": true
+      },
+      {
+        "name": "コナズ珈琲 福島駅店",
+        "date": "2026-12-03",
+        "found": true
+      },
+      {
+        "name": "桐松屋",
+        "date": "2026-12-01",
+        "found": true
+      },
+      {
+        "name": "コメダ和喫茶 おかげ庵 箕面小野原店",
+        "date": "2026-12-01",
+        "found": true
+      },
+      {
+        "name": "タリーズコーヒー 広島空港ゲート店",
+        "date": "2026-12-01",
+        "found": true
+      },
+      {
+        "name": "マクドナルド 緑橋店",
+        "date": "2026-12-16",
+        "found": true
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Lawson official new-store list",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "note": "Sampled December 1-11 entries checked against existing records; sampled candidates already present."
+    },
+    {
+      "name": "wanna manna Osaka Umeda official release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000142.000036360.html",
+      "note": "December 2 opening and location confirmed; entry already present."
+    },
+    {
+      "name": "Kona's Coffee Fukushima Station official release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000063.000123082.html",
+      "note": "December 3 opening and address confirmed; entry already present."
+    },
+    {
+      "name": "Kirimatsuya official opening notice",
+      "url": "https://www.kirimatsuya.com/news-newopen",
+      "note": "December 1 grand opening confirmed; entry already present."
+    },
+    {
+      "name": "Komeda Okagean Minoh Onohara official release",
+      "url": "https://www.atpress.ne.jp/news/652774",
+      "note": "December 1 opening confirmed; entry already present."
+    },
+    {
+      "name": "Hiroshima Airport official store notice",
+      "url": "https://www.hij.airport.jp/news/2026/11/shopinfo-newopen-tullys.html",
+      "note": "December 1 Tullys opening confirmed; entry already present."
+    },
+    {
+      "name": "McDonald's official store opening page",
+      "url": "https://crewrecruiting.mcdonalds.co.jp/map/g27861",
+      "note": "December 16 opening date confirmed; entry already present."
+    }
+  ],
+  "limitations": "Focused source comparison, not a comprehensive nationwide search. Unconfirmed candidates were not added.",
+  "github": {
+    "latest_json_commit": "373390710eacf3458cf9cc0b2e3776dd0ddbda50",
+    "latest_json_blob": "c0f44703773828402f60f7765b5b3e5c499779c4"
+  }
+}
