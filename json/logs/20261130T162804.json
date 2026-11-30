@@ -1,0 +1,54 @@
+{
+  "run_at": "2026-11-30T16:28:04+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "path": "json/latest.json",
+  "result": "no confirmed new entries or corrections; metadata timestamp refreshed",
+  "before_count": 2970,
+  "after_count": 2970,
+  "additions": 0,
+  "corrections": 0,
+  "deletions": 0,
+  "updatetime": "2026-11-30T16:28:04+09:00",
+  "checks": {
+    "json_parse": "passed",
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_keys": 0,
+    "date_sorted": true,
+    "re_fetch": "passed",
+    "re_fetch_count": 2970
+  },
+  "candidate_checks": [
+    {
+      "source": "Lawson official nationwide new-store list",
+      "checked": 23,
+      "matched": 23,
+      "not_found": 0,
+      "scope": "focused December 1-4 candidates"
+    },
+    {
+      "source": "KFC official December new-store announcement",
+      "checked": 11,
+      "matched": 11,
+      "not_found": 0,
+      "scope": "all 11 listed December locations"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Lawson official nationwide new-store list",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "note": "23 focused candidates matched existing records."
+    },
+    {
+      "name": "KFC official December new-store announcement",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "note": "All 11 listed locations matched existing records."
+    }
+  ],
+  "limitations": "Focused source comparison, not a comprehensive nationwide search. No unconfirmed candidates were added. Dataset unchanged except updatetime.",
+  "github": {
+    "latest_json_blob": "1f20c5d0b3376c1e79135fa060ca099618343457",
+    "latest_json_commit": "0af34dad96f6b97955256a29946b05c4a18a0aed"
+  }
+}
