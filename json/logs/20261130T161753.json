@@ -1,0 +1,53 @@
+{
+  "run_at": "2026-11-30T16:17:53+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "path": "json/latest.json",
+  "result": "no confirmed new entries or corrections; metadata timestamp refreshed",
+  "before_count": 2970,
+  "after_count": 2970,
+  "additions": 0,
+  "corrections": 0,
+  "deletions": 0,
+  "updatetime": "2026-11-30T16:17:53+09:00",
+  "checks": {
+    "json_parse": "passed",
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_keys": 0,
+    "date_sorted": true,
+    "re_fetch": "passed",
+    "re_fetch_count": 2970
+  },
+  "candidate_checks": [
+    {
+      "source": "Lawson official nationwide new-store list",
+      "checked": 19,
+      "matched": 19,
+      "not_found": 0,
+      "scope": "2026-12-03 through 2026-12-04"
+    },
+    {
+      "source": "Second Retailing group December openings list",
+      "checked": 12,
+      "matched": 12,
+      "not_found": 0,
+      "scope": "domestic entries in the published list; Taiwan entry excluded"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Lawson official nationwide new-store list",
+      "url": "https://www.lawson.co.jp/newstore/",
+      "note": "Focused December 3-4 candidate set matched existing records."
+    },
+    {
+      "name": "Second Retailing group December openings announcement",
+      "url": "https://prtimes.jp/main/html/rd/p/000000276.000141539.html",
+      "note": "Published list image was inspected; all 12 domestic entries were already present."
+    }
+  ],
+  "limitations": "Focused source comparison, not a comprehensive nationwide search. No unconfirmed candidates were added. The dataset was unchanged except for updatetime.",
+  "github": {
+    "latest_json_blob": "b6478c62ac203718618483ed6a14a8b2d0c0e41e"
+  }
+}
