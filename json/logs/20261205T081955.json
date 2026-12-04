@@ -15,7 +15,8 @@
     "invalid_dates": 0,
     "exact_duplicate_keys": 0,
     "date_sorted": true,
-    "re_fetch": "pending"
+    "re_fetch": "passed",
+    "re_fetch_count": 2975
   },
   "candidate_checks": [
     {
@@ -35,6 +36,8 @@
   ],
   "limitations": "Focused check of Lawson official listings only; not a comprehensive nationwide scan of all operators. Existing near-duplicate naming variants were preserved rather than merged.",
   "github": {
-    "previous_latest_blob": "8c499ae0e1ca58c32d5359cea3cd9d5f32690dc1"
+    "latest_json_blob": "4f4956e6dfb934474bd04be7947b8d9d81079c4c",
+    "latest_json_commit": "0cc0de89f7b935e30f09e981b7ba5f50f63315d6",
+    "log_commit": "83bd72acc163ff965103f8fb09f6f6ae980c7675"
   }
 }
