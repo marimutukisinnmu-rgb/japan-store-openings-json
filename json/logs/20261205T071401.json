@@ -1,0 +1,42 @@
+{
+  "run_at": "2026-12-05T07:14:01+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "path": "json/latest.json",
+  "result": "added 5 verified Lawson openings from official nationwide new-store list",
+  "before_count": 2970,
+  "after_count": 2975,
+  "additions": 5,
+  "corrections": 0,
+  "deletions": 0,
+  "updatetime": "2026-12-05T07:14:01+09:00",
+  "checks": {
+    "json_parse": "passed",
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_keys": 0,
+    "date_sorted": true,
+    "re_fetch": "passed",
+    "re_fetch_count": 2975
+  },
+  "candidate_checks": [
+    {
+      "source": "Lawson official nationwide new-store list",
+      "checked": 17,
+      "matched": 12,
+      "added": 5,
+      "scope": "confirmed listings dated 2026-12-08 through 2026-12-17"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Lawson official nationwide new-store list",
+      "url": "https://www.lawson.co.jp/newstore/index.html",
+      "note": "Official listing provides opening dates, store names, and addresses; prefecture/city fields were transcribed from those addresses."
+    }
+  ],
+  "limitations": "Focused verification of Lawson official listings only; not a comprehensive nationwide scan. Other chains and unverified candidates were not changed.",
+  "github": {
+    "latest_json_blob": "8c499ae0e1ca58c32d5359cea3cd9d5f32690dc1",
+    "latest_json_commit": "a9400e606c3262563e349c5c4d5887d27a43c14e"
+  }
+}
