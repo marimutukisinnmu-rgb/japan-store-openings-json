@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-05T15:15:21+09:00",
+  "updatetime": "2026-12-05T17:17:34+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -18323,6 +18323,13 @@
       "category": "洋菓子店"
     },
     {
+      "name": "サミットストア祖師ヶ谷大蔵駅北口店",
+      "prefecture": "東京都",
+      "city": "世田谷区",
+      "opening_date": "2026-12-09",
+      "category": "スーパーマーケット"
+    },
+    {
       "name": "３COINS＋plus（アトレ中野）",
       "prefecture": "東京都",
       "city": "中野区",
@@ -19441,6 +19448,13 @@
       "city": "焼津市",
       "opening_date": "2026-12-11",
       "category": "リユースショップ"
+    },
+    {
+      "name": "京都北白川 ラーメン魁力屋 穴川店",
+      "prefecture": "千葉県",
+      "city": "千葉市稲毛区",
+      "opening_date": "2026-12-11",
+      "category": "ラーメン店"
     },
     {
       "name": "Collar×Malice 10th Anniversary（なんばマルイ）",
