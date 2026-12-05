@@ -53,9 +53,10 @@
     "commit": "3370dacb36865aeec191767c9d335aa396891026"
   },
   "validation": {
-    "json_parse": "pending",
-    "download_recheck": "pending",
-    "sort": "written sorted by opening_date, prefecture, name",
+    "json_parse": "success",
+    "download_recheck": "success",
+    "sort": "success",
+    "new_records_present": "success",
     "existing_records_preserved": true
   },
   "unresolved": [
