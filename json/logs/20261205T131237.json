@@ -1,0 +1,78 @@
+{
+  "run_at": "2026-12-05T13:12:37+09:00",
+  "dataset": "json/latest.json",
+  "before_count": 2981,
+  "after_count": 2983,
+  "added": [
+    {
+      "name": "フードスタイル日本橋浜町店",
+      "prefecture": "東京都",
+      "city": "中央区",
+      "opening_date": "2026-12-12",
+      "category": "スーパーマーケット"
+    },
+    {
+      "name": "ブラリバ 自由が丘店",
+      "prefecture": "東京都",
+      "city": "目黒区",
+      "opening_date": "2026-12-11",
+      "category": "ブランド品買取専門店"
+    }
+  ],
+  "corrected": [],
+  "deleted": [],
+  "sources": [
+    {
+      "name": "株式会社イオンフードスタイル / U.S.M.H.公式発表",
+      "url": "https://prtimes.jp/main/html/rd/p/000000202.000135992.html",
+      "checked_fields": [
+        "店名",
+        "開店日時",
+        "所在地"
+      ]
+    },
+    {
+      "name": "イオンフードスタイル店舗公式ページ",
+      "url": "https://aeonfoodstyle.com/stores/7922/",
+      "checked_fields": [
+        "開店日時",
+        "所在地"
+      ]
+    },
+    {
+      "name": "ブラリバ公式店舗情報",
+      "url": "https://brandrevalue.com/contact",
+      "checked_fields": [
+        "自由が丘店の開店告知",
+        "所在地"
+      ]
+    },
+    {
+      "name": "ローソン公式新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/",
+      "checked_fields": [
+        "店舗名",
+        "開店日",
+        "住所"
+      ],
+      "note": "重点照合。今回比較した掲載候補は既存登録済み"
+    }
+  ],
+  "validation": {
+    "json_parse": "success",
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "duplicate_keys": 0,
+    "sorted_by_opening_date": true,
+    "refetched_count": 2983
+  },
+  "github": {
+    "latest_commit": "0afba2b6b40fd4bf9e9ce1cf0fdd0125cdaf859d",
+    "latest_blob_sha": "fb2cae2d7c79101c1b9a9fa91430838d0e623fc4",
+    "verified_blob_sha": "fb2cae2d7c79101c1b9a9fa91430838d0e623fc4"
+  },
+  "limitations": [
+    "全国の全事業者を網羅した調査ではない",
+    "未確認候補は追加していない"
+  ]
+}
