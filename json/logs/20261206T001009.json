@@ -1,0 +1,53 @@
+{
+  "run_at": "2026-12-06T00:10:09+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "source_file": "json/latest.json",
+  "source_blob_sha": "f28f620c2c9a933f92b73fd14be8bafc2654e8e1",
+  "source_updatetime": "2026-12-05T20:13:03+09:00",
+  "source_item_count": 2998,
+  "checks": [
+    {
+      "source": "とろけるハンバーグ福よし 公式お知らせ",
+      "url": "https://fukuyoshi-official.com/news/2026/1206-01.html",
+      "status": "2026-12-06開店・店舗名・住所を確認",
+      "new_candidates": 1
+    },
+    {
+      "source": "ローソン公式新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "status": "12月8日以降の新店掲載を確認。既存データとの全件照合は今回未完了"
+    },
+    {
+      "source": "ミセイマ全国開店情報",
+      "url": "https://miseima.jp/open/",
+      "status": "候補を確認。よし平三郷店・SiOKUMA BAKERYは登録済み。未確認候補は一次情報待ち"
+    }
+  ],
+  "changes": {
+    "added": 1,
+    "corrected": 0,
+    "deleted": 0,
+    "latest_json_updated": true
+  },
+  "added_items": [
+    {
+      "name": "とろけるハンバーグ福よし とうきょうスカイツリー駅前店",
+      "prefecture": "東京都",
+      "city": "墨田区",
+      "opening_date": "2026-12-06",
+      "category": "ハンバーグ専門店"
+    }
+  ],
+  "integrity": {
+    "json_parse": "success",
+    "item_count": 2999,
+    "exact_duplicate_groups": 14,
+    "action": "existing duplicate groups preserved; no deletions"
+  },
+  "limitations": [
+    "全国すべての事業者を網羅した調査ではない",
+    "ローソン掲載分の全件照合は未完了",
+    "既存の完全一致重複14グループは保護して未修正"
+  ],
+  "result": "one official-source-confirmed opening added; existing records preserved"
+}
