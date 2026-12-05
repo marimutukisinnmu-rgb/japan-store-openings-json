@@ -48,5 +48,13 @@
   "deleted": 0,
   "latest_json_commit": "bd5f5de18743cdd5d62e57c8d293bf5484e5577a",
   "latest_json_blob": "808b5064fcf379dde866fc976feae9ddc55eb1e3",
-  "validation": "pending"
+  "validation": {
+    "github_retrieval": "success",
+    "json_parse": "success",
+    "count": 3007,
+    "sorted_by_opening_date": true,
+    "missing_required_fields": 0,
+    "exact_duplicate_groups": 0,
+    "missing_added_items": 0
+  }
 }
