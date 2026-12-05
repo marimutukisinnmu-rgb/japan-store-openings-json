@@ -1,0 +1,114 @@
+{
+  "run_at": "2026-12-05T15:15:21+09:00",
+  "dataset": "json/latest.json",
+  "before_count": 2987,
+  "after_count": 2992,
+  "added": [
+    {
+      "name": "トライアル西友 小手指店",
+      "prefecture": "埼玉県",
+      "city": "所沢市",
+      "opening_date": "2026-12-04",
+      "category": "スーパーマーケット"
+    },
+    {
+      "name": "トライアル西友 巣鴨店",
+      "prefecture": "東京都",
+      "city": "豊島区",
+      "opening_date": "2026-12-04",
+      "category": "スーパーマーケット"
+    },
+    {
+      "name": "スピナマート大手町店",
+      "prefecture": "福岡県",
+      "city": "北九州市小倉北区",
+      "opening_date": "2026-12-04",
+      "category": "スーパーマーケット（リニューアル）"
+    },
+    {
+      "name": "MELON LAB.保谷店",
+      "prefecture": "東京都",
+      "city": "西東京市",
+      "opening_date": "2026-12-05",
+      "category": "メロンパン専門店"
+    },
+    {
+      "name": "ウェンディーズ・ファーストキッチン ワカバウォーク店",
+      "prefecture": "埼玉県",
+      "city": "鶴ヶ島市",
+      "opening_date": "2026-12-05",
+      "category": "ハンバーガー・ファストフード"
+    }
+  ],
+  "corrected": [],
+  "deleted": [],
+  "sources": [
+    {
+      "name": "株式会社トライアルホールディングス公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000148.000043820.html",
+      "checked_fields": [
+        "店舗名",
+        "開店日",
+        "所在地"
+      ],
+      "note": "トライアル西友 小手指店・巣鴨店の12月4日開店を確認。各店の公式店舗ページでも住所を照合"
+    },
+    {
+      "name": "GYRO HOLDINGS／株式会社T.O LAB発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000001088.000005340.html",
+      "checked_fields": [
+        "店舗名",
+        "開店日",
+        "所在地"
+      ],
+      "note": "MELON LAB.保谷店の12月5日開店を確認"
+    },
+    {
+      "name": "株式会社西鉄ストア公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000042.000100213.html",
+      "checked_fields": [
+        "店舗名",
+        "リニューアル日",
+        "所在地"
+      ],
+      "note": "スピナマート大手町店の12月4日リニューアルを確認"
+    },
+    {
+      "name": "ファーストキッチン株式会社公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000307.000059385.html",
+      "checked_fields": [
+        "店舗名",
+        "開店日",
+        "所在地"
+      ],
+      "note": "ウェンディーズ・ファーストキッチン ワカバウォーク店の12月5日開店を確認"
+    },
+    {
+      "name": "ローソン公式全国新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/",
+      "checked_fields": [
+        "店舗名",
+        "開店日",
+        "住所"
+      ],
+      "note": "12月8日〜17日の掲載候補を既存データと照合。候補はすべて既存登録済み。既存の名称違いレコードは保持"
+    }
+  ],
+  "validation": {
+    "json_parse": "success",
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "duplicate_keys": 0,
+    "sorted_by_opening_date": true,
+    "refetched_count": 2992
+  },
+  "github": {
+    "latest_blob_sha": "b7a58c40a7fed0be13da2675ccd7f0b5fa4f4f1f",
+    "verified_blob_sha": "b7a58c40a7fed0be13da2675ccd7f0b5fa4f4f1f"
+  },
+  "limitations": [
+    "全国の全事業者を網羅した調査ではない",
+    "セカンドリテイリンググループの12月13店舗発表は一覧が画像内にあり、店舗別の日付・所在地を十分に抽出できなかったため未追加",
+    "情報源の掲載内容だけでは一意に照合できない候補は追加していない"
+  ]
+}
