@@ -1,0 +1,40 @@
+{
+  "run_at": "2026-12-05T18:11:07+09:00",
+  "result": "no_data_change",
+  "target": "json/latest.json",
+  "before_count": 2994,
+  "after_count": 2994,
+  "added": 0,
+  "corrected": 0,
+  "deleted": 0,
+  "sources": [
+    {
+      "name": "ローソン公式新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked_candidates": 21,
+      "already_registered": 21,
+      "unmatched": 0
+    },
+    {
+      "name": "KFC公式12月新店情報",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "checked_candidates": 11,
+      "already_registered": 11,
+      "unmatched": 0
+    }
+  ],
+  "validation": {
+    "json_parse": "success",
+    "exact_duplicate_groups": 14,
+    "duplicate_policy": "既存データ保護のため削除・統合せず。既知の重複を維持",
+    "date_sort": "not_modified",
+    "latest_json_written": false,
+    "reason_latest_json_not_written": "追加・訂正対象なし。既存ファイルを不要に書き換えない"
+  },
+  "errors": [],
+  "unverified": [
+    "全国の全事業者を網羅した調査ではない",
+    "ローソン・KFC以外の事業者の今回の新規開店情報は未網羅"
+  ],
+  "source_latest_blob_sha": "78a3449ab1181185a05a718bd14f6d3198ecd9b3"
+}
