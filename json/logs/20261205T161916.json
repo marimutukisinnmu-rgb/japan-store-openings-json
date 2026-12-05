@@ -1,0 +1,49 @@
+{
+  "run_at": "2026-12-05T16:19:16+09:00",
+  "dataset": "json/latest.json",
+  "before_count": 2992,
+  "after_count": 2992,
+  "added": [],
+  "corrected": [],
+  "deleted": [],
+  "sources": [
+    {
+      "name": "ローソン公式全国新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/",
+      "checked_fields": [
+        "店舗名",
+        "開店日",
+        "住所"
+      ],
+      "note": "12月8日〜17日の掲載候補17件を既存データと照合。17件すべて既存登録済み。"
+    },
+    {
+      "name": "日本ケンタッキー・フライド・チキン公式発表",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "checked_fields": [
+        "店舗名",
+        "開店日",
+        "住所"
+      ],
+      "note": "2026年12月の新店11店舗を照合。11件すべて既存登録済み。"
+    }
+  ],
+  "validation": {
+    "json_parse": "success",
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "duplicate_keys": 0,
+    "sorted_by_opening_date": true,
+    "refetched_count": 2992,
+    "dataset_changed": false
+  },
+  "github": {
+    "latest_blob_sha": "b7a58c40a7fed0be13da2675ccd7f0b5fa4f4f1f",
+    "verified_blob_sha": "b7a58c40a7fed0be13da2675ccd7f0b5fa4f4f1f"
+  },
+  "limitations": [
+    "全国の全事業者を網羅した調査ではない",
+    "今回の重点照合範囲では新規追加候補を確認できなかった",
+    "既存データに含まれる名称違いのレコードは統合・削除していない"
+  ]
+}
