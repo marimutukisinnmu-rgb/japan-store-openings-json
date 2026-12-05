@@ -26,16 +26,19 @@
     "json_parse": "success",
     "required_fields_missing": 0,
     "invalid_dates": 0,
-    "exact_duplicate_groups": 1,
-    "exact_duplicate_records_extra": 1,
+    "exact_duplicate_groups": 0,
+    "exact_duplicate_records_extra": 0,
     "date_range": [
       "2026-09-04",
       "2027-03-02"
-    ]
+    ],
+    "duplicate_key_definition": "name + prefecture + city + opening_date（categoryは除外）",
+    "same_store_key_groups_with_category_difference": 1
   },
   "notable_findings": [
     "「かざぐるま with LAWSON」は「かざぐるま with LAWSON」と「ローソン かざぐるま with LAWSON」の2表記で既存登録済み。新規追加なし。",
-    "「パークタワー川口本町」も接頭辞なし／ローソン接頭辞ありの2表記で登録済み。"
+    "「パークタワー川口本町」も接頭辞なし／ローソン接頭辞ありの2表記で登録済み。",
+    "ウェンディーズ・ファーストキッチン ワカバウォーク店は店舗名・都道府県・市区町村・開店日が同一の2レコードだが、categoryが異なる。完全一致レコードではなく、分類差異のある重複候補として保護。"
   ],
   "limitations": [
     "今回の照合はローソン公式新店情報を中心とした部分確認であり、全国の全事業者を網羅していない。",
