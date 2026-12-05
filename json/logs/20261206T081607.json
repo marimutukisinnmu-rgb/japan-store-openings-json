@@ -1,0 +1,52 @@
+{
+  "run_at": "2026-12-06T08:16:07+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "result": "updated",
+  "source_checks": [
+    {
+      "name": "Lawson official new stores",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked_candidates": 21,
+      "new_items": 0,
+      "notes": "All checked Dec 8-17 candidates matched existing records by date and municipality; prefix variants retained."
+    },
+    {
+      "name": "Bird Shuu operator press release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000026.000119146.html",
+      "new_item": "鳥周静岡長泉店"
+    },
+    {
+      "name": "Kawabe Co. press release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000589.000007011.html",
+      "new_item": "COLORLESS COLORS 西武池袋本店"
+    },
+    {
+      "name": "Ninevation press release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000023.000167249.html",
+      "new_item": "XL PHOTO STUDIO 渋谷道玄坂店"
+    },
+    {
+      "name": "Japanet Holdings press release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000792.000016651.html",
+      "new_item": "GiGOクレーンゲームオアシス長崎スタジアムシティ"
+    },
+    {
+      "name": "STAYGOLD press release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000076.000128181.html",
+      "notes": "ブラリバ 自由が丘店 already registered; not duplicated."
+    },
+    {
+      "name": "United Supermarkets Holdings press release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000202.000135992.html",
+      "notes": "フードスタイル日本橋浜町店 already registered; not duplicated."
+    }
+  ],
+  "before_count": 3003,
+  "added": 4,
+  "after_count": 3007,
+  "corrected": 0,
+  "deleted": 0,
+  "latest_json_commit": "bd5f5de18743cdd5d62e57c8d293bf5484e5577a",
+  "latest_json_blob": "808b5064fcf379dde866fc976feae9ddc55eb1e3",
+  "validation": "pending"
+}
