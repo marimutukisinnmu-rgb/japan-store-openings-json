@@ -1,0 +1,97 @@
+{
+  "run_at": "2026-12-05T17:17:34+09:00",
+  "dataset": "json/latest.json",
+  "before_count": 2992,
+  "after_count": 2994,
+  "added": [
+    {
+      "name": "サミットストア祖師ヶ谷大蔵駅北口店",
+      "prefecture": "東京都",
+      "city": "世田谷区",
+      "opening_date": "2026-12-09",
+      "category": "スーパーマーケット"
+    },
+    {
+      "name": "京都北白川 ラーメン魁力屋 穴川店",
+      "prefecture": "千葉県",
+      "city": "千葉市稲毛区",
+      "opening_date": "2026-12-11",
+      "category": "ラーメン店"
+    }
+  ],
+  "corrected": [],
+  "deleted": [],
+  "sources": [
+    {
+      "name": "サミット株式会社 公式発表（PR TIMES配信）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000464.000047928.html",
+      "checked_fields": [
+        "店舗名",
+        "開店日",
+        "住所"
+      ],
+      "note": "サミットストア祖師ヶ谷大蔵駅北口店。2026-12-09開店、東京都世田谷区祖師谷三丁目34番11号を確認。"
+    },
+    {
+      "name": "株式会社SAKIGAKEホールディングス／魁力屋 公式発表（PR TIMES配信）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000090.000185678.html",
+      "checked_fields": [
+        "店舗名",
+        "開店日",
+        "住所"
+      ],
+      "note": "京都北白川 ラーメン魁力屋 穴川店。2026-12-11開店、千葉県千葉市稲毛区園生町388-8を確認。"
+    },
+    {
+      "name": "株式会社ワッツ 公式発表",
+      "url": "https://prtimes.jp/main/html/rd/p/000000452.000084599.html",
+      "checked_fields": [
+        "店舗名",
+        "開店日",
+        "住所"
+      ],
+      "note": "ワッツウィズ みつわ台わくわく広場店は既存登録済みのため追加せず。"
+    },
+    {
+      "name": "株式会社ワッツ 公式発表",
+      "url": "https://prtimes.jp/main/html/rd/p/000000453.000084599.html",
+      "checked_fields": [
+        "店舗名",
+        "開店日",
+        "住所"
+      ],
+      "note": "ワッツウィズ 天間林プチマート店は既存登録済みのため追加せず。"
+    },
+    {
+      "name": "ローソン公式全国新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/",
+      "checked_fields": [
+        "店舗名",
+        "開店日",
+        "住所"
+      ],
+      "note": "12月の掲載候補を照合。今回の追加対象として新規確認できた項目なし。"
+    }
+  ],
+  "validation": {
+    "json_parse": "success",
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "duplicate_keys": 1,
+    "preexisting_duplicate_keys": 1,
+    "sorted_by_opening_date": true,
+    "refetched_count": 2994,
+    "dataset_changed": true
+  },
+  "github": {
+    "latest_commit_sha": "1285102f76bf8fd43212618ca66e4d6bf1f77312",
+    "latest_blob_sha": "78a3449ab1181185a05a718bd14f6d3198ecd9b3",
+    "verified_blob_sha": "78a3449ab1181185a05a718bd14f6d3198ecd9b3",
+    "refetch_and_record_check": true
+  },
+  "limitations": [
+    "全国の全事業者を網羅した調査ではない",
+    "セカンドリテイリングの13店舗一覧は画像内の店舗別情報を確実に読み取れず、追加保留",
+    "既存データに完全一致重複が1組（ワカバウォーク店）存在するが、今回の変更で増加していないため保護"
+  ]
+}
