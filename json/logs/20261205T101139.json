@@ -1,0 +1,33 @@
+{
+  "run_at": "2026-12-05T10:11:39+09:00",
+  "result": "no_store_data_changes",
+  "source_checks": [
+    {
+      "name": "ローソン公式新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/",
+      "checked": "2026-12-05",
+      "scope": "2026-12-08〜2026-12-17",
+      "official_candidates": 22,
+      "matched_existing": 22,
+      "unmatched": 0,
+      "note": "公式掲載の店舗名・開店日・所在地を既存データと照合。『かざぐるま with LAWSON』は既存に名称違いの2レコードがあるため、統合・削除せず維持"
+    }
+  ],
+  "changes": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0,
+    "total_before": 2975,
+    "total_after": 2975
+  },
+  "validation": {
+    "json_parse": "success",
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_records": 0,
+    "sorted_by_opening_date": true
+  },
+  "held_items": [
+    "全国全事業者の網羅確認は未実施。今回確認したのはローソン公式掲載情報のみ。"
+  ]
+}
