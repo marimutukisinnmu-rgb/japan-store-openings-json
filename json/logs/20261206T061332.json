@@ -1,0 +1,65 @@
+{
+  "run_at": "2026-12-06T06:13:32+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "source_checks": [
+    {
+      "name": "ローソン公式新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "result": "掲載中の12月新店候補を既存データと照合。今回の新規追加なし"
+    },
+    {
+      "name": "ミセイマ全国開店情報",
+      "url": "https://miseima.jp/open/",
+      "result": "12月6日の開店候補を確認。主要候補は既存登録済み"
+    },
+    {
+      "name": "株式会社インターメスティック / Zoff公式発表",
+      "url": "https://www.zoff.com/news/20261203-9308/",
+      "result": "Zoff パークプレイス大分店、2026-12-11、大分県大分市を確認"
+    },
+    {
+      "name": "焼肉きんぐ公式店舗情報",
+      "url": "https://www.yakiniku-king.jp/shop/2404",
+      "result": "焼肉きんぐ 愛媛松前町店、2026-12-14、愛媛県松前町を確認"
+    }
+  ],
+  "before": {
+    "count": 3001,
+    "blob_sha": "2a2d250cf7a2b866dab3f68753918a0b1da55e19"
+  },
+  "changes": {
+    "added": [
+      {
+        "name": "Zoff パークプレイス大分店",
+        "prefecture": "大分県",
+        "city": "大分市",
+        "opening_date": "2026-12-11",
+        "category": "メガネ専門店"
+      },
+      {
+        "name": "焼肉きんぐ 愛媛松前町店",
+        "prefecture": "愛媛県",
+        "city": "松前町",
+        "opening_date": "2026-12-14",
+        "category": "焼肉食べ放題専門店"
+      }
+    ],
+    "corrected": 0,
+    "deleted": 0
+  },
+  "after": {
+    "count": 3003,
+    "blob_sha": "0151db084b96633109b73cb5a85ca438af797bd9",
+    "commit": "3370dacb36865aeec191767c9d335aa396891026"
+  },
+  "validation": {
+    "json_parse": "pending",
+    "download_recheck": "pending",
+    "sort": "written sorted by opening_date, prefecture, name",
+    "existing_records_preserved": true
+  },
+  "unresolved": [
+    "全国全事業者の網羅調査ではない",
+    "一部候補は二次情報のみのため追加対象外"
+  ]
+}
