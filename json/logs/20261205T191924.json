@@ -1,0 +1,65 @@
+{
+  "run_at": "2026-12-05T19:19:24+09:00",
+  "result": "updated",
+  "target": "json/latest.json",
+  "before_count": 2994,
+  "after_count": 2996,
+  "added": [
+    {
+      "name": "3COINS +plus アトレ中野",
+      "prefecture": "東京都",
+      "city": "中野区",
+      "opening_date": "2026-12-09",
+      "category": "雑貨"
+    },
+    {
+      "name": "COLLAGE GALLARDAGALANTE アトレ中野店",
+      "prefecture": "東京都",
+      "city": "中野区",
+      "opening_date": "2026-12-09",
+      "category": "レディースファッション"
+    }
+  ],
+  "corrected": 0,
+  "deleted": 0,
+  "sources": [
+    {
+      "name": "株式会社パル 新店情報",
+      "url": "https://www.palgroup.co.jp/shop/",
+      "checked_candidates": 3,
+      "already_registered": 1,
+      "added": 2,
+      "unmatched": 0
+    },
+    {
+      "name": "ローソン公式新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked_candidates": 46,
+      "already_registered": 46,
+      "unmatched": 0
+    },
+    {
+      "name": "KFC公式12月新店情報",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "checked_candidates": 11,
+      "already_registered": 11,
+      "unmatched": 0
+    }
+  ],
+  "validation": {
+    "json_parse": "success",
+    "exact_duplicate_groups": 0,
+    "duplicate_policy": "完全一致レコードを検査。既存データの削除・統合なし",
+    "date_sort": "success",
+    "latest_json_written": true,
+    "readback": "success",
+    "readback_count": 2996,
+    "readback_sha": "dc3704501dd3ce35fd6467b900b3d8ff1fbd6f1f"
+  },
+  "errors": [],
+  "unverified": [
+    "全国の全事業者を網羅した調査ではない",
+    "ローソン・KFC・PAL以外の事業者は今回未網羅"
+  ],
+  "source_latest_blob_sha": "78a3449ab1181185a05a718bd14f6d3198ecd9b3"
+}
