@@ -1,0 +1,53 @@
+{
+  "run_at": "2026-12-05T23:14:00+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "source_file": "json/latest.json",
+  "source_blob_sha": "f28f620c2c9a933f92b73fd14be8bafc2654e8e1",
+  "source_updatetime": "2026-12-05T20:13:03+09:00",
+  "source_item_count": 2998,
+  "checks": [
+    {
+      "source": "ローソン公式新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "candidates_checked": 19,
+      "already_registered": 19,
+      "new_candidates": 0
+    },
+    {
+      "source": "KFC公式12月新店情報",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "status": "掲載情報を確認。新規追加候補は今回確定せず"
+    },
+    {
+      "source": "ミセイマ全国開店情報",
+      "url": "https://miseima.jp/open/",
+      "status": "新着候補を確認。既存登録済みの候補と、一次情報の追加確認が必要な候補を区別"
+    }
+  ],
+  "changes": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0,
+    "latest_json_updated": false
+  },
+  "integrity": {
+    "json_parse": "success",
+    "item_count": 2998,
+    "exact_duplicate_groups": 1,
+    "duplicate_records": [
+      {
+        "name": "ウェンディーズ・ファーストキッチン ワカバウォーク店",
+        "prefecture": "埼玉県",
+        "city": "鶴ヶ島市",
+        "opening_date": "2026-12-05",
+        "count": 2,
+        "action": "preserved; no deletion without verification"
+      }
+    ]
+  },
+  "limitations": [
+    "全国すべての事業者を網羅した調査ではない",
+    "一部の集約サイト候補は運営会社等の一次情報で再確認できず追加保留"
+  ],
+  "result": "no data changes; existing latest.json preserved"
+}
