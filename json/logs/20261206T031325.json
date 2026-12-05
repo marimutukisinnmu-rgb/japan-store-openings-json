@@ -1,0 +1,53 @@
+{
+  "run_at": "2026-12-06T03:13:25+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "source_checks": [
+    {
+      "name": "ローソン公式 新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked_window": "2026-12-08〜2026-12-17",
+      "result": "公式掲載の候補を既存JSONと照合。全候補に対応する登録あり。"
+    }
+  ],
+  "before": {
+    "path": "json/latest.json",
+    "blob_sha": "c9f5e9aeb4755083960ab9a41e17769b2ae4827c",
+    "item_count": 3000,
+    "period": "2026-09-04/2027-03-02",
+    "updatetime": "2026-12-06T01:12:52+09:00"
+  },
+  "changes": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0,
+    "latest_json_written": false
+  },
+  "checks": {
+    "json_parse": "success",
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_groups": 1,
+    "exact_duplicate_records_extra": 1,
+    "date_range": [
+      "2026-09-04",
+      "2027-03-02"
+    ]
+  },
+  "notable_findings": [
+    "「かざぐるま with LAWSON」は「かざぐるま with LAWSON」と「ローソン かざぐるま with LAWSON」の2表記で既存登録済み。新規追加なし。",
+    "「パークタワー川口本町」も接頭辞なし／ローソン接頭辞ありの2表記で登録済み。"
+  ],
+  "limitations": [
+    "今回の照合はローソン公式新店情報を中心とした部分確認であり、全国の全事業者を網羅していない。",
+    "完全一致重複1グループの対象レコードは自動削除せず保護。"
+  ],
+  "automation": {
+    "enabled": true,
+    "status": "active",
+    "schedule": "毎時15分",
+    "timezone": "Asia/Tokyo",
+    "next_run_time": "2026-12-06T03:15:00+09:00",
+    "latest_recorded_run_status": "in_progress",
+    "latest_recorded_run_completed_at": null
+  }
+}
