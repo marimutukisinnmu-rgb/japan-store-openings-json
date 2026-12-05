@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-06T00:10:09+09:00",
+  "updatetime": "2026-12-06T01:12:52+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -18211,6 +18211,13 @@
       "category": "ハンバーグ専門店"
     },
     {
+      "name": "ひげぞ～のチャリティーショップ",
+      "prefecture": "東京都",
+      "city": "江戸川区",
+      "opening_date": "2026-12-06",
+      "category": "チャリティーショップ"
+    },
+    {
       "name": "fwee Agit HIROSHIMA",
       "prefecture": "広島県",
       "city": "広島市中区",
@@ -18230,6 +18237,13 @@
       "city": "所沢市",
       "opening_date": "2026-12-07",
       "category": "ハワイアンカフェ（リニューアル）"
+    },
+    {
+      "name": "妄言 渋谷",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "opening_date": "2026-12-07",
+      "category": "居酒屋・飲食店"
     },
     {
       "name": "パークタワー川口本町",
