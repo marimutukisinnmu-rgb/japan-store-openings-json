@@ -1,0 +1,94 @@
+{
+  "run_at": "2026-12-05T14:15:46+09:00",
+  "dataset": "json/latest.json",
+  "before_count": 2983,
+  "after_count": 2987,
+  "added": [
+    {
+      "name": "numbuzin HIROSHIMA",
+      "prefecture": "広島県",
+      "city": "広島市中区",
+      "opening_date": "2026-12-07",
+      "category": "韓国スキンケア直営店"
+    },
+    {
+      "name": "fwee Agit HIROSHIMA",
+      "prefecture": "広島県",
+      "city": "広島市中区",
+      "opening_date": "2026-12-07",
+      "category": "韓国コスメ直営店"
+    },
+    {
+      "name": "Te chichi アトレ中野店",
+      "prefecture": "東京都",
+      "city": "中野区",
+      "opening_date": "2026-12-09",
+      "category": "ファッション・アパレル"
+    },
+    {
+      "name": "THE CITY BAKERY 名古屋ラシック",
+      "prefecture": "愛知県",
+      "city": "名古屋市中区",
+      "opening_date": "2026-12-15",
+      "category": "ベーカリー・カフェ"
+    }
+  ],
+  "corrected": [],
+  "deleted": [],
+  "sources": [
+    {
+      "name": "株式会社BENOW JAPAN公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000128.000035071.html",
+      "checked_fields": [
+        "店舗名",
+        "開店日",
+        "所在地"
+      ],
+      "note": "fwee Agit HIROSHIMA と numbuzin HIROSHIMA の同日開店を確認"
+    },
+    {
+      "name": "株式会社ストライプインターナショナル公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000001401.000036659.html",
+      "checked_fields": [
+        "店舗名",
+        "開店日",
+        "所在地"
+      ]
+    },
+    {
+      "name": "株式会社フォンス公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000289.000044858.html",
+      "checked_fields": [
+        "店舗名",
+        "開店日",
+        "所在地"
+      ]
+    },
+    {
+      "name": "ローソン公式新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/",
+      "checked_fields": [
+        "店舗名",
+        "開店日",
+        "住所"
+      ],
+      "note": "12月上旬〜17日の掲載候補を重点照合。該当候補は既存登録済み"
+    }
+  ],
+  "validation": {
+    "json_parse": "success",
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "duplicate_keys": 0,
+    "sorted_by_opening_date": true,
+    "refetched_count": 2987
+  },
+  "github": {
+    "latest_blob_sha": "a1ffb31b32806900c871bf23d81a222b57e26cad",
+    "verified_blob_sha": "a1ffb31b32806900c871bf23d81a222b57e26cad"
+  },
+  "limitations": [
+    "全国の全事業者を網羅した調査ではない",
+    "未確認候補は追加していない"
+  ]
+}
