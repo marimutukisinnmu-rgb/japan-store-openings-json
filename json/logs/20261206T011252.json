@@ -1,0 +1,67 @@
+{
+  "run_at": "2026-12-06T01:12:52+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "source_file": "json/latest.json",
+  "source_blob_sha_before": "5fb61d86cd8b2347b121e93a46ac657d527302cf",
+  "source_updatetime_before": "2026-12-06T00:10:09+09:00",
+  "source_item_count_before": 2999,
+  "checks": [
+    {
+      "source": "株式会社STABBLE 公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000006.000087423.html",
+      "status": "妄言 渋谷の2026-12-07開店・所在地を確認",
+      "new_candidates": 1
+    },
+    {
+      "source": "NPO法人しろひげ・たゆらかファンド 公式発表（PR TIMES）",
+      "url": "https://tohakusha.com/main/html/rd/p/000000016.000164233.html",
+      "status": "ひげぞ～のチャリティーショップの2026-12-06開店・江戸川区内の会場を確認",
+      "new_candidates": 1
+    },
+    {
+      "source": "ローソン公式新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "status": "12月8日〜17日の掲載分を既存データと照合。すべて既存登録を確認。名称接頭辞・表記差のあるレコードは新規追加せず保留"
+    },
+    {
+      "source": "ミセイマ全国開店情報",
+      "url": "https://miseima.jp/open/",
+      "status": "新着候補を発見し、一次発表で裏付けられる2件を追加。numbuzin HIROSHIMA・fwee Agit HIROSHIMA・Té chichi アトレ中野店・Merci life organics 中野西改札店は登録済み"
+    }
+  ],
+  "changes": {
+    "added": 2,
+    "corrected": 0,
+    "deleted": 0,
+    "latest_json_updated": true
+  },
+  "added_items": [
+    {
+      "name": "妄言 渋谷",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "opening_date": "2026-12-07",
+      "category": "居酒屋・飲食店"
+    },
+    {
+      "name": "ひげぞ～のチャリティーショップ",
+      "prefecture": "東京都",
+      "city": "江戸川区",
+      "opening_date": "2026-12-06",
+      "category": "チャリティーショップ"
+    }
+  ],
+  "integrity": {
+    "json_parse": "success",
+    "item_count": 3001,
+    "required_field_errors": 0,
+    "exact_duplicate_groups": 0,
+    "date_sorted": true,
+    "action": "existing records preserved; no deletions"
+  },
+  "limitations": [
+    "全国すべての事業者を網羅した調査ではない",
+    "一部の情報源候補は一次情報で開店日・店舗情報を十分に確定できず保留",
+    "過去ログに記載された完全一致重複数と今回の実ファイル検査結果に差があるため、今回は実ファイルの0グループを採用"
+  ]
+}
