@@ -1,0 +1,44 @@
+{
+  "run_at": "2026-12-05T11:11:35+09:00",
+  "result": "store_data_updated",
+  "source_checks": [
+    {
+      "name": "株式会社ホットランドホールディングス／PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000817.000031747.html",
+      "checked": "2026-12-05",
+      "store": "天ぷら海鮮よし平 三郷店",
+      "opening_date": "2026-12-09",
+      "prefecture": "埼玉県",
+      "city": "三郷市",
+      "note": "運営会社発表で店名・開店日・住所を確認"
+    },
+    {
+      "name": "R&Iカンパニーリミテッド／PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000006.000138428.html",
+      "checked": "2026-12-05",
+      "store": "SiOKUMA BAKERY つくば学園の森店",
+      "opening_date": "2026-12-14",
+      "prefecture": "茨城県",
+      "city": "つくば市",
+      "note": "運営会社発表で店名・グランドオープン日・所在地を確認"
+    }
+  ],
+  "changes": {
+    "added": 2,
+    "corrected": 0,
+    "deleted": 0,
+    "total_before": 2975,
+    "total_after": 2977
+  },
+  "validation": {
+    "json_parse": "success",
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_records": 0,
+    "sorted_by_opening_date": true,
+    "read_after_write": "success"
+  },
+  "held_items": [
+    "全国全事業者の網羅確認は未実施。確認した2件以外の候補は一次情報確認待ち。"
+  ]
+}
