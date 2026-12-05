@@ -1,0 +1,33 @@
+{
+  "run_at": "2026-12-05T21:13:19+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "source_checks": [
+    {
+      "name": "ローソン公式新店舗情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked": true
+    },
+    {
+      "name": "ローソン公式ニュースリリース（かざぐるま with LAWSON）",
+      "url": "https://mldata.lawson.co.jp/company/news/detail/1535178_2504.html",
+      "checked": true
+    }
+  ],
+  "added": [],
+  "before_count": 2998,
+  "after_count": 2998,
+  "validation": {
+    "json_parse": true,
+    "exact_duplicate_groups": 0,
+    "sorted_by_opening_date": true,
+    "checked_lawson_candidates": 22,
+    "missing_candidates": 0
+  },
+  "latest_json_blob_sha": "f28f620c2c9a933f92b73fd14be8bafc2654e8e1",
+  "latest_json_url": "https://github.com/marimutukisinnmu-rgb/japan-store-openings-json/blob/main/json/latest.json",
+  "limitations": [
+    "ローソンの新店情報を中心とした確認であり、全国の全事業者を網羅した調査ではない",
+    "「かざぐるま with LAWSON」は表記違いの既存レコードが2件あるため、新規追加せず保護した",
+    "同一店舗の表記違い・別名レコードの統合判定は未実施"
+  ]
+}
