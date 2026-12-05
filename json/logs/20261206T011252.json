@@ -2,16 +2,10 @@
   "run_at": "2026-12-06T01:12:52+09:00",
   "task": "全国 開店予定JSON（回転JSON）",
   "source_file": "json/latest.json",
-  "source_blob_sha_before": "5fb61d86cd8b2347b121e93a46ac657d527302cf",
+  "source_blob_sha_before": "e84c704f74f684a8bfba9d4b95e4de3be25345d0",
   "source_updatetime_before": "2026-12-06T00:10:09+09:00",
   "source_item_count_before": 2999,
   "checks": [
-    {
-      "source": "株式会社STABBLE 公式発表（PR TIMES）",
-      "url": "https://prtimes.jp/main/html/rd/p/000000006.000087423.html",
-      "status": "妄言 渋谷の2026-12-07開店・所在地を確認",
-      "new_candidates": 1
-    },
     {
       "source": "NPO法人しろひげ・たゆらかファンド 公式発表（PR TIMES）",
       "url": "https://tohakusha.com/main/html/rd/p/000000016.000164233.html",
@@ -30,19 +24,12 @@
     }
   ],
   "changes": {
-    "added": 2,
+    "added": 1,
     "corrected": 0,
     "deleted": 0,
     "latest_json_updated": true
   },
   "added_items": [
-    {
-      "name": "妄言 渋谷",
-      "prefecture": "東京都",
-      "city": "渋谷区",
-      "opening_date": "2026-12-07",
-      "category": "居酒屋・飲食店"
-    },
     {
       "name": "ひげぞ～のチャリティーショップ",
       "prefecture": "東京都",
@@ -53,7 +40,7 @@
   ],
   "integrity": {
     "json_parse": "success",
-    "item_count": 3001,
+    "item_count": 3000,
     "required_field_errors": 0,
     "exact_duplicate_groups": 0,
     "date_sorted": true,
@@ -62,6 +49,7 @@
   "limitations": [
     "全国すべての事業者を網羅した調査ではない",
     "一部の情報源候補は一次情報で開店日・店舗情報を十分に確定できず保留",
-    "過去ログに記載された完全一致重複数と今回の実ファイル検査結果に差があるため、今回は実ファイルの0グループを採用"
+    "過去ログに記載された完全一致重複数と今回の実ファイル検査結果に差があるため、今回は実ファイルの0グループを採用",
+    "一部候補は今回の登録対象から除外"
   ]
 }
