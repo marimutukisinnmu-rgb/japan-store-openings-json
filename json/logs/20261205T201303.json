@@ -1,0 +1,61 @@
+{
+  "run_at": "2026-12-05T20:13:03+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "source_checks": [
+    {
+      "name": "株式会社Merci公式プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000019.000085956.html",
+      "checked": true
+    },
+    {
+      "name": "株式会社イースリー公式プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000037.000124342.html",
+      "checked": true
+    },
+    {
+      "name": "株式会社BENOW JAPAN公式プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000128.000035071.html",
+      "checked": true
+    },
+    {
+      "name": "ローソン公式新店舗情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked": true
+    },
+    {
+      "name": "KFC公式12月新店情報",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "checked": true
+    }
+  ],
+  "added": [
+    {
+      "name": "Merci life organics 中野西改札店",
+      "prefecture": "東京都",
+      "city": "中野区",
+      "opening_date": "2026-12-06",
+      "category": "ベーカリー"
+    },
+    {
+      "name": "DOOR TO GOLF 大府店",
+      "prefecture": "愛知県",
+      "city": "大府市",
+      "opening_date": "2026-12-15",
+      "category": "完全個室型インドアゴルフ施設"
+    }
+  ],
+  "before_count": 2996,
+  "after_count": 2998,
+  "validation": {
+    "json_parse": true,
+    "expected_additions_present": true,
+    "duplicate_exact_keys": 1,
+    "sorted_by_opening_date": true
+  },
+  "latest_json_blob_sha": "f28f620c2c9a933f92b73fd14be8bafc2654e8e1",
+  "latest_json_url": "https://github.com/marimutukisinnmu-rgb/japan-store-openings-json/blob/main/json/latest.json",
+  "limitations": [
+    "全国の全事業者を網羅した確認ではない",
+    "既存データ内に完全一致キーの重複が1件残存しているため削除せず保護"
+  ]
+}
