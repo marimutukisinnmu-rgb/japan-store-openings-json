@@ -1,0 +1,72 @@
+{
+  "run_at": "2026-12-05T12:17:29+09:00",
+  "result": "store_data_updated",
+  "source_checks": [
+    {
+      "name": "イトキン株式会社／PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000080.000021219.html",
+      "checked": "2026-12-05",
+      "store": "Sybilla BLACK（シビラ ブラック）西武池袋本店",
+      "opening_date": "2026-12-09",
+      "prefecture": "東京都",
+      "city": "豊島区",
+      "note": "運営会社発表で店舗名・開店日・所在地を確認"
+    },
+    {
+      "name": "TPS株式会社／PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000065.000179076.html",
+      "checked": "2026-12-05",
+      "store": "福恩麻辣湯 北浦和駅前店",
+      "opening_date": "2026-12-09",
+      "prefecture": "埼玉県",
+      "city": "さいたま市浦和区",
+      "note": "運営会社発表で店舗名・開店日・所在地を確認"
+    },
+    {
+      "name": "株式会社ブルース＆ブラザーズ／PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000007.000124199.html",
+      "checked": "2026-12-05",
+      "store": "JB's TOKYO 秋葉原UDX店",
+      "opening_date": "2026-12-10",
+      "prefecture": "東京都",
+      "city": "千代田区",
+      "note": "運営会社発表で店舗名・開店日・所在地を確認"
+    },
+    {
+      "name": "株式会社Suage Japan／PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000019.000045075.html",
+      "checked": "2026-12-05",
+      "store": "北海道スープカレーSuage 秋葉原店",
+      "opening_date": "2026-12-10",
+      "prefecture": "東京都",
+      "city": "千代田区",
+      "note": "運営会社発表で店舗名・開店日・所在地を確認"
+    },
+    {
+      "name": "ローソン公式新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked": "2026-12-05",
+      "note": "12月上旬〜中旬の掲載を既存データと照合。新規追加候補は確認できず"
+    }
+  ],
+  "changes": {
+    "added": 4,
+    "corrected": 0,
+    "deleted": 0,
+    "total_before": 2977,
+    "total_after": 2981
+  },
+  "validation": {
+    "json_parse": "success",
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_records": 0,
+    "sorted_by_opening_date": true,
+    "read_after_write": "success",
+    "expected_count": 2981,
+    "actual_count": 2981
+  },
+  "held_items": [
+    "全国全事業者の網羅確認は未実施。検索で見つかった他の候補は、既存登録の確認または運営元の一次情報確認ができるまで保留。"
+  ]
+}
