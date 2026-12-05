@@ -1,0 +1,54 @@
+{
+  "run_at": "2026-12-06T07:12:07+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "source_checks": [
+    {
+      "name": "ローソン公式新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "result": "12月8日〜17日の掲載店舗を既存itemsと照合。今回確認した候補は登録済み。名称接頭辞の有無による重複候補は統合せず保持"
+    },
+    {
+      "name": "Zoff公式プレスリリース",
+      "url": "https://www.zoff.com/news/20261203-9308/",
+      "result": "Zoff パークプレイス大分店（2026-12-11、大分県大分市）は登録済み"
+    },
+    {
+      "name": "Zoff公式店舗ページ",
+      "url": "https://www.zoff.co.jp/shop/store/11432",
+      "result": "開店日・所在地を再確認。登録済み"
+    },
+    {
+      "name": "焼肉きんぐ公式店舗情報",
+      "url": "https://www.yakiniku-king.jp/shop/2404",
+      "result": "焼肉きんぐ 愛媛松前町店（2026-12-14、愛媛県松前町）は登録済み"
+    }
+  ],
+  "before": {
+    "count": 3003,
+    "blob_sha": "0151db084b96633109b73cb5a85ca438af797bd9"
+  },
+  "changes": {
+    "added": [],
+    "corrected": 0,
+    "deleted": 0,
+    "latest_json_changed": false
+  },
+  "after": {
+    "count": 3003,
+    "blob_sha": "0151db084b96633109b73cb5a85ca438af797bd9"
+  },
+  "validation": {
+    "json_parse": "success",
+    "download_recheck": "success",
+    "sort": "success",
+    "required_fields": "success",
+    "required_fields_missing": 0,
+    "exact_duplicate_groups": 1,
+    "existing_records_preserved": true
+  },
+  "unresolved": [
+    "全国全事業者の網羅調査ではない",
+    "ローソンの一部名称表記違いレコードは同一店舗の可能性があるため統合保留",
+    "category差異を含むウェンディーズ・ファーストキッチン ワカバウォーク店の同一キー2件は削除せず保持"
+  ]
+}
