@@ -1,0 +1,61 @@
+{
+  "run_at": "2026-12-06T02:11:50+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "source_file": "json/latest.json",
+  "source_blob_sha_before": "c9f5e9aeb4755083960ab9a41e17769b2ae4827c",
+  "source_updatetime_before": "2026-12-06T01:12:52+09:00",
+  "source_item_count_before": 3000,
+  "checks": [
+    {
+      "source": "ローソン公式新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "status": "12月8日〜17日を中心とする掲載14候補を照合。全候補が既存登録済み。名称接頭辞の異なる候補を含むため追加せず",
+      "candidates_checked": 14,
+      "new_candidates": 0
+    },
+    {
+      "source": "ローソン公式ニュースリリース",
+      "url": "https://www.lawson.co.jp/company/news/year/2026/",
+      "status": "12月2日発表の「かざぐるま with LAWSON」12月11日開店情報などを確認。既存登録済み"
+    },
+    {
+      "source": "ミセイマ全国開店情報",
+      "url": "https://miseima.jp/open/",
+      "status": "2026年12月5日更新の掲載情報を参照。掲載情報は候補探索用とし、一次情報未確認の候補は追加しない"
+    },
+    {
+      "source": "日本ショッピングセンター協会",
+      "url": "https://www.jcsc.or.jp/sc_data/sc_open/sc_list",
+      "status": "2026年オープンSC一覧を確認。今回、未登録の個別テナントを一次情報で確定できず追加なし"
+    }
+  ],
+  "changes": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0,
+    "latest_json_updated": false
+  },
+  "integrity": {
+    "json_parse": "success",
+    "item_count": 3000,
+    "required_field_errors": 0,
+    "invalid_date_count": 0,
+    "exact_duplicate_groups": 0,
+    "date_sorted": true,
+    "action": "latest.json unchanged; existing records preserved"
+  },
+  "limitations": [
+    "全国すべての事業者を網羅した調査ではない",
+    "ミセイマの一覧は候補探索に使用し、一次情報で確認できない候補は追加していない",
+    "同一店舗の名称接頭辞・表記差のあるレコードは、同一性の確認なしに統合していない"
+  ],
+  "automation_check": {
+    "is_enabled": true,
+    "schedule_status": "active",
+    "schedule": "HOURLY;BYMINUTE=15",
+    "timezone": "Asia/Tokyo",
+    "next_run_time": "2026-12-06T02:15:00+09:00",
+    "latest_run_recorded_status": "in_progress",
+    "latest_run_completed_at": null
+  }
+}
