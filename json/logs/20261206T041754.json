@@ -1,0 +1,102 @@
+{
+  "run_at": "2026-12-06T04:17:54+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "source_checks": [
+    {
+      "name": "ビッグクリエイト株式会社 公式プレスリリース（PR TIMES配信）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000075.000152670.html",
+      "checked_window": "2026-12-10",
+      "result": "JACK IN THE DONUTS ノースポート・モール店（神奈川県横浜市都筑区）の開店日・所在地を確認。既存未登録のため1件追加。"
+    },
+    {
+      "name": "ビッグクリエイト株式会社 公式プレスリリース（PR TIMES配信）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000074.000152670.html",
+      "checked_window": "2026-12-06",
+      "result": "JACK IN THE DONUTS JR中野駅西改札店は既存の「JACK IN THE DONUTS（中野駅西改札内）」と同一店舗と判断し、別名での重複追加を回避。"
+    },
+    {
+      "name": "ローソン公式 新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked_window": "2026-12-08〜2026-12-17",
+      "result": "表示される新店候補を既存JSONと照合。今回確認した候補は既存登録済み。"
+    },
+    {
+      "name": "日本ケンタッキー・フライド・チキン公式 12月新店情報",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "checked_window": "2026-12-04〜2026-12-30",
+      "result": "公式発表の12月出店一覧を既存JSONと照合。今回追加を確定できる未登録店舗なし。"
+    },
+    {
+      "name": "ミセイマ 全国開店情報",
+      "url": "https://miseima.jp/open/",
+      "checked_window": "2026-12-06以降",
+      "result": "新着候補の発見に使用。店舗の開店日・所在地は運営会社の発表で確認できたもののみ反映。"
+    }
+  ],
+  "before": {
+    "path": "json/latest.json",
+    "blob_sha": "c9f5e9aeb4755083960ab9a41e17769b2ae4827c",
+    "item_count": 3000,
+    "period": "2026-09-04/2027-03-02",
+    "updatetime": "2026-12-06T01:12:52+09:00"
+  },
+  "changes": {
+    "added": 1,
+    "corrected": 0,
+    "deleted": 0,
+    "latest_json_written": true,
+    "added_items": [
+      {
+        "name": "JACK IN THE DONUTS ノースポート・モール店",
+        "prefecture": "神奈川県",
+        "city": "横浜市都筑区",
+        "opening_date": "2026-12-10",
+        "category": "ドーナツ専門店"
+      }
+    ]
+  },
+  "after": {
+    "path": "json/latest.json",
+    "blob_sha": "2a2d250cf7a2b866dab3f68753918a0b1da55e19",
+    "item_count": 3001,
+    "updatetime": "2026-12-06T04:17:54+09:00"
+  },
+  "checks": {
+    "json_parse": "success",
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_groups": 1,
+    "exact_duplicate_records_extra": 1,
+    "date_range": [
+      "2026-09-04",
+      "2027-03-02"
+    ],
+    "duplicate_key_definition": "name + prefecture + city + opening_date（categoryは除外）",
+    "duplicate_groups": [
+      {
+        "key": "ウェンディーズ・ファーストキッチン ワカバウォーク店|埼玉県|鶴ヶ島市|2026-12-05",
+        "categories": [
+          "ファストフード（ブランド変更・リニューアル予定）",
+          "ハンバーガー・ファストフード"
+        ]
+      }
+    ]
+  },
+  "notable_findings": [
+    "JACK IN THE DONUTS JR中野駅西改札店は既存の「JACK IN THE DONUTS（中野駅西改札内）」と同一店舗と判断し、追加していない。",
+    "ウェンディーズ・ファーストキッチン ワカバウォーク店は店舗名・都道府県・市区町村・開店日が同一の2レコードでcategoryが異なる。自動削除せず保護。"
+  ],
+  "limitations": [
+    "今回の確認は公式発表と主要な新店情報源の一部に基づく部分調査であり、全国の全事業者を網羅していない。",
+    "既存の分類差異を伴う重複候補1グループは未修正。"
+  ],
+  "automation": {
+    "enabled": true,
+    "status": "active",
+    "schedule": "毎時15分",
+    "timezone": "Asia/Tokyo",
+    "next_run_time": "2026-12-06T05:15:00+09:00",
+    "latest_recorded_run_status": "in_progress",
+    "latest_recorded_run_completed_at": null
+  }
+}
