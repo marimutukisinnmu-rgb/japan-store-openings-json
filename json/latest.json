@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-05T17:17:34+09:00",
+  "updatetime": "2026-12-05T19:19:24+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -18330,6 +18330,13 @@
       "category": "スーパーマーケット"
     },
     {
+      "name": "3COINS +plus アトレ中野",
+      "prefecture": "東京都",
+      "city": "中野区",
+      "opening_date": "2026-12-09",
+      "category": "雑貨"
+    },
+    {
       "name": "３COINS＋plus（アトレ中野）",
       "prefecture": "東京都",
       "city": "中野区",
@@ -18349,6 +18356,13 @@
       "city": "中野区",
       "opening_date": "2026-12-09",
       "category": "ギフト・生活雑貨"
+    },
+    {
+      "name": "COLLAGE GALLARDAGALANTE アトレ中野店",
+      "prefecture": "東京都",
+      "city": "中野区",
+      "opening_date": "2026-12-09",
+      "category": "レディースファッション"
     },
     {
       "name": "Francfranc（アトレ中野）",
