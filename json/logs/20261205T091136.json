@@ -1,0 +1,43 @@
+{
+  "run_at": "2026-12-05T09:11:36+09:00",
+  "result": "no_store_data_changes",
+  "source_checks": [
+    {
+      "name": "ローソン公式新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/",
+      "checked": "2026-12-05",
+      "scope": "2026-12-08〜2026-12-17",
+      "official_candidates": 21,
+      "matched_existing": 21,
+      "unmatched": 0,
+      "note": "かざぐるま with LAWSON は既存に同一店の2レコードがあるため、統合・削除せず維持"
+    },
+    {
+      "name": "KFC公式12月新店情報",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "checked": "2026-12-05",
+      "official_candidates": 11,
+      "matched_existing": 11,
+      "unmatched": 0,
+      "note": "公式掲載11店舗すべて既存登録を確認"
+    }
+  ],
+  "changes": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0,
+    "total_before": 2975,
+    "total_after": 2975
+  },
+  "validation": {
+    "json_parse": "success",
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_records": 0,
+    "sorted_by_opening_date": true
+  },
+  "held_items": [
+    "KFCの既存レコードのうち、今回確認した公式12月一覧に見当たらない店舗は、掲載差異の理由を確定できないため削除・訂正せず維持"
+  ],
+  "latest_sha_before": "4f4956e6dfb934474bd04be7947b8d9d81079c4c"
+}
