@@ -1,0 +1,85 @@
+{
+  "run_at": "2026-12-06T05:14:11+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "source_checks": [
+    {
+      "name": "ローソン公式 新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked_window": "2026-12-08〜2026-12-17",
+      "result": "公式掲載の13候補を既存JSONと都道府県・市区町村・開店日で照合。全候補に同一市区町村・開店日の既存レコードがあり、新規追加なし。名称「パークタワー川口本町」は接頭辞違いの既存レコードも確認。"
+    },
+    {
+      "name": "ローソン公式 ニュースリリース",
+      "url": "https://www.lawson.co.jp/company/news/",
+      "checked_window": "2026-12-01〜2026-12-04",
+      "result": "12月4日帯広大空町店、12月11日かざぐるま with LAWSON等の発表を確認。今回の新規追加候補として確定した未登録店舗なし。"
+    },
+    {
+      "name": "ミセイマ 全国開店情報（候補発見用）",
+      "url": "https://miseima.jp/open/",
+      "checked_window": "2026-12-06以降および直近更新掲載分",
+      "result": "新着候補を確認。候補情報のみでは追加せず、一次情報で開店日・所在地を裏付けられない候補は保留。"
+    }
+  ],
+  "before": {
+    "path": "json/latest.json",
+    "blob_sha": "2a2d250cf7a2b866dab3f68753918a0b1da55e19",
+    "item_count": 3001,
+    "period": "2026-09-04/2027-03-02",
+    "updatetime": "2026-12-06T04:17:54+09:00"
+  },
+  "changes": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0,
+    "latest_json_written": false,
+    "added_items": []
+  },
+  "after": {
+    "path": "json/latest.json",
+    "blob_sha": "2a2d250cf7a2b866dab3f68753918a0b1da55e19",
+    "item_count": 3001,
+    "updatetime": "2026-12-06T04:17:54+09:00"
+  },
+  "checks": {
+    "json_parse": "success",
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "date_sorted": true,
+    "exact_duplicate_groups": 1,
+    "exact_duplicate_records_extra": 1,
+    "date_range": [
+      "2026-09-04",
+      "2027-03-02"
+    ],
+    "duplicate_key_definition": "name + prefecture + city + opening_date（categoryは除外、文字列完全一致）",
+    "duplicate_groups": [
+      {
+        "key": "ウェンディーズ・ファーストキッチン ワカバウォーク店|埼玉県|鶴ヶ島市|2026-12-05",
+        "categories": [
+          "ファストフード（ブランド変更・リニューアル予定）",
+          "ハンバーガー・ファストフード"
+        ]
+      }
+    ]
+  },
+  "notable_findings": [
+    "ローソン公式の12月8日〜17日掲載候補13件は、既存データに同一市区町村・開店日のレコードが存在。新規追加は行わなかった。",
+    "名称接頭辞・全角半角・括弧等の表記差があるレコードを検出。店舗同一性を確実に確認できないものは統合せず保護。",
+    "既存JSON内に文字列完全一致キー（name + prefecture + city + opening_date）の重複候補が存在。自動削除せず保護。"
+  ],
+  "limitations": [
+    "全国の全事業者を網羅した調査ではない。",
+    "ミセイマは候補発見用として扱い、一次情報を確認できない候補は追加していない。",
+    "既存の重複・表記揺れは未修正。"
+  ],
+  "automation": {
+    "enabled": true,
+    "status": "active",
+    "schedule": "毎時15分",
+    "timezone": "Asia/Tokyo",
+    "next_run_time": "2026-12-06T05:15:00+09:00",
+    "latest_recorded_run_status": "in_progress",
+    "latest_recorded_run_completed_at": null
+  }
+}
