@@ -1,0 +1,57 @@
+{
+  "checked_at": "2026-12-07T03:18:52+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "latest_json": {
+    "path": "json/latest.json",
+    "blob_sha": "ba7ff164c28a8e48ac2870a1c91cff7e2e0e930a",
+    "updatetime": "2026-12-07T01:12:26+09:00",
+    "item_count": 3036,
+    "changed": false
+  },
+  "sources": [
+    {
+      "name": "ローソン公式新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked": "2026-12-07",
+      "result": "掲載中の12月新店情報を確認。12月8日〜17日の照合対象はすべて既存登録あり。新規追加なし"
+    },
+    {
+      "name": "KFC公式12月新店情報",
+      "url": "https://japan.kfc.co.jp/news_release/8200",
+      "checked": "2026-12-07",
+      "result": "12月の11店舗を確認。既知の照合対象はすべて既存登録あり。新規追加なし"
+    },
+    {
+      "name": "ミセイマ（候補発見用）",
+      "url": "https://miseima.jp/open/",
+      "checked": "2026-12-07",
+      "result": "表示上の最終更新は2026-12-06 22:10。二次情報として候補探索に使用し、同情報だけを根拠とする追加は行わない"
+    }
+  ],
+  "diff": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0,
+    "final_item_count": 3036
+  },
+  "validation": {
+    "json_parse": "success",
+    "required_field_missing": 0,
+    "invalid_date": 0,
+    "date_order_sorted": true,
+    "exact_duplicate_records": 0
+  },
+  "notes": [
+    "ローソン公式およびKFC公式で確認した既知候補18件は、名称・都道府県・市区町村・開店日が一致する既存レコードを確認。",
+    "最新JSONは変更せず、既存データを保護。",
+    "全国の全事業者を網羅した確認ではない。二次情報の未確認候補は追加していない。"
+  ],
+  "automation_status_at_check": {
+    "is_enabled": true,
+    "schedule": "hourly at minute 15",
+    "timezone": "Asia/Tokyo",
+    "next_run_time": "2026-12-07T03:15:00+09:00",
+    "last_run_recorded_status": "in_progress",
+    "last_run_completed_at": null
+  }
+}
