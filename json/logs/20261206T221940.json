@@ -1,0 +1,52 @@
+{
+  "run_at": "2026-12-06T22:19:40+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "result": "no_data_change",
+  "sources": [
+    {
+      "name": "ローソン公式新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked_candidates": 17,
+      "unmatched": 0
+    },
+    {
+      "name": "KFC公式12月新店情報",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "checked_candidates": 11,
+      "unmatched": 0
+    },
+    {
+      "name": "ミセイマ全国開店情報",
+      "url": "https://miseima.jp/open/?order=date&type=open",
+      "updated_at": "2026-12-06 18:48",
+      "use": "候補発見・二次情報。一次情報未確認の候補は追加せず"
+    }
+  ],
+  "before": {
+    "item_count": 3019,
+    "blob_sha": "05264b3cc4b607ffc04897cba0ab5c4880e46fef",
+    "updatetime": "2026-12-06T20:15:28+09:00"
+  },
+  "after": {
+    "item_count": 3019,
+    "blob_sha": "05264b3cc4b607ffc04897cba0ab5c4880e46fef",
+    "updatetime": "2026-12-06T20:15:28+09:00"
+  },
+  "validation": {
+    "json_parse": true,
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "date_sort_ok": true,
+    "exact_duplicate_groups": 0
+  },
+  "changes": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "notes": [
+    "ローソン公式の12月10日〜17日候補17件は既存登録と都道府県・市区町村・開店日が一致。",
+    "KFC公式の12月新店11店舗は既存登録済み。",
+    "最新JSONは変更せず保護。"
+  ]
+}
