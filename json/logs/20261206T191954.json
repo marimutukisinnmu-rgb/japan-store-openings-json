@@ -1,0 +1,55 @@
+{
+  "checked_at": "2026-12-06T19:19:54+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "target": "json/latest.json",
+  "source_updatetime": "2026-12-06T17:14:50+09:00",
+  "item_count": 3016,
+  "checks": {
+    "json_parse": "passed",
+    "required_fields": "passed",
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_groups": 0,
+    "date_order": "passed"
+  },
+  "sources": [
+    {
+      "name": "ローソン公式 新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked_candidates": 22,
+      "matched_existing": 22,
+      "unmatched": 0,
+      "note": "名称・日付の正規化照合。パークタワー川口本町、かざぐるま with LAWSONは複数候補レコードを検出したが自動削除せず維持。"
+    },
+    {
+      "name": "ミセイマ 全国開店情報",
+      "url": "https://miseima.jp/open/",
+      "updated_at": "2026-12-06 15:11",
+      "listed_items": 3204,
+      "role": "候補発見用の二次情報。上位候補3件は既存登録を確認。"
+    }
+  ],
+  "candidate_checks": [
+    {
+      "name": "博多大衆あいらしか 渋谷センター街店",
+      "found_existing": 1
+    },
+    {
+      "name": "Aru Pilates（アルピラティス） 恵比寿店",
+      "found_existing": 1
+    },
+    {
+      "name": "ワッツウィズ 観音ウォンツ店",
+      "found_existing": 1
+    }
+  ],
+  "changes": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "latest_json_written": false,
+  "reason": "確認した候補は既存データに登録済み。既存JSONは変更せず保護し、監査ログのみ追加。",
+  "source_blob_sha": "d57c63119712fd55a9d55e098e1b3a58aa60b802",
+  "automation_state": "active at initial inspection; recurring task state inspected"
+}
