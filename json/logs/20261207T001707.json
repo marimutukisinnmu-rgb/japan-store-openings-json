@@ -1,0 +1,47 @@
+{
+  "run_at": "2026-12-07T00:17:07+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "target": "json/latest.json",
+  "result": "no_change",
+  "before": {
+    "item_count": 3019,
+    "blob_sha": "05264b3cc4b607ffc04897cba0ab5c4880e46fef",
+    "updatetime": "2026-12-06T20:15:28+09:00"
+  },
+  "after": {
+    "item_count": 3019,
+    "blob_sha": "05264b3cc4b607ffc04897cba0ab5c4880e46fef",
+    "updatetime": "2026-12-06T20:15:28+09:00"
+  },
+  "changes": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "validation": {
+    "json_parse": "passed",
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "date_order_sorted": true,
+    "exact_duplicate_groups": 0
+  },
+  "sources": [
+    {
+      "name": "ローソン公式新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "note": "掲載中の12月新店情報を既存レコードと照合。確認できた対象は既存登録済み。"
+    },
+    {
+      "name": "ミセイマ全国開店情報",
+      "url": "https://miseima.jp/open/?order=date&type=open",
+      "note": "候補発見用の二次情報。一次情報で裏付けられない候補は追加せず。"
+    },
+    {
+      "name": "日本ケンタッキー・フライド・チキン公式新店情報",
+      "url": "https://japan.kfc.co.jp/news_release/8200",
+      "note": "12月の公式新店候補を既存データと照合。"
+    }
+  ],
+  "unverified": "全国すべての事業者を網羅した調査ではない。二次情報だけの候補は未確認扱いとし追加していない。",
+  "note": "Existing records were preserved; no speculative edits."
+}
