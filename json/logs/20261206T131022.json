@@ -1,0 +1,39 @@
+{
+  "run_at": "2026-12-06T13:10:22+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "target": "json/latest.json",
+  "result": "no_data_change",
+  "before_count": 3012,
+  "after_count": 3012,
+  "latest_blob_sha": "ebc48e23c298ed5f0d8097a8cb2db41e28a2d645",
+  "latest_updatetime": "2026-12-06T09:18:16+09:00",
+  "source_checks": [
+    {
+      "name": "ローソン公式 新店舗情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked_candidates": 16,
+      "matched_existing": 16,
+      "unmatched": 0
+    },
+    {
+      "name": "ミセイマ 全国開店情報",
+      "url": "https://miseima.jp/open/",
+      "role": "secondary discovery source; no unverified records added"
+    }
+  ],
+  "quality": {
+    "json_parse": "success",
+    "required_fields_missing": 0,
+    "invalid_opening_date_format": 0,
+    "exact_duplicate_groups": 1,
+    "duplicate_note": "ウェンディーズ・ファーストキッチン ワカバウォーク店のcategory違い2件を保護。パークタワー川口本町も名称違い2件が存在するため統合せず保護。"
+  },
+  "write": {
+    "latest_json": "not_modified",
+    "audit_log": "pending"
+  },
+  "limitations": [
+    "全国全事業者を網羅した調査ではない",
+    "公式情報の候補照合はローソン16件を対象"
+  ]
+}
