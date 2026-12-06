@@ -1,0 +1,48 @@
+{
+  "checked_at": "2026-12-06T15:10:50+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "sources": [
+    {
+      "name": "ローソン公式新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "result": "掲載中の候補を照合。12月11日〜17日の確認対象店舗は既存登録済み"
+    },
+    {
+      "name": "KFC公式12月新店情報",
+      "url": "https://japan.kfc.co.jp/news_release/8200",
+      "result": "12月10日〜30日の確認対象店舗は既存登録済み"
+    },
+    {
+      "name": "ミセイマ全国開店情報",
+      "url": "https://miseima.jp/open/",
+      "result": "候補発見用の二次情報。一次情報で確認できない候補は追加せず"
+    }
+  ],
+  "before": {
+    "blob_sha": "0f5792814b2ec58005735af92595600568bfbd93",
+    "item_count": 3013,
+    "updatetime": "2026-12-06T14:12:56+09:00"
+  },
+  "changes": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0,
+    "latest_json_changed": false
+  },
+  "checks": {
+    "json_parse": true,
+    "required_fields_missing": 0,
+    "invalid_opening_date_format": 0,
+    "chronological_order": true,
+    "exact_duplicate_groups": 0
+  },
+  "note": "新規候補は既存レコードとの一致を確認。最新JSONは変更せず保護。二次情報のみの候補は未追加。",
+  "automation": {
+    "enabled": true,
+    "status": "active",
+    "schedule": "hourly at minute 15",
+    "timezone": "Asia/Tokyo",
+    "next_run_time": "2026-12-06T15:15:00+09:00",
+    "last_run_recorded_status": "in_progress"
+  }
+}
