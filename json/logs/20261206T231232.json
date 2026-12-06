@@ -1,0 +1,47 @@
+{
+  "run_at": "2026-12-06T23:12:32+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "result": "no_data_change",
+  "sources": [
+    {
+      "name": "ローソン公式新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked_candidates": 22,
+      "unmatched": 0,
+      "notes": "2026-12-08〜2026-12-17の公式掲載候補を開店日・都道府県・市区町村・店舗名で既存項目と照合。"
+    },
+    {
+      "name": "ミセイマ全国開店情報",
+      "url": "https://miseima.jp/open/?order=date&type=open",
+      "updated_at": "2026-12-06 18:48",
+      "use": "候補発見・二次情報。直近掲載の候補は既存JSONとの一致を確認。一次情報を確認できない候補は追加せず。"
+    }
+  ],
+  "before": {
+    "item_count": 3019,
+    "blob_sha": "05264b3cc4b607ffc04897cba0ab5c4880e46fef",
+    "updatetime": "2026-12-06T20:15:28+09:00"
+  },
+  "after": {
+    "item_count": 3019,
+    "blob_sha": "05264b3cc4b607ffc04897cba0ab5c4880e46fef",
+    "updatetime": "2026-12-06T20:15:28+09:00"
+  },
+  "validation": {
+    "json_parse": true,
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "date_sort_ok": true,
+    "exact_duplicate_groups": 0
+  },
+  "changes": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "notes": [
+    "ローソン公式の12月8日〜17日候補22件は、既存JSONに開店日・都道府県・市区町村が一致する登録を確認。",
+    "ミセイマの12月6日18:48更新情報を候補発見に利用。確認できた直近候補は既存登録済み。",
+    "最新JSONは変更せず保護。GitHub上のJSON全3,019件を解析し、必須項目・日付形式・日付順・完全一致重複を検査。"
+  ]
+}
