@@ -1,0 +1,135 @@
+{
+  "checked_at": "2026-12-07T08:14:09+09:00",
+  "result": "no_data_change_audit",
+  "before_count": 3051,
+  "after_count": 3051,
+  "added_count": 0,
+  "corrected_count": 0,
+  "deleted_count": 0,
+  "sources": [
+    {
+      "publisher": "Lawson",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked": "2026-12-07",
+      "role": "official current store-opening listing"
+    },
+    {
+      "publisher": "KFC Japan",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "checked": "2026-12-07",
+      "role": "official December 2026 new-store announcement"
+    },
+    {
+      "publisher": "Miseima",
+      "url": "https://miseima.jp/open/",
+      "checked": "2026-12-07",
+      "role": "secondary discovery source only"
+    }
+  ],
+  "validation": {
+    "json_parse": "passed",
+    "required_fields": "passed",
+    "invalid_record_count": 0,
+    "date_sort": "passed",
+    "exact_duplicate_records": 0,
+    "duplicate_name_prefecture_city_date_groups": 1,
+    "lawson_candidate_name_match_counts": [
+      {
+        "name": "パークタワー川口本町",
+        "count": 2
+      },
+      {
+        "name": "札幌琴似１条一丁目",
+        "count": 2
+      },
+      {
+        "name": "黒石駅前",
+        "count": 2
+      },
+      {
+        "name": "川越旭町三丁目",
+        "count": 2
+      },
+      {
+        "name": "Ｈ府中市役所",
+        "count": 2
+      },
+      {
+        "name": "三鷹牟礼三丁目",
+        "count": 2
+      },
+      {
+        "name": "中野中央二丁目",
+        "count": 3
+      },
+      {
+        "name": "八王子万町",
+        "count": 2
+      },
+      {
+        "name": "福井空港通",
+        "count": 2
+      },
+      {
+        "name": "彦根元町",
+        "count": 2
+      },
+      {
+        "name": "敷津西一丁目",
+        "count": 2
+      },
+      {
+        "name": "寝屋川田井西町",
+        "count": 2
+      },
+      {
+        "name": "和泉府中駅西",
+        "count": 2
+      },
+      {
+        "name": "姫路北条一丁目",
+        "count": 2
+      },
+      {
+        "name": "かざぐるま with LAWSON",
+        "count": 3
+      },
+      {
+        "name": "台東清川二丁目",
+        "count": 2
+      },
+      {
+        "name": "岐阜鏡島南二丁目",
+        "count": 2
+      },
+      {
+        "name": "松山辻町",
+        "count": 2
+      },
+      {
+        "name": "長崎新大工町",
+        "count": 2
+      },
+      {
+        "name": "Ｓ五島中央病院",
+        "count": 2
+      },
+      {
+        "name": "富山公設市場",
+        "count": 2
+      },
+      {
+        "name": "江別野幌若葉町",
+        "count": 2
+      }
+    ],
+    "latest_json_refetch": "not_applicable_latest_json_unchanged"
+  },
+  "latest_json_blob_sha": "1c273200b3cd92b57f12c80e8fe118516b64957d",
+  "notes": [
+    "Lawson official listing currently includes the 2026-12-08 through 2026-12-17 entries checked in the previous and current runs; listed target candidates were already present in latest.json.",
+    "KFC's official 2026-12 release lists 11 stores; no unregistered store from the checked set was identified in this run.",
+    "Miseima reported 3,256 published events and 12 openings today as of 2026-12-07 04:35; it was used only to discover candidates. New candidates not independently verified against primary sources were not added.",
+    "No verified missing candidate was identified in the reviewed source set; latest.json was not modified."
+  ]
+}
