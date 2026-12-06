@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-07T01:12:26+09:00",
+  "updatetime": "2026-12-07T04:10:54+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -17420,6 +17420,13 @@
       "category": "コンビニ"
     },
     {
+      "name": "アピタ刈谷店",
+      "prefecture": "愛知県",
+      "city": "刈谷市",
+      "opening_date": "2026-12-04",
+      "category": "フライドチキン・ファストフード"
+    },
+    {
       "name": "ケンタッキーフライドチキン アピタ刈谷店",
       "prefecture": "愛知県",
       "city": "刈谷市",
@@ -18139,6 +18146,13 @@
       "city": "福岡市中央区",
       "opening_date": "2026-12-05",
       "category": "ドーナツカフェ"
+    },
+    {
+      "name": "イオンモール姫路大津店",
+      "prefecture": "兵庫県",
+      "city": "姫路市",
+      "opening_date": "2026-12-05",
+      "category": "フライドチキン・ファストフード"
     },
     {
       "name": "ケンタッキーフライドチキン イオンモール姫路大津店",
@@ -19576,7 +19590,21 @@
       "category": "コンビニエンスストア"
     },
     {
+      "name": "松山辻町",
+      "prefecture": "愛媛県",
+      "city": "松山市",
+      "opening_date": "2026-12-11",
+      "category": "コンビニエンスストア"
+    },
+    {
       "name": "かざぐるま with LAWSON",
+      "prefecture": "茨城県",
+      "city": "常陸大宮市",
+      "opening_date": "2026-12-11",
+      "category": "コンビニエンスストア"
+    },
+    {
+      "name": "かざぐるま　ｗｉｔｈ　ＬＡＷＳＯＮ",
       "prefecture": "茨城県",
       "city": "常陸大宮市",
       "opening_date": "2026-12-11",
@@ -19591,6 +19619,13 @@
     },
     {
       "name": "ローソン 岐阜鏡島南二丁目",
+      "prefecture": "岐阜県",
+      "city": "岐阜市",
+      "opening_date": "2026-12-11",
+      "category": "コンビニエンスストア"
+    },
+    {
+      "name": "岐阜鏡島南二丁目",
       "prefecture": "岐阜県",
       "city": "岐阜市",
       "opening_date": "2026-12-11",
@@ -19709,6 +19744,13 @@
       "category": "コンビニエンスストア"
     },
     {
+      "name": "長崎新大工町",
+      "prefecture": "長崎県",
+      "city": "長崎市",
+      "opening_date": "2026-12-11",
+      "category": "コンビニエンスストア"
+    },
+    {
       "name": "七宝麻辣湯 長野店",
       "prefecture": "長野県",
       "city": "長野市",
@@ -19738,6 +19780,13 @@
     },
     {
       "name": "ローソン 台東清川二丁目",
+      "prefecture": "東京都",
+      "city": "台東区",
+      "opening_date": "2026-12-11",
+      "category": "コンビニエンスストア"
+    },
+    {
+      "name": "台東清川二丁目",
       "prefecture": "東京都",
       "city": "台東区",
       "opening_date": "2026-12-11",
@@ -19889,6 +19938,13 @@
       "city": "揖斐郡池田町",
       "opening_date": "2026-12-14",
       "category": "ファストフード"
+    },
+    {
+      "name": "Ｓ五島中央病院",
+      "prefecture": "長崎県",
+      "city": "五島市",
+      "opening_date": "2026-12-14",
+      "category": "コンビニエンスストア"
     },
     {
       "name": "ローソン Ｓ五島中央病院",
@@ -20136,6 +20192,13 @@
       "category": "コンビニ"
     },
     {
+      "name": "富山公設市場",
+      "prefecture": "富山県",
+      "city": "富山市",
+      "opening_date": "2026-12-16",
+      "category": "コンビニエンスストア"
+    },
+    {
       "name": "Max Mara 75 Years: The Art of Making（岩田屋本店 POP UP STORE）",
       "prefecture": "福岡県",
       "city": "福岡市中央区",
@@ -20225,6 +20288,13 @@
       "city": "江別市",
       "opening_date": "2026-12-17",
       "category": "コンビニ"
+    },
+    {
+      "name": "江別野幌若葉町",
+      "prefecture": "北海道",
+      "city": "江別市",
+      "opening_date": "2026-12-17",
+      "category": "コンビニエンスストア"
     },
     {
       "name": "ENHYPEN WORLD TOUR 'BLOOD SAGA' IN JAPAN POP UP STORE（愛知）",
@@ -20766,6 +20836,13 @@
       "category": "ラーメン店（業態転換・リニューアル）"
     },
     {
+      "name": "イオン小平店",
+      "prefecture": "東京都",
+      "city": "小平市",
+      "opening_date": "2026-12-29",
+      "category": "フライドチキン・ファストフード"
+    },
+    {
       "name": "ケンタッキーフライドチキン イオン小平店",
       "prefecture": "東京都",
       "city": "小平市",
@@ -20780,11 +20857,25 @@
       "category": "ファストフード"
     },
     {
+      "name": "祖師ヶ谷大蔵店",
+      "prefecture": "東京都",
+      "city": "世田谷区",
+      "opening_date": "2026-12-29",
+      "category": "フライドチキン・ファストフード"
+    },
+    {
       "name": "マクドナルド 各務原いちょう通り店",
       "prefecture": "岐阜県",
       "city": "各務原市",
       "opening_date": "2026-12-30",
       "category": "ファストフード"
+    },
+    {
+      "name": "イオンモール幕張新都心エキマエモール店",
+      "prefecture": "千葉県",
+      "city": "千葉市美浜区",
+      "opening_date": "2026-12-30",
+      "category": "フライドチキン・ファストフード"
     },
     {
       "name": "ケンタッキーフライドチキン イオンモール幕張新都心エキマエモール店",
@@ -20801,11 +20892,25 @@
       "category": "ファストフード"
     },
     {
+      "name": "玉出南港通り店",
+      "prefecture": "大阪府",
+      "city": "大阪市住之江区",
+      "opening_date": "2026-12-30",
+      "category": "フライドチキン・ファストフード"
+    },
+    {
       "name": "ケンタッキーフライドチキン 新小岩駅南口店",
       "prefecture": "東京都",
       "city": "葛飾区",
       "opening_date": "2026-12-30",
       "category": "ファストフード"
+    },
+    {
+      "name": "新小岩駅南口店",
+      "prefecture": "東京都",
+      "city": "葛飾区",
+      "opening_date": "2026-12-30",
+      "category": "フライドチキン・ファストフード"
     },
     {
       "name": "『黒子のバスケ』ぶらっと食べ歩き POP UP SHOP＆CAFE in Tree Village（大阪）",
