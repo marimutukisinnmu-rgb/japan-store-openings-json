@@ -1,0 +1,79 @@
+{
+  "checked_at": "2026-12-06T20:15:28+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "target": "json/latest.json",
+  "source_updatetime": "2026-12-06T20:15:28+09:00",
+  "item_count": 3019,
+  "sources": [
+    {
+      "name": "ローソン公式 新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "role": "公式掲載の新店候補確認。今回は既存登録候補との照合。"
+    },
+    {
+      "name": "ビッグクリエイト株式会社 公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000074.000152670.html",
+      "verified_store": "JACK IN THE DONUTS JR中野駅西改札店",
+      "opening_date": "2026-12-06",
+      "location": "東京都中野区中野4-9-26 中野駅西改札内コンコース"
+    },
+    {
+      "name": "Tomod's公式店舗ページ",
+      "url": "https://shop.tomods.jp/detail/817/",
+      "verified_store": "AP by AMERICAN PHARMACY 中野西改札内店",
+      "opening_date": "2026-12-06",
+      "location": "東京都中野区中野4-9-26 中野駅西改札内"
+    },
+    {
+      "name": "インターゼロ株式会社 公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000008.000083749.html",
+      "verified_store": "ヴィンテージウォッチ専門店「小路（komichi）」",
+      "opening_date": "2026-12-07",
+      "location": "東京都千代田区神田神保町1-16-3 TSI神保町ビル3階"
+    },
+    {
+      "name": "ミセイマ 全国開店情報",
+      "url": "https://miseima.jp/open/?type=open",
+      "role": "二次情報による候補発見。未確認候補は追加せず。"
+    }
+  ],
+  "changes": {
+    "added": 3,
+    "corrected": 0,
+    "deleted": 0,
+    "added_items": [
+      {
+        "name": "JACK IN THE DONUTS JR中野駅西改札店",
+        "prefecture": "東京都",
+        "city": "中野区",
+        "opening_date": "2026-12-06",
+        "category": "ドーナツ専門店"
+      },
+      {
+        "name": "AP by AMERICAN PHARMACY 中野西改札内店",
+        "prefecture": "東京都",
+        "city": "中野区",
+        "opening_date": "2026-12-06",
+        "category": "ドラッグストア"
+      },
+      {
+        "name": "ヴィンテージウォッチ専門店「小路（komichi）」",
+        "prefecture": "東京都",
+        "city": "千代田区",
+        "opening_date": "2026-12-07",
+        "category": "ヴィンテージウォッチ専門店"
+      }
+    ]
+  },
+  "checks": {
+    "json_parse": "passed",
+    "required_fields": "passed",
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "date_order": "passed",
+    "exact_duplicate_groups": 0
+  },
+  "latest_json_written": true,
+  "source_blob_sha": "05264b3cc4b607ffc04897cba0ab5c4880e46fef",
+  "update_commit": "4a93cf57607f177c08a73c077d71e09adf4790a8"
+}
