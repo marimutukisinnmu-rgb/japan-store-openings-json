@@ -1,0 +1,102 @@
+{
+  "run_at": "2026-12-06T09:18:16+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "result": "updated",
+  "source_checks": [
+    {
+      "name": "amepla official announcement",
+      "url": "https://www.amepla.jp/media/amepla-shop-unimall/",
+      "new_item": "amepla ユニモール店"
+    },
+    {
+      "name": "Izu Shaboten Park official announcement",
+      "url": "https://www.tokyodomecity.anitouch.com/571/",
+      "new_item": "アニタッチ OSAKA なんば"
+    },
+    {
+      "name": "Interzero official press release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000008.000083749.html",
+      "new_item": "小路（komichi）"
+    },
+    {
+      "name": "Fantasista official press release",
+      "url": "https://tohakusha.com/main/html/rd/p/000000069.000093934.html",
+      "new_items": [
+        "おたからや 森下駅前店",
+        "おたからや 稲浜店"
+      ]
+    }
+  ],
+  "existing_matches": [
+    {
+      "name": "JACK IN THE DONUTS JR中野駅西改札店",
+      "matched_existing": "JACK IN THE DONUTS（中野駅西改札内）",
+      "note": "同じ中野駅西改札内の店舗として既存登録。重複追加せず。"
+    },
+    {
+      "name": "DOOR TO GOLF 大府店",
+      "note": "既存登録済み。"
+    },
+    {
+      "name": "numbuzin HIROSHIMA",
+      "note": "既存登録済み。"
+    },
+    {
+      "name": "fwee Agit HIROSHIMA",
+      "note": "既存登録済み。"
+    }
+  ],
+  "before_count": 3007,
+  "added": 5,
+  "added_items": [
+    {
+      "name": "amepla ユニモール店",
+      "prefecture": "愛知県",
+      "city": "名古屋市中村区",
+      "opening_date": "2026-12-11",
+      "category": "健康雑貨・スニーカー等の常設店"
+    },
+    {
+      "name": "アニタッチ OSAKA なんば",
+      "prefecture": "大阪府",
+      "city": "大阪市中央区",
+      "opening_date": "2026-12-21",
+      "category": "屋内型ふれあい動物園"
+    },
+    {
+      "name": "小路（komichi）",
+      "prefecture": "東京都",
+      "city": "千代田区",
+      "opening_date": "2026-12-07",
+      "category": "ヴィンテージウォッチ専門店・ショールーム"
+    },
+    {
+      "name": "おたからや 森下駅前店",
+      "prefecture": "東京都",
+      "city": "江東区",
+      "opening_date": "2026-12-18",
+      "category": "買取専門店"
+    },
+    {
+      "name": "おたからや 稲浜店",
+      "prefecture": "千葉県",
+      "city": "千葉市美浜区",
+      "opening_date": "2026-12-21",
+      "category": "買取専門店"
+    }
+  ],
+  "after_count": 3012,
+  "corrected": 0,
+  "deleted": 0,
+  "validation": {
+    "json_parse": "success",
+    "count": 3012,
+    "sorted_by_opening_date": true,
+    "missing_required_fields": 0,
+    "invalid_date_format": 0,
+    "exact_duplicate_groups": 1,
+    "existing_data_preserved": true
+  },
+  "latest_json_commit": "fc54ca8d80fe7537972e0696a457de9396fba52d",
+  "latest_json_blob": "ebc48e23c298ed5f0d8097a8cb2db41e28a2d645"
+}
