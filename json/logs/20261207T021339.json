@@ -1,0 +1,74 @@
+{
+  "checked_at": "2026-12-07T02:13:39+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "latest_json": {
+    "path": "json/latest.json",
+    "blob_sha": "ba7ff164c28a8e48ac2870a1c91cff7e2e0e930a",
+    "updatetime": "2026-12-07T01:12:26+09:00",
+    "item_count": 3036,
+    "changed": false
+  },
+  "sources": [
+    {
+      "name": "ローソン公式新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked": "2026-12-07",
+      "result": "12月8日〜17日掲載分を照合。前回追加対象13店舗はすべて既存登録あり"
+    },
+    {
+      "name": "KFC公式12月新店情報",
+      "url": "https://japan.kfc.co.jp/news_release/8200",
+      "checked": "2026-12-07",
+      "result": "12月の掲載店舗を確認。前回照合対象4店舗はすべて既存登録あり"
+    },
+    {
+      "name": "FS.shake公式プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000270.000035671.html",
+      "checked": "2026-12-07",
+      "result": "博多大衆あいらしか 渋谷センター街店、12月7日開店。既存登録あり"
+    },
+    {
+      "name": "インターゼロ公式プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000008.000083749.html",
+      "checked": "2026-12-07",
+      "result": "小路（komichi）、12月7日開店。既存登録あり"
+    },
+    {
+      "name": "BENOW JAPAN公式プレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000128.000035071.html",
+      "checked": "2026-12-07",
+      "result": "numbuzin HIROSHIMAとfwee Agit HIROSHIMA、12月7日開店。両店舗とも既存登録あり"
+    },
+    {
+      "name": "ミセイマ（候補発見用）",
+      "url": "https://miseima.jp/open/",
+      "checked": "2026-12-07",
+      "result": "二次情報として候補探索に使用。掲載情報だけを根拠に追加はしていない"
+    }
+  ],
+  "diff": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0,
+    "final_item_count": 3036
+  },
+  "validation": {
+    "json_parse": "success",
+    "required_field_missing": 0,
+    "invalid_date": 0,
+    "date_order_sorted": true,
+    "exact_duplicate_groups": 0
+  },
+  "notes": [
+    "既存登録のカテゴリ違い・同名複数レコードは統合せず保持。",
+    "公式情報で確認した候補はすべて既存登録済みのためlatest.jsonは変更しない。"
+  ],
+  "automation_status": {
+    "is_enabled": true,
+    "schedule": "hourly at minute 15",
+    "timezone": "Asia/Tokyo",
+    "next_run_time": "2026-12-07T02:15:00+09:00",
+    "last_run_recorded_status": "in_progress",
+    "last_run_completed_at": null
+  }
+}
