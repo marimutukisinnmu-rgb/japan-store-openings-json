@@ -1,0 +1,83 @@
+{
+  "checked_at": "2026-12-07T07:15:21+09:00",
+  "result": "no_data_change_audit",
+  "before_count": 3051,
+  "after_count": 3051,
+  "added_count": 0,
+  "corrected_count": 0,
+  "deleted_count": 0,
+  "sources": [
+    {
+      "publisher": "Lawson",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked": "2026-12-07",
+      "role": "official store-opening listing; checked current upcoming entries"
+    },
+    {
+      "publisher": "KFC Japan",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "checked": "2026-12-07",
+      "role": "official December 2026 new-store announcement"
+    },
+    {
+      "publisher": "FS.shake / PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000270.000035671.html",
+      "checked": "2026-12-07",
+      "role": "official company press release"
+    },
+    {
+      "publisher": "Interzero / PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000008.000083749.html",
+      "checked": "2026-12-07",
+      "role": "official company press release"
+    },
+    {
+      "publisher": "BENOW JAPAN / PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000128.000035071.html",
+      "checked": "2026-12-07",
+      "role": "official company press release covering both Hiroshima stores"
+    },
+    {
+      "publisher": "Miseima",
+      "url": "https://miseima.jp/open/",
+      "checked": "2026-12-07",
+      "role": "secondary discovery source only"
+    }
+  ],
+  "validation": {
+    "json_parse": "passed",
+    "required_fields": "passed",
+    "invalid_record_count": 0,
+    "date_sort": "passed",
+    "exact_duplicate_records": 0,
+    "candidate_match_results": [
+      {
+        "name": "博多大衆あいらしか 渋谷センター街店",
+        "count": 1,
+        "source": "https://prtimes.jp/main/html/rd/p/000000270.000035671.html"
+      },
+      {
+        "name": "ヴィンテージウォッチ専門店「小路（komichi）」",
+        "count": 1,
+        "source": "https://prtimes.jp/main/html/rd/p/000000008.000083749.html"
+      },
+      {
+        "name": "numbuzin HIROSHIMA",
+        "count": 1,
+        "source": "https://prtimes.jp/main/html/rd/p/000000128.000035071.html"
+      },
+      {
+        "name": "fwee Agit HIROSHIMA",
+        "count": 1,
+        "source": "https://prtimes.jp/main/html/rd/p/000000128.000035071.html"
+      }
+    ],
+    "latest_json_refetch": "not_applicable_latest_json_unchanged"
+  },
+  "latest_json_blob_sha": "1c273200b3cd92b57f12c80e8fe118516b64957d",
+  "notes": [
+    "Four independently confirmed 2026-12-07 opening candidates were checked against latest.json; all four already have matching records.",
+    "The name 小路（komichi）also appears as a second record under an abbreviated name with the same prefecture, city and opening date. This was preserved; no merge or deletion was made.",
+    "No new verified unregistered candidate was found in this run; latest.json was not modified."
+  ]
+}
