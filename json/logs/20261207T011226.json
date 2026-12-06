@@ -1,0 +1,34 @@
+{
+  "checked_at": "2026-12-07T01:12:26+09:00",
+  "target": "json/latest.json",
+  "sources": [
+    {
+      "name": "ローソン公式 新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked_candidates": 13,
+      "added": 13
+    },
+    {
+      "name": "日本KFC公式 12月新店情報",
+      "url": "https://japan.kfc.co.jp/news_release/8200",
+      "checked_candidates": 4,
+      "added": 4
+    }
+  ],
+  "changes": {
+    "before": 3019,
+    "added": 17,
+    "corrected": 0,
+    "deleted": 0,
+    "after": 3036
+  },
+  "validation": {
+    "json_parse": "success",
+    "required_field_or_date_errors": 0,
+    "exact_duplicate_groups": 0,
+    "date_sorted": true
+  },
+  "latest_json_blob_sha": "ba7ff164c28a8e48ac2870a1c91cff7e2e0e930a",
+  "commit": "089aa5932eb7aed40d792874e4140bd76da6e548",
+  "unverified": "今回の照合対象外の全国事業者・個別店舗情報。"
+}
