@@ -1,0 +1,47 @@
+{
+  "run_at": "2026-12-06T17:14:50+09:00",
+  "source_checks": [
+    {
+      "name": "Lawson official new stores",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "result": "Official December listings reviewed; no verified new Lawson record added in this run."
+    },
+    {
+      "name": "Miseima nationwide openings",
+      "url": "https://miseima.jp/open/?type=open",
+      "updated": "2026-12-06 11:11 JST",
+      "result": "Discovery source; candidates cross-checked against operator announcements."
+    },
+    {
+      "name": "FS.shake official release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000270.000035671.html",
+      "result": "Verified 博多大衆あいらしか 渋谷センター街店, 2026-12-07, 東京都渋谷区宇田川町32-12."
+    },
+    {
+      "name": "U-choice official release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000002.000161810.html",
+      "result": "Verified Aru Pilates（アルピラティス）恵比寿店, 2026-12-06, 東京都渋谷区恵比寿4-10-8."
+    },
+    {
+      "name": "Watts official release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000454.000084599.html",
+      "result": "Verified ワッツウィズ 観音ウォンツ店, 2026-12-06, 広島県広島市西区南観音7-4-24."
+    }
+  ],
+  "previous_count": 3013,
+  "added": [
+    "博多大衆あいらしか 渋谷センター街店",
+    "Aru Pilates（アルピラティス） 恵比寿店",
+    "ワッツウィズ 観音ウォンツ店"
+  ],
+  "updated_count": 3016,
+  "latest_blob_sha": "d57c63119712fd55a9d55e098e1b3a58aa60b802",
+  "validation": {
+    "json_parse": "success",
+    "required_fields": "all added entries populated",
+    "date_sort": "sorted",
+    "added_entries_present": true
+  },
+  "errors": [],
+  "unverified": "全国全事業者の網羅性は保証しない。今回発見した他の候補は一次情報の照合が未完了のため追加対象外。"
+}
