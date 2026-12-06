@@ -1,0 +1,50 @@
+{
+  "run_at": "2026-12-06T10:12:37+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "target": "json/latest.json",
+  "result": "no_change",
+  "before_count": 3012,
+  "after_count": 3012,
+  "added": 0,
+  "corrected": 0,
+  "deleted": 0,
+  "source_checks": [
+    {
+      "source": "Lawson official new-store information",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "result": "upcoming December listings checked against existing records; no confirmed missing entry"
+    },
+    {
+      "source": "KFC Japan official December 2026 openings",
+      "url": "https://japan.kfc.co.jp/news_release/8200",
+      "result": "11 listed stores checked against existing records; all matched"
+    },
+    {
+      "source": "Second Retailing Group December 2026 openings",
+      "url": "https://prtimes.jp/main/html/rd/p/000000276.000141539.html",
+      "result": "domestic opening list checked against existing records; all matched"
+    },
+    {
+      "source": "Miseima nationwide opening index",
+      "url": "https://miseima.jp/open/",
+      "result": "used for discovery only; candidates not independently confirmed were not added"
+    }
+  ],
+  "validation": {
+    "json_parse": "passed",
+    "required_fields_missing": 0,
+    "invalid_date_format": 0,
+    "chronological_sort": "passed",
+    "exact_duplicate_groups": 1,
+    "duplicate_note": "Wendy's First Kitchen Wakaba Walk entry occurs twice with differing category values; preserved without deletion"
+  },
+  "save": {
+    "latest_json_changed": false,
+    "latest_json_blob_sha": "ebc48e23c298ed5f0d8097a8cb2db41e28a2d645"
+  },
+  "limitations": [
+    "Nationwide completeness is not established.",
+    "No unverified candidates were added.",
+    "Existing exact duplicate group was preserved pending authoritative resolution."
+  ]
+}
