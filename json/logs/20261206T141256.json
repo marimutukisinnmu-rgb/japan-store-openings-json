@@ -1,0 +1,63 @@
+{
+  "run_at": "2026-12-06T14:12:56+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "result": "updated",
+  "before": {
+    "count": 3012,
+    "blob_sha": "ebc48e23c298ed5f0d8097a8cb2db41e28a2d645"
+  },
+  "after": {
+    "count": 3013,
+    "blob_sha": "0f5792814b2ec58005735af92595600568bfbd93",
+    "updatetime": "2026-12-06T14:12:56+09:00"
+  },
+  "changes": {
+    "added": 1,
+    "item": {
+      "name": "ALWAYS OUT OF STOCK",
+      "prefecture": "東京都",
+      "city": "目黒区",
+      "opening_date": "2026-12-05",
+      "category": "アパレル・ファッション"
+    }
+  },
+  "checks": {
+    "json_parse": true,
+    "required_fields_missing": 0,
+    "invalid_dates": 0,
+    "exact_duplicate_groups": 1,
+    "date_sorted": true
+  },
+  "sources": [
+    {
+      "name": "HI-LIFE-SB株式会社 / PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000008.000112608.html",
+      "facts": "ALWAYS OUT OF STOCK; Tokyo, Meguro-ku, Kamimeguro 2-38-10; grand opening 2026-12-05",
+      "decision": "added"
+    },
+    {
+      "name": "株式会社Suage Japan / PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000019.000045075.html",
+      "facts": "北海道スープカレーSuage 秋葉原店; Tokyo Chiyoda-ku; 2026-12-10",
+      "decision": "existing entries found; no additional record"
+    },
+    {
+      "name": "Lawson official new store information",
+      "url": "https://www.lawson.co.jp/newstore/",
+      "facts": "December 2026 store announcements reviewed; new entries not independently added without a complete item-by-item diff",
+      "decision": "reference_checked_partial"
+    },
+    {
+      "name": "Nagoya Topic",
+      "url": "https://nagoyato.com/posts/21401",
+      "facts": "BEUTEA -PINK- opening 2026-12-04 at Tsurumai Park",
+      "decision": "not_added_primary_source_not_confirmed"
+    }
+  ],
+  "limitations": [
+    "The full nationwide market is not exhaustive.",
+    "BEUTEA -PINK- was found in a secondary source only and was not added.",
+    "Lawson page includes later December openings; a complete item-by-item reconciliation was not established in this run."
+  ],
+  "preserved_existing_records": true
+}
