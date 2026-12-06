@@ -1,0 +1,50 @@
+{
+  "run_at": "2026-12-06T16:16:54+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "source_latest_json": {
+    "path": "json/latest.json",
+    "blob_sha": "0f5792814b2ec58005735af92595600568bfbd93",
+    "updatetime": "2026-12-06T14:12:56+09:00",
+    "item_count": 3013
+  },
+  "sources": [
+    {
+      "name": "Lawson official new store list",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked": true,
+      "matched_existing_records": 12
+    },
+    {
+      "name": "KFC Japan official December openings",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "checked": true,
+      "matched_existing_records": 8
+    },
+    {
+      "name": "Miseima nationwide opening listings",
+      "url": "https://miseima.jp/open/",
+      "checked": true,
+      "role": "discovery only; secondary source, not sufficient alone for additions"
+    }
+  ],
+  "changes": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0,
+    "latest_json_updated": false
+  },
+  "validation": {
+    "json_parse": "passed",
+    "item_count": 3013,
+    "required_fields_missing": 0,
+    "invalid_date_format": 0,
+    "date_order_sorted": true,
+    "exact_duplicate_groups": 15,
+    "duplicate_handling": "retained all records; no automatic deletion or merging"
+  },
+  "limitations": [
+    "Some newly surfaced candidates from secondary listings were not independently confirmed against operator primary sources; not added.",
+    "Exact duplicate groups were detected and preserved pending source-level reconciliation."
+  ],
+  "result": "No confirmed new primary-source entries requiring insertion; latest.json preserved."
+}
