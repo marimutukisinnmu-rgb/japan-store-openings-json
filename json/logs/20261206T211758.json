@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-12-06T21:17:58+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "target": "json/latest.json",
+  "source_updatetime": "2026-12-06T20:15:28+09:00",
+  "item_count": 3019,
+  "sources": [
+    {
+      "name": "ローソン公式 新店情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "role": "2026-12-08〜2026-12-17の掲載22候補を既存データと照合。全候補に対応レコードあり。"
+    },
+    {
+      "name": "ローソン公式 新店情報（一覧）",
+      "url": "https://www.lawson.co.jp/newstore/",
+      "role": "2026年12月上旬の掲載情報を追加確認。"
+    }
+  ],
+  "changes": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0,
+    "added_items": []
+  },
+  "notes": [
+    "パークタワー川口本町は名称接頭辞の異なる2レコードが存在。既存データ保護のため統合せず維持。",
+    "かざぐるま with LAWSONも名称接頭辞の異なる2レコードが存在。統合せず維持。"
+  ],
+  "checks": {
+    "json_parse": "passed",
+    "required_fields": "passed",
+    "missing_required_fields": 0,
+    "invalid_dates": 0,
+    "date_order": "passed",
+    "exact_duplicate_groups": 0
+  },
+  "latest_json_written": false,
+  "source_blob_sha": "05264b3cc4b607ffc04897cba0ab5c4880e46fef",
+  "update_commit": null
+}
