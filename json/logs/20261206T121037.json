@@ -1,0 +1,68 @@
+{
+  "run_at": "2026-12-06T12:10:37+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "target": "json/latest.json",
+  "result": "no_change",
+  "before_count": 3012,
+  "after_count": 3012,
+  "added": 0,
+  "corrected": 0,
+  "deleted": 0,
+  "source_checks": [
+    {
+      "source": "Lawson official new-store information",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "result": "December 8-17 listings checked against existing JSON; all 21 sampled store-name candidates matched existing records. Two prefix/name-variant groups were preserved without merging."
+    },
+    {
+      "source": "Fukuyoshi official store announcement",
+      "url": "https://fukuyoshi-official.com/news/2026/1206-01.html",
+      "result": "Tokyo Skytree Station-front store, opening 2026-12-06, address in Sumida-ku, confirmed and already present in JSON."
+    },
+    {
+      "source": "Miseima nationwide opening index",
+      "url": "https://miseima.jp/open/",
+      "result": "Used for discovery; named candidates checked against existing JSON. No missing confirmed candidate identified in this run."
+    },
+    {
+      "source": "KFC Japan official December openings",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "result": "Official December opening list reviewed as supplementary source; no verified missing record was added."
+    }
+  ],
+  "candidate_reconciliation": {
+    "checked_lawson_candidates": 21,
+    "missing_lawson_candidates": 0,
+    "prior_unmatched_candidates_now_present": 8,
+    "prior_unmatched_candidate_names": [
+      "とろけるハンバーグ福よし とうきょうスカイツリー駅前店",
+      "ひげぞ～のチャリティーショップ",
+      "numbuzin HIROSHIMA",
+      "fwee Agit HIROSHIMA",
+      "amepla ユニモール店",
+      "おたからや 森下駅前店",
+      "おたからや 稲浜店",
+      "アニタッチ OSAKA なんば"
+    ],
+    "note": "All eight were already in the fetched latest.json; no additions were necessary."
+  },
+  "validation": {
+    "json_parse": "passed",
+    "required_fields_missing": 0,
+    "invalid_date_format": 0,
+    "chronological_sort": "passed",
+    "exact_duplicate_groups": 1,
+    "duplicate_note": "ウェンディーズ・ファーストキッチン ワカバウォーク店 has two records with differing category values; both preserved. Lawson name-prefix variants also remain separate and were not merged."
+  },
+  "save": {
+    "latest_json_changed": false,
+    "latest_json_blob_sha": "ebc48e23c298ed5f0d8097a8cb2db41e28a2d645",
+    "audit_log_path": "json/logs/20261206T121037.json",
+    "audit_log_saved": true
+  },
+  "limitations": [
+    "Nationwide completeness is not established.",
+    "No unverified candidates were added.",
+    "Existing duplicate and name-variant records were preserved pending authoritative resolution."
+  ]
+}
