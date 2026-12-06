@@ -1,0 +1,46 @@
+{
+  "checked_at": "2026-12-07T05:10:07+09:00",
+  "result": "no_data_change_audit",
+  "before_count": 3051,
+  "after_count": 3051,
+  "added_count": 0,
+  "corrected_count": 0,
+  "deleted_count": 0,
+  "sources": [
+    {
+      "publisher": "Lawson",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked": "2026-12-07",
+      "checked_candidates": 22,
+      "unregistered_candidates": 0
+    },
+    {
+      "publisher": "KFC Japan",
+      "url": "https://japan.kfc.co.jp/news_release/8200",
+      "checked": "2026-12-07",
+      "checked_candidates": 11,
+      "unregistered_candidates": 0
+    },
+    {
+      "publisher": "Miseima",
+      "url": "https://miseima.jp/open/",
+      "checked": "2026-12-07",
+      "role": "secondary discovery only; unverified candidates not imported"
+    }
+  ],
+  "validation": {
+    "json_parse": "passed",
+    "required_fields": "passed",
+    "invalid_date_format_count": 0,
+    "date_sort": "passed",
+    "normalized_duplicate_groups": 6,
+    "normalized_duplicate_excess_records": 6,
+    "post_write_refetch": "not_applicable_latest_json_unchanged"
+  },
+  "latest_json_blob_sha": "1c273200b3cd92b57f12c80e8fe118516b64957d",
+  "notes": [
+    "No verified unregistered candidates were found in the checked Lawson and KFC official lists.",
+    "Six name variants normalize to the same prefecture, city, date and category; records were preserved because automatic merging could discard source-specific naming.",
+    "The latest JSON was not modified."
+  ]
+}
