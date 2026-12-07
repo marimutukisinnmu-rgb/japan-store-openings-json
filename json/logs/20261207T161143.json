@@ -1,0 +1,198 @@
+{
+  "checked_at": "2026-12-07T16:11:43+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "target": "json/latest.json",
+  "target_sha_before": "1c273200b3cd92b57f12c80e8fe118516b64957d",
+  "item_count": 3051,
+  "sources": [
+    {
+      "name": "Lawson official new-store list",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked_candidates": 20,
+      "confirmed_existing": 20,
+      "unmatched": 0,
+      "details": [
+        {
+          "name": "札幌琴似１条一丁目",
+          "date": "2026-12-10",
+          "matches": 2
+        },
+        {
+          "name": "黒石駅前",
+          "date": "2026-12-10",
+          "matches": 2
+        },
+        {
+          "name": "川越旭町三丁目",
+          "date": "2026-12-10",
+          "matches": 2
+        },
+        {
+          "name": "Ｈ府中市役所",
+          "date": "2026-12-10",
+          "matches": 2
+        },
+        {
+          "name": "三鷹牟礼三丁目",
+          "date": "2026-12-10",
+          "matches": 2
+        },
+        {
+          "name": "中野中央二丁目",
+          "date": "2026-12-10",
+          "matches": 2
+        },
+        {
+          "name": "八王子万町",
+          "date": "2026-12-10",
+          "matches": 2
+        },
+        {
+          "name": "福井空港通",
+          "date": "2026-12-10",
+          "matches": 2
+        },
+        {
+          "name": "彦根元町",
+          "date": "2026-12-10",
+          "matches": 2
+        },
+        {
+          "name": "敷津西一丁目",
+          "date": "2026-12-10",
+          "matches": 2
+        },
+        {
+          "name": "和泉府中駅西",
+          "date": "2026-12-10",
+          "matches": 2
+        },
+        {
+          "name": "寝屋川田井西町",
+          "date": "2026-12-10",
+          "matches": 2
+        },
+        {
+          "name": "姫路北条一丁目",
+          "date": "2026-12-10",
+          "matches": 2
+        },
+        {
+          "name": "台東清川二丁目",
+          "date": "2026-12-11",
+          "matches": 2
+        },
+        {
+          "name": "岐阜鏡島南二丁目",
+          "date": "2026-12-11",
+          "matches": 2
+        },
+        {
+          "name": "松山辻町",
+          "date": "2026-12-11",
+          "matches": 2
+        },
+        {
+          "name": "長崎新大工町",
+          "date": "2026-12-11",
+          "matches": 2
+        },
+        {
+          "name": "Ｓ五島中央病院",
+          "date": "2026-12-14",
+          "matches": 2
+        },
+        {
+          "name": "富山公設市場",
+          "date": "2026-12-16",
+          "matches": 2
+        },
+        {
+          "name": "江別野幌若葉町",
+          "date": "2026-12-17",
+          "matches": 2
+        }
+      ]
+    },
+    {
+      "name": "KFC official December 2026 openings",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "checked_candidates": 11,
+      "confirmed_existing": 11,
+      "unmatched": 0,
+      "details": [
+        {
+          "name": "アピタ刈谷店",
+          "date": "2026-12-04",
+          "matches": 2
+        },
+        {
+          "name": "イオンモール姫路大津店",
+          "date": "2026-12-05",
+          "matches": 2
+        },
+        {
+          "name": "イズミヤ千里丘店",
+          "date": "2026-12-10",
+          "matches": 2
+        },
+        {
+          "name": "尾張旭店",
+          "date": "2026-12-11",
+          "matches": 2
+        },
+        {
+          "name": "麻布十番店",
+          "date": "2026-12-15",
+          "matches": 2
+        },
+        {
+          "name": "フジグラン広島店",
+          "date": "2026-12-19",
+          "matches": 2
+        },
+        {
+          "name": "祖師ヶ谷大蔵店",
+          "date": "2026-12-29",
+          "matches": 2
+        },
+        {
+          "name": "イオン小平店",
+          "date": "2026-12-29",
+          "matches": 2
+        },
+        {
+          "name": "新小岩駅南口店",
+          "date": "2026-12-30",
+          "matches": 2
+        },
+        {
+          "name": "玉出南港通り店",
+          "date": "2026-12-30",
+          "matches": 2
+        },
+        {
+          "name": "イオンモール幕張新都心エキマエモール店",
+          "date": "2026-12-30",
+          "matches": 2
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "json_parse": "passed",
+    "required_fields_missing": 0,
+    "invalid_opening_dates": 0,
+    "normalized_duplicate_groups": 15
+  },
+  "changes": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "decision": "latest.json unchanged; verified official candidates already represented. Unverified Lawson 2026-12-21 listing was not added because it was absent from the currently fetched official page content.",
+  "limitations": [
+    "Lawson search-index snippet displayed a 2026-12-21 S久里浜医療センター listing, but the opened official page did not contain that entry; it remains unverified.",
+    "Normalized duplicate groups were preserved; no automatic merge or deletion."
+  ]
+}
