@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-08T07:10:33+09:00",
+  "updatetime": "2026-12-08T08:12:46+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -21231,6 +21231,13 @@
       "name": "chocoZAP 町屋一丁目店",
       "prefecture": "東京都",
       "city": "荒川区",
+      "opening_date": "2026-12-28",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 別府元町店",
+      "prefecture": "大分県",
+      "city": "別府市",
       "opening_date": "2026-12-28",
       "category": "フィットネスジム"
     },
