@@ -1,0 +1,54 @@
+{
+  "run_at": "2026-12-08T03:13:10+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "source_files": [
+    "json/latest.json"
+  ],
+  "sources": [
+    {
+      "name": "K-FOODS株式会社公式発表（PR TIMES・2026年12月7日公開）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000009.000052918.html",
+      "checked_candidates": 1,
+      "matched_existing": 0,
+      "unmatched": 1,
+      "notes": [
+        "12月14日グランドオープン業態の説明内に、6階の定食屋 道産「ひものと米」が掲載されていることを確認。以前の同社発表では12月21日予定の記載があったが、より新しい12月7日付の発表で12月14日グランドオープンの対象として明示されているため、最新発表を採用。所在地は札幌かに横丁と同じ北海道札幌市中央区南6条西4丁目1-3 K64ビル。"
+      ]
+    }
+  ],
+  "before": {
+    "items": 3065,
+    "blob_sha": "bc59d2c498ce2c8946c6b5f9fb50f49c9f914784"
+  },
+  "changes": {
+    "added": 1,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "added_records": [
+    {
+      "name": "定食屋 道産「ひものと米」",
+      "prefecture": "北海道",
+      "city": "札幌市中央区",
+      "opening_date": "2026-12-14",
+      "category": "定食・干物料理"
+    }
+  ],
+  "after": {
+    "items": 3066,
+    "latest_json_changed": true,
+    "blob_sha": "bc763273bee786048726f66b2eda5d04d19d6cda",
+    "commit_sha": "bf31f356da37a3a7f9e72329de69e48944360d48"
+  },
+  "validation": {
+    "json_parse": true,
+    "required_field_missing": 0,
+    "opening_date_format_invalid": 0,
+    "opening_date_sorted": true,
+    "added_records_verified": true,
+    "expected_count_verified": true
+  },
+  "notes": [
+    "既存の別店舗・別日付レコードは削除・統合していない。"
+  ]
+}
