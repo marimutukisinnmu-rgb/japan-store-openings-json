@@ -1,0 +1,60 @@
+{
+  "run_at": "2026-12-07T21:11:52+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "source_files": [
+    "json/latest.json"
+  ],
+  "sources": [
+    {
+      "name": "ローソン公式 新店舗情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked_candidates": 46,
+      "matched_existing": 46,
+      "unmatched": 0,
+      "notes": [
+        "12月10日開店のＨ府中市役所は12月10日付・東京都府中市として照合。名称表記違いの2レコードを既存確認。"
+      ]
+    },
+    {
+      "name": "KFC公式 2026年12月新店情報",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "checked_candidates": 11,
+      "matched_existing": 11,
+      "unmatched": 0
+    }
+  ],
+  "before": {
+    "items": 3052,
+    "blob_sha": "18fa16d053e848f6b383257bb620d09b5a4739a7"
+  },
+  "changes": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "after": {
+    "items": 3052,
+    "latest_json_changed": false,
+    "blob_sha": "18fa16d053e848f6b383257bb620d09b5a4739a7"
+  },
+  "validation": {
+    "json_parse": true,
+    "required_field_missing": 0,
+    "invalid_date": 0,
+    "opening_date_sorted": true,
+    "normalized_duplicate_groups": 47
+  },
+  "notes": [
+    "公式情報で照合した候補は既存JSONに存在。",
+    "Ｈ府中市役所は12月3日ではなく12月10日開店として照合し、日付の取り違えを訂正。既存の2表記レコードを維持。",
+    "名称表記違いの既存レコードは統合・削除していない。",
+    "latest.jsonは変更せず保護。"
+  ],
+  "automation_check": {
+    "is_enabled": true,
+    "schedule_status": "active",
+    "schedule": "hourly at minute 15",
+    "timezone": "Asia/Tokyo",
+    "next_run_time": "2026-12-07T22:15:00+09:00"
+  }
+}
