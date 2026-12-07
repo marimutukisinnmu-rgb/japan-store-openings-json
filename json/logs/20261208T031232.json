@@ -1,0 +1,127 @@
+{
+  "run_at": "2026-12-08T03:12:32+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "source_files": [
+    "json/latest.json"
+  ],
+  "sources": [
+    {
+      "name": "株式会社ベルトレンド公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000029.000144583.html",
+      "checked_candidates": 1,
+      "matched_existing": 0,
+      "unmatched": 1,
+      "notes": [
+        "メンズ眉毛サロン眉ラボ 松戸店。2026-12-09開店、千葉県松戸市松戸1277 第二ミヤザワビル3F-Bを確認。"
+      ]
+    },
+    {
+      "name": "株式会社ZEAL公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000096.000146700.html",
+      "checked_candidates": 1,
+      "matched_existing": 0,
+      "unmatched": 1,
+      "notes": [
+        "ZEAL BOXING FITNESS 方南町店。2027-01-06グランドオープン、東京都杉並区方南2-23-2 プリウスサンヨービル4階を確認。12月13日の無料体験会は開店日として登録していない。"
+      ]
+    },
+    {
+      "name": "K-FOODS株式会社公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000009.000052918.html",
+      "checked_candidates": 4,
+      "matched_existing": 0,
+      "unmatched": 4,
+      "notes": [
+        "札幌かに横丁1階の4業態（蟹と麺 札幌本店、かにむすび、揚げたて札幌商店、お土産処）が2026-12-14開業。所在地は北海道札幌市中央区南6条西4丁目1-3 K64ビル。6階「ひものと米」は開店日情報に不一致があるため今回追加していない。"
+      ]
+    },
+    {
+      "name": "株式会社KISSUI GROUP公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000019.000186441.html",
+      "checked_candidates": 1,
+      "matched_existing": 0,
+      "unmatched": 1,
+      "notes": [
+        "月島もんじゃ くうや ペリエ千葉。2026-12-17開店、千葉県千葉市中央区新千葉1-1-1 ペリエ千葉を確認。"
+      ]
+    }
+  ],
+  "before": {
+    "items": 3058,
+    "blob_sha": "f1691112d6d011376bf955a453bd268d09331e60"
+  },
+  "changes": {
+    "added": 7,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "added_records": [
+    {
+      "name": "メンズ眉毛サロン眉ラボ 松戸店",
+      "prefecture": "千葉県",
+      "city": "松戸市",
+      "opening_date": "2026-12-09",
+      "category": "メンズ眉毛サロン"
+    },
+    {
+      "name": "ZEAL BOXING FITNESS 方南町店",
+      "prefecture": "東京都",
+      "city": "杉並区",
+      "opening_date": "2027-01-06",
+      "category": "ボクシングフィットネススタジオ"
+    },
+    {
+      "name": "蟹と麺 札幌本店",
+      "prefecture": "北海道",
+      "city": "札幌市中央区",
+      "opening_date": "2026-12-14",
+      "category": "かにラーメン専門店"
+    },
+    {
+      "name": "かにむすび",
+      "prefecture": "北海道",
+      "city": "札幌市中央区",
+      "opening_date": "2026-12-14",
+      "category": "おにぎり専門店"
+    },
+    {
+      "name": "揚げたて札幌商店",
+      "prefecture": "北海道",
+      "city": "札幌市中央区",
+      "opening_date": "2026-12-14",
+      "category": "天ぷら専門店・テイクアウト"
+    },
+    {
+      "name": "お土産処",
+      "prefecture": "北海道",
+      "city": "札幌市中央区",
+      "opening_date": "2026-12-14",
+      "category": "土産物店"
+    },
+    {
+      "name": "月島もんじゃ くうや ペリエ千葉",
+      "prefecture": "千葉県",
+      "city": "千葉市中央区",
+      "opening_date": "2026-12-17",
+      "category": "もんじゃ焼き・鉄板料理"
+    }
+  ],
+  "after": {
+    "items": 3065,
+    "latest_json_changed": true,
+    "blob_sha": "bc59d2c498ce2c8946c6b5f9fb50f49c9f914784",
+    "commit_sha": "1e87e2ad9da479222642edd0ea80092c4ef53084"
+  },
+  "validation": {
+    "json_parse": true,
+    "required_field_missing": 0,
+    "opening_date_format_invalid": 0,
+    "opening_date_sorted": true,
+    "added_records_verified": true,
+    "expected_count_verified": true
+  },
+  "notes": [
+    "既存レコードの訂正・統合・削除は行っていない。",
+    "全国の全事業者を網羅した調査ではない。"
+  ]
+}
