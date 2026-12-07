@@ -1,0 +1,116 @@
+{
+  "run_at": "2026-12-08T05:16:52+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "source_files": [
+    "json/latest.json"
+  ],
+  "sources": [
+    {
+      "name": "ローソン公式 新店舗情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked_candidates": 23,
+      "matched_existing": 23,
+      "unmatched": 0,
+      "notes": [
+        "2026-12-08〜12-21掲載分を照合。すべて既存登録済み。表記違いの既存レコードは維持。"
+      ]
+    },
+    {
+      "name": "KFC公式 12月の新店情報",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "checked_candidates": 11,
+      "matched_existing": 11,
+      "unmatched": 0,
+      "notes": [
+        "11店舗を照合。すべて既存登録済み。"
+      ]
+    },
+    {
+      "name": "chocoZAP公式 新店舗情報",
+      "url": "https://chocozap.jp/studios/newest",
+      "checked_candidates": 8,
+      "matched_existing": 0,
+      "unmatched": 8,
+      "notes": [
+        "2026-12-08オープンの8店舗を確認。個別店舗ページで御厨駅前店の住所・開店日時も確認。"
+      ]
+    },
+    {
+      "name": "ラザール ダイヤモンド公式 表参道店",
+      "url": "https://www.lazarediamond.jp/shops/omotesando/",
+      "checked_candidates": 1,
+      "matched_existing": 0,
+      "unmatched": 1,
+      "notes": [
+        "2026-12-08グランドオープン、東京都渋谷区神宮前5-1-9 ロハスビレッジ2階を確認。"
+      ]
+    },
+    {
+      "name": "ハローストレージ公式",
+      "url": "https://www.hello-storage.com/hyogo/amagasakishi/detail/9290/",
+      "checked_candidates": 1,
+      "matched_existing": 0,
+      "unmatched": 1,
+      "notes": [
+        "2026-12-08オープン予定、兵庫県尼崎市水堂町三丁目18-16を確認。天候・工期による遅延可能性の注記あり。"
+      ]
+    },
+    {
+      "name": "吉野家公式店舗ページ",
+      "url": "https://stores.yoshinoya.com/yoshinoya/spot/detail?code=ysn_043910",
+      "checked_candidates": 1,
+      "matched_existing": 0,
+      "unmatched": 1,
+      "notes": [
+        "富山豊田町店は改装休業後、2026-12-08 10:00リニューアルオープンと確認。新規店ではなくリニューアルとして登録。"
+      ]
+    },
+    {
+      "name": "PPIH公式発表",
+      "url": "https://ppih.co.jp/news/pdf/221120_news_RHkameido,RHasakasenzui.pdf",
+      "checked_candidates": 1,
+      "matched_existing": 1,
+      "unmatched": 0,
+      "notes": [
+        "ロビン・フッド亀戸店は既存登録済み。追加なし。"
+      ]
+    }
+  ],
+  "before": {
+    "items": 3066,
+    "blob_sha": "ec3057566bf55731ad3686cef25ff0f6445f8b3c"
+  },
+  "changes": {
+    "added": 11,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "added_records": [
+    "chocoZAP 宮城野福田店",
+    "chocoZAP 秋田大町一丁目店",
+    "chocoZAP 宇都宮泉が丘店",
+    "chocoZAP 板橋大山（女性専用）店",
+    "chocoZAP 富山秋吉店",
+    "chocoZAP 御厨駅前店",
+    "chocoZAP 知立弘法店",
+    "chocoZAP 高砂浜田（女性専用）店",
+    "ラザール ダイヤモンド ブティック 表参道店",
+    "ハローストレージ尼崎水堂町",
+    "吉野家 富山豊田町店"
+  ],
+  "after": {
+    "items": 3077,
+    "latest_json_changed": true,
+    "blob_sha": "3b9402f2a5f03068bdfbc62e34283ef90133fec1",
+    "commit_sha": "486d2473d4710196eb04330cf206e201a21915c2"
+  },
+  "validation": {
+    "json_parse": true,
+    "required_field_missing": 0,
+    "opening_date_format_invalid": 0,
+    "opening_date_sorted": true,
+    "expected_count_verified": true,
+    "exact_duplicate_groups": 1,
+    "duplicate_action": "既存の重複候補は削除・統合せず保護"
+  }
+}
