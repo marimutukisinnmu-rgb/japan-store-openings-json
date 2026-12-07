@@ -1,0 +1,60 @@
+{
+  "run_at": "2026-12-07T19:14:32+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "sources": [
+    {
+      "name": "ローソン公式 新店舗情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked_at": "2026-12-07",
+      "result": "公式ページに掲載された2026-12-01〜2026-12-21の39候補を、店舗名・都道府県・市区町村・開店日で照合。39候補すべて既存レコードに一致"
+    },
+    {
+      "name": "KFC公式 12月新店情報",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "checked_at": "2026-12-07",
+      "result": "公式発表11店舗を所在地・開店日・店舗名で照合。11店舗すべて既存レコードに一致し、各店舗のブランド名付き・なしの名称違いレコードを確認"
+    }
+  ],
+  "before": {
+    "items": 3052,
+    "blob_sha": "18fa16d053e848f6b383257bb620d09b5a4739a7"
+  },
+  "comparison": {
+    "lawson_official_candidates_checked": 39,
+    "lawson_existing_match_groups": 39,
+    "lawson_missing_verified_records": 0,
+    "lawson_name_variant_records_preserved": true,
+    "kfc_official_candidates": 11,
+    "kfc_existing_match_groups": 11,
+    "kfc_missing_verified_records": 0,
+    "kfc_name_variant_records_preserved": true,
+    "note": "公式候補はすべて既存データに一致。既存の名称違いレコードは変更していない"
+  },
+  "changes": {
+    "added": [],
+    "corrected": 0,
+    "deleted": 0
+  },
+  "after": {
+    "items": 3052,
+    "blob_sha": "18fa16d053e848f6b383257bb620d09b5a4739a7",
+    "commit_sha": null
+  },
+  "validation": {
+    "json_parse": true,
+    "required_fields": true,
+    "date_format": true,
+    "date_sorted": true,
+    "item_count": 3052,
+    "duplicate_groups_recomputed": false,
+    "duplicate_groups_modified": 0,
+    "read_before_write": true,
+    "latest_json_modified": false
+  },
+  "notes": [
+    "公式情報で確認した候補はすべて既存レコードに一致したためlatest.jsonは変更していない",
+    "既存の重複候補およびブランド名付き・なしの名称違いレコードは削除・統合していない",
+    "重複グループ数は今回再計算していない",
+    "全国全業種の網羅性は保証しない"
+  ]
+}
