@@ -1,0 +1,93 @@
+{
+  "run_at": "2026-12-08T01:13:30+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "source_files": [
+    "json/latest.json"
+  ],
+  "sources": [
+    {
+      "name": "ローソン公式 新店舗情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked_candidates": "掲載一覧を確認",
+      "matched_existing": "既存登録を確認",
+      "unmatched": "なしを確認した範囲",
+      "notes": [
+        "12月8日パークタワー川口本町などの公式掲載を確認。既存データと照合し、今回の追加なし。"
+      ]
+    },
+    {
+      "name": "知るカフェ公式・同志社女子大学（京田辺）店",
+      "url": "https://shirucafe.com/news/news-066",
+      "checked_candidates": 1,
+      "matched_existing": 0,
+      "unmatched": 1,
+      "notes": [
+        "2026-12-08運営開始を公式発表で確認。同志社女子大学京田辺キャンパス内・友和館1階。"
+      ]
+    },
+    {
+      "name": "知るカフェ公式・京都産業大学店",
+      "url": "https://shirucafe.com/news/TC8T-x9A",
+      "checked_candidates": 1,
+      "matched_existing": 0,
+      "unmatched": 1,
+      "notes": [
+        "2026-12-17オープンを公式発表で確認。京都産業大学キャンパス内・天地館。"
+      ]
+    },
+    {
+      "name": "フィットイージー株式会社公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000001124.000099487.html",
+      "checked_candidates": 1,
+      "matched_existing": 1,
+      "unmatched": 0,
+      "notes": [
+        "FIT-EASY トナリエ久里浜店は11月28日プレオープン・12月8日グランドオープン。既存レコードがプレオープン日を保持しているため、二重登録や日付上書きは行わず、要確認事項として記録。"
+      ]
+    }
+  ],
+  "before": {
+    "items": 3054,
+    "blob_sha": "b111bd000ed42da5e8b278899033dd4d63663ed9"
+  },
+  "changes": {
+    "added": 2,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "added_records": [
+    {
+      "name": "知るカフェ 同志社女子大学（京田辺）店",
+      "prefecture": "京都府",
+      "city": "京田辺市",
+      "opening_date": "2026-12-08",
+      "category": "大学内キャリア支援カフェ"
+    },
+    {
+      "name": "知るカフェ 京都産業大学店",
+      "prefecture": "京都府",
+      "city": "京都市北区",
+      "opening_date": "2026-12-17",
+      "category": "大学内キャリア支援カフェ"
+    }
+  ],
+  "after": {
+    "items": 3056,
+    "latest_json_changed": true,
+    "blob_sha": "05fa262976a16944718e593120ebff49f6ac2c24",
+    "commit_sha": "17c549cd6bc2621ad0b47256b7b5f7adc1531156"
+  },
+  "validation": {
+    "json_parse": true,
+    "required_field_missing": 0,
+    "opening_date_format_invalid": 0,
+    "opening_date_sorted": true,
+    "added_records_verified": true,
+    "expected_count_verified": true
+  },
+  "notes": [
+    "確認できた大学内カフェ2店舗のみ追加。既存レコードの統合・削除は行っていない。",
+    "FIT-EASYはプレオープン日とグランドオープン日が異なるため、既存データを保護し別レコードを追加していない。",
+    "全国の全業種・全事業者を網羅した確認ではない。"
+  ]
+}
