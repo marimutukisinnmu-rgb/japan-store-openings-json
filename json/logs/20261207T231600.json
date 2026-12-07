@@ -1,0 +1,62 @@
+{
+  "run_at": "2026-12-07T23:16:00+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "source_files": [
+    "json/latest.json"
+  ],
+  "sources": [
+    {
+      "name": "ローソン公式 新店舗情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked_candidates": 28,
+      "matched_existing": 28,
+      "unmatched": 0,
+      "notes": [
+        "公式ページに掲載された12月の候補を店名・都道府県・市区町村・開店日で既存JSONと照合。確認した候補はすべて既存登録。"
+      ]
+    },
+    {
+      "name": "KFC公式 2026年12月新店情報",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "checked_candidates": 11,
+      "matched_existing": 11,
+      "unmatched": 0,
+      "notes": [
+        "11店舗すべてを名称・所在地・開店日で照合。すべて既存登録。"
+      ]
+    }
+  ],
+  "before": {
+    "items": 3052,
+    "blob_sha": "18fa16d053e848f6b383257bb620d09b5a4739a7"
+  },
+  "changes": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "after": {
+    "items": 3052,
+    "latest_json_changed": false,
+    "blob_sha": "18fa16d053e848f6b383257bb620d09b5a4739a7"
+  },
+  "validation": {
+    "json_parse": true,
+    "required_field_missing": 0,
+    "opening_date_format_invalid": 0,
+    "opening_date_sorted": true,
+    "exact_duplicate_records": 0
+  },
+  "notes": [
+    "公式情報と照合した候補は既存JSONに存在。",
+    "名称表記違いの既存レコードは統合・削除していない。",
+    "latest.jsonは変更せず保護。"
+  ],
+  "automation_check": {
+    "is_enabled": true,
+    "schedule_status": "active",
+    "schedule": "hourly at minute 15",
+    "timezone": "Asia/Tokyo",
+    "next_run_time": "2026-12-07T23:15:00+09:00"
+  }
+}
