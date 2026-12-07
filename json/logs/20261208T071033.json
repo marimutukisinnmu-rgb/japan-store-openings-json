@@ -1,0 +1,213 @@
+{
+  "run_date": "2026-12-08",
+  "source": "https://chocozap.jp/studios/newest",
+  "source_checked_at": "2026-12-08T07:10:33+09:00",
+  "previous_count": 3082,
+  "current_count": 3109,
+  "added": [
+    {
+      "name": "chocoZAP 豊中清風荘店",
+      "prefecture": "大阪府",
+      "city": "豊中市",
+      "opening_date": "2026-12-17",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 加古川別府店",
+      "prefecture": "兵庫県",
+      "city": "加古川市",
+      "opening_date": "2026-12-17",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 行橋宮市店",
+      "prefecture": "福岡県",
+      "city": "行橋市",
+      "opening_date": "2026-12-17",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 東別院店",
+      "prefecture": "愛知県",
+      "city": "名古屋市中区",
+      "opening_date": "2026-12-16",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 東大阪吉田（女性専用）店",
+      "prefecture": "大阪府",
+      "city": "東大阪市",
+      "opening_date": "2026-12-16",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 松原岡六丁目店",
+      "prefecture": "大阪府",
+      "city": "松原市",
+      "opening_date": "2026-12-16",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 府中若松店",
+      "prefecture": "東京都",
+      "city": "府中市",
+      "opening_date": "2026-12-15",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 東池袋二丁目（女性専用）店",
+      "prefecture": "東京都",
+      "city": "豊島区",
+      "opening_date": "2026-12-15",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 萩中一丁目店",
+      "prefecture": "東京都",
+      "city": "大田区",
+      "opening_date": "2026-12-15",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 西小岩一丁目店",
+      "prefecture": "東京都",
+      "city": "江戸川区",
+      "opening_date": "2026-12-15",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 大今里西一丁目（女性専用）店",
+      "prefecture": "大阪府",
+      "city": "大阪市東成区",
+      "opening_date": "2026-12-15",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 福岡苅田（女性専用）店",
+      "prefecture": "福岡県",
+      "city": "京都郡苅田町",
+      "opening_date": "2026-12-15",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 白木原三丁目店",
+      "prefecture": "福岡県",
+      "city": "大野城市",
+      "opening_date": "2026-12-15",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP みやま瀬高店",
+      "prefecture": "福岡県",
+      "city": "みやま市",
+      "opening_date": "2026-12-15",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 日田高瀬店",
+      "prefecture": "大分県",
+      "city": "日田市",
+      "opening_date": "2026-12-15",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 大分生石店",
+      "prefecture": "大分県",
+      "city": "大分市",
+      "opening_date": "2026-12-18",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 東青梅二丁目店",
+      "prefecture": "東京都",
+      "city": "青梅市",
+      "opening_date": "2026-12-23",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 福島黒岩店",
+      "prefecture": "福島県",
+      "city": "福島市",
+      "opening_date": "2026-12-23",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 宮崎日向店",
+      "prefecture": "宮崎県",
+      "city": "日向市",
+      "opening_date": "2026-12-23",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 鹿児島東谷山店",
+      "prefecture": "鹿児島県",
+      "city": "鹿児島市",
+      "opening_date": "2026-12-23",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 津田沼北口（女性専用）店",
+      "prefecture": "千葉県",
+      "city": "船橋市",
+      "opening_date": "2026-12-24",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 大阪城北詰店",
+      "prefecture": "大阪府",
+      "city": "大阪市都島区",
+      "opening_date": "2026-12-24",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 大橋駅前（女性専用）店",
+      "prefecture": "福岡県",
+      "city": "福岡市南区",
+      "opening_date": "2026-12-24",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 大網白里店",
+      "prefecture": "千葉県",
+      "city": "大網白里市",
+      "opening_date": "2026-12-28",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 町屋一丁目店",
+      "prefecture": "東京都",
+      "city": "荒川区",
+      "opening_date": "2026-12-28",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 半田美原店",
+      "prefecture": "愛知県",
+      "city": "半田市",
+      "opening_date": "2026-12-28",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 帯広西21条南店",
+      "prefecture": "北海道",
+      "city": "帯広市",
+      "opening_date": "2026-12-27",
+      "category": "フィットネスジム"
+    }
+  ],
+  "corrected": 0,
+  "deleted": 0,
+  "verification": {
+    "json_parse": true,
+    "date_format_all_valid": true,
+    "sorted_by_opening_date": true,
+    "each_added_record_exactly_once": true,
+    "github_readback_sha": "f3de4c68c2778cf3c01a7eb088d54a674de81c1a"
+  },
+  "notes": [
+    "27 official chocoZAP listings dated Dec 15-28 were absent from the previous JSON and have been added.",
+    "Previously registered Dec 9-11 chocoZAP stores were preserved.",
+    "No existing records were overwritten, merged, or deleted.",
+    "Lawson and KFC official listings were checked; no additional additions were confirmed from the checked candidates."
+  ]
+}
