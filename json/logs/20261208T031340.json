@@ -1,0 +1,51 @@
+{
+  "run_at": "2026-12-08T03:13:40+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "source_files": [
+    "json/latest.json"
+  ],
+  "sources": [
+    {
+      "name": "株式会社Like a Boss公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000004.000190816.html",
+      "checked_candidates": 1,
+      "matched_existing": 1,
+      "unmatched": 0,
+      "notes": [
+        "既存の2026-11-25プレオープン記録を確認。運営会社が2026-12-14のグランドオープンを明記しているため、開店日（プレオープン日）は維持し、カテゴリにグランドオープン日を追記。所在地は東京都新宿区大久保1丁目11番1号 大森ビルB1F。"
+      ]
+    }
+  ],
+  "before": {
+    "items": 3066,
+    "blob_sha": "bc763273bee786048726f66b2eda5d04d19d6cda"
+  },
+  "changes": {
+    "added": 0,
+    "corrected": 1,
+    "deleted": 0
+  },
+  "corrected_records": [
+    {
+      "name": "ハマグリ鍋専門店 本気アサリ",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "opening_date": "2026-11-25",
+      "old_category": "鍋料理専門店（プレオープン）",
+      "new_category": "鍋料理専門店（プレオープン／グランドオープン2026-12-14）"
+    }
+  ],
+  "after": {
+    "items": 3066,
+    "latest_json_changed": true,
+    "blob_sha": "ec3057566bf55731ad3686cef25ff0f6445f8b3c",
+    "commit_sha": "2cf2d26ee9392003f731f30ca642eab032a25f53"
+  },
+  "validation": {
+    "json_parse": true,
+    "required_field_missing": 0,
+    "opening_date_format_invalid": 0,
+    "opening_date_sorted": true,
+    "expected_count_verified": true
+  }
+}
