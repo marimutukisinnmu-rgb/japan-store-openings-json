@@ -29,7 +29,7 @@
     "exact_duplicate_groups": 0,
     "normalized_name_prefecture_city_date_duplicate_groups": 15,
     "normalized_duplicate_extra_records": 15,
-    "lawson_dec_10_candidates_checked": 12,
+    "lawson_dec_10_candidates_checked": 13,
     "lawson_dec_10_missing": 0,
     "kfc_official_december_candidates": 11,
     "kfc_candidates_with_existing_matches": 11,
@@ -129,7 +129,7 @@
     ]
   ],
   "notes": [
-    "Lawson official current opening list checked. All twelve December 10 candidates in the current page were represented in latest.json by matching opening date, prefecture, city, and normalized store name; no new records were required.",
+    "Lawson official current opening list checked. All thirteen December 10 candidates in the current page were represented in latest.json by matching opening date, prefecture, city, and normalized store name; no new records were required.",
     "KFC Japan's official December 2026 announcement lists eleven stores. All eleven were represented in latest.json; each matched two records with brand-prefixed and unprefixed name variants. No records were removed or merged.",
     "The previous run's GitHub fetch failure was transient: latest.json was fetched successfully in this run and parsed as valid JSON.",
     "latest.json was not changed because all verified official candidates were already represented.",
