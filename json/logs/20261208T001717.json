@@ -1,0 +1,91 @@
+{
+  "run_at": "2026-12-08T00:17:17+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "source_files": [
+    "json/latest.json"
+  ],
+  "sources": [
+    {
+      "name": "ローソン公式 新店舗情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked_candidates": 28,
+      "matched_existing": 28,
+      "unmatched": 0,
+      "notes": [
+        "12月上旬〜21日の公式掲載候補を確認。主要な開店予定店舗は既存JSONと名称・所在地・日付で照合。"
+      ]
+    },
+    {
+      "name": "KFC公式 2026年12月新店情報",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "checked_candidates": 11,
+      "matched_existing": 11,
+      "unmatched": 0,
+      "notes": [
+        "公式発表11店舗を確認。今回の新規追加はなし。"
+      ]
+    },
+    {
+      "name": "株式会社そら 公式発表（PR TIMES配信）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000227.000073553.html",
+      "checked_candidates": 3,
+      "matched_existing": 1,
+      "unmatched": 2,
+      "notes": [
+        "THE NEW NORMAL 浅草、焼鳥 佐田十郎 浅草は2026-12-09開店として確認し追加。鮨よしかわ 雷 RAI 浅草は2027-01-13開店で既存データには別途照合対象。"
+      ]
+    },
+    {
+      "name": "TPS株式会社 公式発表（PR TIMES配信）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000065.000179076.html",
+      "checked_candidates": 1,
+      "matched_existing": 1,
+      "unmatched": 0,
+      "notes": [
+        "福恩麻辣湯 北浦和駅前店（2026-12-09）は既存登録済み。所在地も一致。"
+      ]
+    },
+    {
+      "name": "株式会社Suage Japan 公式発表（PR TIMES配信）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000019.000045075.html",
+      "checked_candidates": 1,
+      "matched_existing": 1,
+      "unmatched": 0,
+      "notes": [
+        "北海道スープカレーSuage 秋葉原店（2026-12-10）は既存登録済み。所在地・開店日を確認。"
+      ]
+    }
+  ],
+  "before": {
+    "items": 3052,
+    "blob_sha": "18fa16d053e848f6b383257bb620d09b5a4739a7"
+  },
+  "changes": {
+    "added": 2,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "after": {
+    "items": 3054,
+    "latest_json_changed": true,
+    "blob_sha": "b111bd000ed42da5e8b278899033dd4d63663ed9",
+    "commit_sha": "e24510c2a55ff8b3b810304290fdcda9419e2004"
+  },
+  "validation": {
+    "json_parse": true,
+    "required_field_missing": 0,
+    "opening_date_format_invalid": 0,
+    "opening_date_sorted": true,
+    "added_records_verified": 2
+  },
+  "notes": [
+    "確認できた2店舗のみ追加。未確認情報の補完や既存レコードの統合・削除は行っていない。",
+    "全国の全業種・全事業者を網羅した確認ではなく、今回確認した公式情報源の範囲での更新。"
+  ],
+  "automation_check": {
+    "is_enabled": true,
+    "schedule_status": "active",
+    "schedule": "hourly at minute 15",
+    "timezone": "Asia/Tokyo"
+  }
+}
