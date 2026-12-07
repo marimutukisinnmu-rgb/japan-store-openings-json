@@ -1,0 +1,162 @@
+{
+  "checked_at": "2026-12-07T12:19:41+09:00",
+  "result": "no_data_change_audit",
+  "before_count": 3051,
+  "after_count": 3051,
+  "added_count": 0,
+  "corrected_count": 0,
+  "deleted_count": 0,
+  "sources": [
+    {
+      "publisher": "Lawson",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked": "2026-12-07",
+      "role": "official current store-opening list"
+    },
+    {
+      "publisher": "KFC Japan",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "checked": "2026-12-07",
+      "role": "official December 2026 opening announcement; 11 stores"
+    },
+    {
+      "publisher": "Miseima",
+      "url": "https://miseima.jp/open/",
+      "checked": "2026-12-07",
+      "role": "secondary candidate discovery only; no entries added from secondary source alone"
+    }
+  ],
+  "validation": {
+    "json_parse": "passed",
+    "item_count": 3051,
+    "required_fields_missing": 0,
+    "invalid_date_count": 0,
+    "chronological_order": "passed",
+    "exact_duplicate_groups": 0,
+    "normalized_name_prefecture_city_date_duplicate_groups": 18,
+    "normalized_duplicate_extra_records": 18,
+    "lawson_dec_1_to_4_candidates_checked": 23,
+    "lawson_dec_1_to_4_missing": 0,
+    "kfc_official_december_candidates": 11,
+    "kfc_candidates_with_existing_matches": 11,
+    "kfc_matches_per_official_candidate": 2,
+    "latest_json_blob_sha": "1c273200b3cd92b57f12c80e8fe118516b64957d"
+  },
+  "duplicate_groups": [
+    [
+      "らかんスタジオ Finelight 前橋店",
+      "群馬県",
+      "前橋市",
+      "2026-11-02"
+    ],
+    [
+      "ロンハーマン タカシマヤ ゲートタワーモール店",
+      "愛知県",
+      "名古屋市中村区",
+      "2026-11-13"
+    ],
+    [
+      "無印良品 久喜吉羽",
+      "埼玉県",
+      "久喜市",
+      "2026-11-20"
+    ],
+    [
+      "スープカレーSAMA 羽田空港店",
+      "東京都",
+      "大田区",
+      "2026-11-20"
+    ],
+    [
+      "高価買取おたからや サンリブきふね店",
+      "福岡県",
+      "北九州市小倉北区",
+      "2026-11-23"
+    ],
+    [
+      "LAWSON＋toks等々力緑地",
+      "神奈川県",
+      "川崎市中原区",
+      "2026-11-25"
+    ],
+    [
+      "ゴンチャ 豊田 T-FACE店",
+      "愛知県",
+      "豊田市",
+      "2026-11-27"
+    ],
+    [
+      "北野エース 山形屋店",
+      "鹿児島県",
+      "鹿児島市",
+      "2026-11-28"
+    ],
+    [
+      "ビッグ・エー 清瀬駅北口店",
+      "東京都",
+      "清瀬市",
+      "2026-11-28"
+    ],
+    [
+      "PAPABUBBLE 大丸梅田店",
+      "大阪府",
+      "大阪市北区",
+      "2026-12-01"
+    ],
+    [
+      "バースデイ FUKUOKA TENJIN(しまむら FUKUOKA TENJIN内)店",
+      "福岡県",
+      "福岡市中央区",
+      "2026-12-02"
+    ],
+    [
+      "トライアル西友 小手指店",
+      "埼玉県",
+      "所沢市",
+      "2026-12-04"
+    ],
+    [
+      "うなぎ四代目菊川 新宿東口店",
+      "東京都",
+      "新宿区",
+      "2026-12-04"
+    ],
+    [
+      "ウェンディーズ・ファーストキッチン ワカバウォーク店",
+      "埼玉県",
+      "鶴ヶ島市",
+      "2026-12-05"
+    ],
+    [
+      "3COINS +plus アトレ中野",
+      "東京都",
+      "中野区",
+      "2026-12-09"
+    ],
+    [
+      "MEGA ドン・キホーテ Olympic 洋光台店",
+      "神奈川県",
+      "横浜市磯子区",
+      "2026-12-10"
+    ],
+    [
+      "ゴンチャ 富山 MAROOT店",
+      "富山県",
+      "富山市",
+      "2026-12-10"
+    ],
+    [
+      "かざぐるま with LAWSON",
+      "茨城県",
+      "常陸大宮市",
+      "2026-12-11"
+    ]
+  ],
+  "notes": [
+    "Lawson official page's 23 candidates dated December 1-4 were checked against latest.json; all matched by date, prefecture, city, and normalized name.",
+    "KFC's 11 officially announced December stores all had existing matches, but each official store matched two records with brand-prefixed and unprefixed name variants. No new records were added and no records were removed.",
+    "The normalized duplicate audit found 18 groups, correcting the prior report of 15. The groups were preserved without merging or deletion.",
+    "latest.json was not changed because all verified candidates were already represented.",
+    "Miseima was consulted as secondary context only; no secondary-only candidate was added."
+  ]
+}
