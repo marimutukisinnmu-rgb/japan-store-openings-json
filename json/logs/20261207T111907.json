@@ -1,0 +1,45 @@
+{
+  "checked_at": "2026-12-07T11:19:07+09:00",
+  "result": "no_data_change_audit",
+  "before_count": 3051,
+  "after_count": 3051,
+  "added_count": 0,
+  "corrected_count": 0,
+  "deleted_count": 0,
+  "sources": [
+    {
+      "publisher": "Lawson",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked": "2026-12-07",
+      "role": "official current store-opening listing"
+    },
+    {
+      "publisher": "KFC Japan",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "checked": "2026-12-07",
+      "role": "official December 2026 new-store announcement, 11 stores"
+    }
+  ],
+  "validation": {
+    "json_parse": "passed",
+    "required_fields": "passed",
+    "missing_required_field_count": 0,
+    "invalid_date_count": 0,
+    "chronological_order": "passed",
+    "exact_duplicate_groups": 1,
+    "normalized_name_prefecture_city_date_duplicate_groups": 15,
+    "lawson_reviewed_candidates": 22,
+    "lawson_missing_candidates": 0,
+    "kfc_official_candidate_count": 11,
+    "kfc_missing_candidates": 0,
+    "kfc_matches_per_official_candidate": 2,
+    "latest_json_blob_sha": "1c273200b3cd92b57f12c80e8fe118516b64957d"
+  },
+  "notes": [
+    "All 22 reviewed Lawson official candidates for December 8-17 matched existing records by normalized name, prefecture, city, and date.",
+    "All 11 KFC official December candidates matched existing records; each candidate matched two existing records, so possible duplicate records remain unresolved.",
+    "The JSON contains 3,051 items. Required fields, date formats, and chronological ordering passed validation.",
+    "Normalized duplicate groups were retained without merging or deletion. The latest JSON was not modified.",
+    "Miseima was not used in this run; no secondary-source-only candidate was added."
+  ]
+}
