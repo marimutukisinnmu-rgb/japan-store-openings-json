@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-08T02:14:33+09:00",
+  "updatetime": "2026-12-08T03:12:32+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -18820,6 +18820,13 @@
       "category": "靴修理・合鍵"
     },
     {
+      "name": "メンズ眉毛サロン眉ラボ 松戸店",
+      "prefecture": "千葉県",
+      "city": "松戸市",
+      "opening_date": "2026-12-09",
+      "category": "メンズ眉毛サロン"
+    },
+    {
       "name": "ユナイテッドアローズ グリーンレーベル リラクシング（アトレ中野）",
       "prefecture": "東京都",
       "city": "中野区",
@@ -19912,6 +19919,20 @@
       "category": "キャラクターグッズ・生活雑貨（期間限定ポップアップ）"
     },
     {
+      "name": "ニッカホーム 江戸川葛西ショールーム",
+      "prefecture": "東京都",
+      "city": "江戸川区",
+      "opening_date": "2026-12-12",
+      "category": "住宅リフォームショールーム"
+    },
+    {
+      "name": "ビースリー スマーク伊勢崎店",
+      "prefecture": "群馬県",
+      "city": "伊勢崎市",
+      "opening_date": "2026-12-12",
+      "category": "ストレッチパンツ専門店"
+    },
+    {
       "name": "フードスタイル日本橋浜町店",
       "prefecture": "東京都",
       "city": "中央区",
@@ -19924,20 +19945,6 @@
       "city": "大阪市北区",
       "opening_date": "2026-12-12",
       "category": "スーパーマーケット"
-    },
-    {
-      "name": "ビースリー スマーク伊勢崎店",
-      "prefecture": "群馬県",
-      "city": "伊勢崎市",
-      "opening_date": "2026-12-12",
-      "category": "ストレッチパンツ専門店"
-    },
-    {
-      "name": "ニッカホーム 江戸川葛西ショールーム",
-      "prefecture": "東京都",
-      "city": "江戸川区",
-      "opening_date": "2026-12-12",
-      "category": "住宅リフォームショールーム"
     },
     {
       "name": "バーミヤン BiVi仙台駅東口店",
@@ -19968,6 +19975,20 @@
       "category": "コンビニエンスストア"
     },
     {
+      "name": "お土産処",
+      "prefecture": "北海道",
+      "city": "札幌市中央区",
+      "opening_date": "2026-12-14",
+      "category": "土産物店"
+    },
+    {
+      "name": "かにむすび",
+      "prefecture": "北海道",
+      "city": "札幌市中央区",
+      "opening_date": "2026-12-14",
+      "category": "おにぎり専門店"
+    },
+    {
       "name": "マクドナルド 池田本郷店",
       "prefecture": "岐阜県",
       "city": "揖斐郡池田町",
@@ -19982,11 +20003,25 @@
       "category": "コンビニ"
     },
     {
+      "name": "蟹と麺 札幌本店",
+      "prefecture": "北海道",
+      "city": "札幌市中央区",
+      "opening_date": "2026-12-14",
+      "category": "かにラーメン専門店"
+    },
+    {
       "name": "焼肉きんぐ 愛媛松前町店",
       "prefecture": "愛媛県",
       "city": "松前町",
       "opening_date": "2026-12-14",
       "category": "焼肉食べ放題専門店"
+    },
+    {
+      "name": "揚げたて札幌商店",
+      "prefecture": "北海道",
+      "city": "札幌市中央区",
+      "opening_date": "2026-12-14",
+      "category": "天ぷら専門店・テイクアウト"
     },
     {
       "name": "＆found（グランスタ東京）",
@@ -20309,6 +20344,13 @@
       "city": "前橋市",
       "opening_date": "2026-12-17",
       "category": "ディスカウントスーパー"
+    },
+    {
+      "name": "月島もんじゃ くうや ペリエ千葉",
+      "prefecture": "千葉県",
+      "city": "千葉市中央区",
+      "opening_date": "2026-12-17",
+      "category": "もんじゃ焼き・鉄板料理"
     },
     {
       "name": "江別野幌若葉町",
@@ -20974,6 +21016,13 @@
       "city": "福岡市博多区",
       "opening_date": "2027-01-03",
       "category": "期間限定アニメ公式グッズ・コラボカフェ（2027-01-03〜2027-01-14）"
+    },
+    {
+      "name": "ZEAL BOXING FITNESS 方南町店",
+      "prefecture": "東京都",
+      "city": "杉並区",
+      "opening_date": "2027-01-06",
+      "category": "ボクシングフィットネススタジオ"
     },
     {
       "name": "家から逃げ出したい私が、うっかり憧れの大魔法使い様を買ってしまったら Jewel Tale Cafe（motto cafe 池袋店）",
