@@ -1,0 +1,58 @@
+{
+  "run_date": "2026-12-08",
+  "source": "https://chocozap.jp/studios/newest",
+  "source_checked_at": "2026-12-08T06:17:56+09:00",
+  "previous_count": 3077,
+  "current_count": 3082,
+  "added": [
+    {
+      "name": "chocoZAP 相模原下九沢店",
+      "prefecture": "神奈川県",
+      "city": "相模原市緑区",
+      "opening_date": "2026-12-09",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 福知山荒河店",
+      "prefecture": "京都府",
+      "city": "福知山市",
+      "opening_date": "2026-12-09",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 伊勢崎連取南店",
+      "prefecture": "群馬県",
+      "city": "伊勢崎市",
+      "opening_date": "2026-12-10",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 豊橋東田店",
+      "prefecture": "愛知県",
+      "city": "豊橋市",
+      "opening_date": "2026-12-10",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 水戸見和店",
+      "prefecture": "茨城県",
+      "city": "水戸市",
+      "opening_date": "2026-12-11",
+      "category": "フィットネスジム"
+    }
+  ],
+  "corrected": 0,
+  "deleted": 0,
+  "verification": {
+    "json_parse": true,
+    "date_format_all_valid": true,
+    "sorted_by_opening_date": true,
+    "each_added_record_exactly_once": true,
+    "github_readback_sha": "dd80f4a9a4597b49848059ae69e60baf16f540c3"
+  },
+  "notes": [
+    "Existing records were preserved.",
+    "Only five confirmed upcoming official chocoZAP listings dated Dec 9-11 were added.",
+    "Other official candidates were left for later review if not yet verified against the complete list."
+  ]
+}
