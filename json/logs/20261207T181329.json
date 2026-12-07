@@ -1,0 +1,60 @@
+{
+  "run_at": "2026-12-07T18:13:29+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "sources": [
+    {
+      "name": "ローソン公式 新店舗情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked_at": "2026-12-07",
+      "result": "12月8日〜21日の掲載店舗を確認。照合対象23候補はすべて既存データに存在"
+    },
+    {
+      "name": "KFC公式 12月新店情報",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "checked_at": "2026-12-07",
+      "result": "公式発表11店舗を確認。各店舗の所在地・開店日を含む既存レコードを確認"
+    }
+  ],
+  "before": {
+    "items": 3052,
+    "blob_sha": "18fa16d053e848f6b383257bb620d09b5a4739a7"
+  },
+  "comparison": {
+    "lawson_official_candidates_checked": 23,
+    "lawson_existing_match_groups": 23,
+    "lawson_missing_verified_records": 0,
+    "lawson_name_variant_records_preserved": true,
+    "kfc_official_candidates": 11,
+    "kfc_existing_match_groups": 11,
+    "kfc_missing_verified_records": 0,
+    "kfc_name_variant_records_preserved": true,
+    "note": "KFCのイオン小平店について、店名部分一致では別業態の既存店舗も検索結果に含まれたため、所在地・開店日・KFC名を含むレコードで区別した"
+  },
+  "changes": {
+    "added": [],
+    "corrected": 0,
+    "deleted": 0
+  },
+  "after": {
+    "items": 3052,
+    "blob_sha": "18fa16d053e848f6b383257bb620d09b5a4739a7",
+    "commit_sha": null
+  },
+  "validation": {
+    "json_parse": true,
+    "required_fields": true,
+    "date_format": true,
+    "date_sorted": true,
+    "item_count": 3052,
+    "exact_normalized_duplicate_groups": 18,
+    "duplicate_groups_modified": 0,
+    "read_before_write": true,
+    "latest_json_modified": false
+  },
+  "notes": [
+    "公式情報で確認した候補はすべて既存レコードに一致したためlatest.jsonは変更していない",
+    "正規化後の同一店舗名・都道府県・市区町村・開店日による重複候補18グループは統合・削除せず保護",
+    "KFCのブランド名付き・なしの名称違いレコードを維持",
+    "全国全業種の網羅性は保証しない"
+  ]
+}
