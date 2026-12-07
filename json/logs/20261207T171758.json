@@ -1,0 +1,53 @@
+{
+  "run_at": "2026-12-07T17:17:58+09:00",
+  "task": "全国 開店予定JSON（回転JSON）",
+  "sources": [
+    {
+      "name": "ローソン公式 新店舗情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked_at": "2026-12-07",
+      "result": "12月8日〜21日の掲載情報を確認"
+    }
+  ],
+  "before": {
+    "items": 3051,
+    "blob_sha": "1c273200b3cd92b57f12c80e8fe118516b64957d"
+  },
+  "comparison": {
+    "official_candidates": 23,
+    "existing_match_groups": 22,
+    "missing_verified_records": 1,
+    "duplicate_name_variants_preserved": true
+  },
+  "changes": {
+    "added": [
+      {
+        "name": "Ｓ久里浜医療センター",
+        "prefecture": "神奈川県",
+        "city": "横須賀市",
+        "opening_date": "2026-12-21",
+        "category": "コンビニ",
+        "source": "ローソン公式"
+      }
+    ],
+    "corrected": 0,
+    "deleted": 0
+  },
+  "after": {
+    "items": 3052,
+    "blob_sha": "18fa16d053e848f6b383257bb620d09b5a4739a7",
+    "commit_sha": "c8c2c29083798b54b5a743bd4818caa2921e39c5"
+  },
+  "validation": {
+    "json_parse": true,
+    "required_fields": true,
+    "date_format": true,
+    "date_sorted": true,
+    "read_after_write": true
+  },
+  "notes": [
+    "既存の名称違いレコードは統合・削除していない",
+    "全国全業種の網羅性は保証しない",
+    "KFC公式発表は確認したが今回は追加変更の根拠に使用していない"
+  ]
+}
