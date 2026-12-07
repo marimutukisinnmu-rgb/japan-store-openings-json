@@ -1,0 +1,30 @@
+{
+  "run_date": "2026-12-08",
+  "source": "https://chocozap.jp/studios/newest",
+  "source_checked_at": "2026-12-08T08:12:46+09:00",
+  "previous_count": 3109,
+  "current_count": 3110,
+  "added": [
+    {
+      "name": "chocoZAP 別府元町店",
+      "prefecture": "大分県",
+      "city": "別府市",
+      "opening_date": "2026-12-28",
+      "category": "フィットネスジム"
+    }
+  ],
+  "corrected": 0,
+  "deleted": 0,
+  "verification": {
+    "json_parse": true,
+    "date_format_all_valid": true,
+    "sorted_by_opening_date": true,
+    "each_added_record_exactly_once": true,
+    "github_readback_sha": "7b2af597b24280fd1c8491b34fbb292e185b8a16",
+    "readback_matches_write": true
+  },
+  "notes": [
+    "The official chocoZAP new-store listing showed Beppu Motomachi, Oita Prefecture, Beppu City, scheduled to open on 2026-12-28.",
+    "The entry was absent from the pre-update JSON and was added without modifying existing records."
+  ]
+}
