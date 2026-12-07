@@ -1,0 +1,39 @@
+{
+  "checked_at": "2026-12-07T15:10:10+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "target": "json/latest.json",
+  "target_sha_before": "1c273200b3cd92b57f12c80e8fe118516b64957d",
+  "item_count": 3051,
+  "sources": [
+    {
+      "name": "Lawson official new-store list",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked_candidates": 13,
+      "confirmed_existing": 13,
+      "unmatched": 0
+    },
+    {
+      "name": "KFC official December 2026 openings",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "checked_candidates": 11,
+      "confirmed_existing": 11,
+      "unmatched": 0
+    }
+  ],
+  "validation": {
+    "json_parse": "passed",
+    "required_fields_missing": 0,
+    "invalid_opening_dates": 0,
+    "opening_date_order": "sorted"
+  },
+  "changes": {
+    "added": 0,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "decision": "latest.json unchanged; all checked official candidates already represented. Potential duplicate records were preserved.",
+  "limitations": [
+    "Name-only matching can produce unrelated substring matches; candidates were cross-checked by prefecture, city and opening date."
+  ],
+  "task_status": "enabled; active; hourly at minute 15; Asia/Tokyo"
+}
