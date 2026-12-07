@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-07T17:17:58+09:00",
+  "updatetime": "2026-12-08T00:17:17+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -18993,6 +18993,20 @@
       "city": "中野区",
       "opening_date": "2026-12-09",
       "category": "惣菜・和食"
+    },
+    {
+      "name": "THE NEW NORMAL 浅草",
+      "prefecture": "東京都",
+      "city": "台東区",
+      "opening_date": "2026-12-09",
+      "category": "フルーツパフェ専門店"
+    },
+    {
+      "name": "焼鳥 佐田十郎 浅草",
+      "prefecture": "東京都",
+      "city": "台東区",
+      "opening_date": "2026-12-09",
+      "category": "炭火焼鳥"
     },
     {
       "name": "&TEAM CAFE～THE WOLF BUTLERS～（渋谷）",
