@@ -1,0 +1,92 @@
+{
+  "run_at": "2026-12-08T02:14:33+09:00",
+  "repository": "marimutukisinnmu-rgb/japan-store-openings-json",
+  "source_files": [
+    "json/latest.json"
+  ],
+  "sources": [
+    {
+      "name": "株式会社バリュープランニング公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000060.000048131.html",
+      "checked_candidates": 1,
+      "matched_existing": 0,
+      "unmatched": 1,
+      "notes": [
+        "ビースリー スマーク伊勢崎店。2026-12-12開店、群馬県伊勢崎市西小保方町368 スマーク伊勢崎1階を確認。"
+      ]
+    },
+    {
+      "name": "ニッカホーム株式会社公式発表（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000384.000074598.html",
+      "checked_candidates": 1,
+      "matched_existing": 0,
+      "unmatched": 1,
+      "notes": [
+        "ニッカホーム 江戸川葛西ショールーム。2026-12-12開店、東京都江戸川区東葛西2-31-9 YS5 1階を確認。"
+      ]
+    },
+    {
+      "name": "ローソン公式 新店舗情報",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked_candidates": "掲載情報を確認",
+      "matched_existing": "確認した既存候補",
+      "unmatched": "なしを確認した範囲",
+      "notes": [
+        "12月8日以降の掲載候補を確認。今回照合した店舗は既存登録済み。"
+      ]
+    },
+    {
+      "name": "KFC公式 12月の新店情報",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "checked_candidates": 11,
+      "matched_existing": 11,
+      "unmatched": 0,
+      "notes": [
+        "12月の公式発表11店舗を照合。今回新規追加なし。"
+      ]
+    }
+  ],
+  "before": {
+    "items": 3056,
+    "blob_sha": "05fa262976a16944718e593120ebff49f6ac2c24"
+  },
+  "changes": {
+    "added": 2,
+    "corrected": 0,
+    "deleted": 0
+  },
+  "added_records": [
+    {
+      "name": "ビースリー スマーク伊勢崎店",
+      "prefecture": "群馬県",
+      "city": "伊勢崎市",
+      "opening_date": "2026-12-12",
+      "category": "ストレッチパンツ専門店"
+    },
+    {
+      "name": "ニッカホーム 江戸川葛西ショールーム",
+      "prefecture": "東京都",
+      "city": "江戸川区",
+      "opening_date": "2026-12-12",
+      "category": "住宅リフォームショールーム"
+    }
+  ],
+  "after": {
+    "items": 3058,
+    "latest_json_changed": true,
+    "blob_sha": "f1691112d6d011376bf955a453bd268d09331e60",
+    "commit_sha": "f1dd83b14e7b7d28679eb6309ff050a96e84f737"
+  },
+  "validation": {
+    "json_parse": true,
+    "required_field_missing": 0,
+    "opening_date_format_invalid": 0,
+    "opening_date_sorted": true,
+    "added_records_verified": true,
+    "expected_count_verified": true
+  },
+  "notes": [
+    "既存レコードの統合・削除は行っていない。",
+    "全国の全業種・全事業者を網羅した確認ではない。"
+  ]
+}
