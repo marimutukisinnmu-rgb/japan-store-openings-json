@@ -1,0 +1,138 @@
+{
+  "checked_at": "2026-12-07T14:11:39+09:00",
+  "result": "no_data_change_audit",
+  "before_count": 3051,
+  "after_count": 3051,
+  "added_count": 0,
+  "corrected_count": 0,
+  "deleted_count": 0,
+  "sources": [
+    {
+      "publisher": "Lawson",
+      "url": "https://www.lawson.co.jp/newstore/smt/index.html",
+      "checked": "2026-12-07",
+      "role": "official current store-opening list"
+    },
+    {
+      "publisher": "KFC Japan",
+      "url": "https://japan.kfc.co.jp/index.php/news_release/8200",
+      "checked": "2026-12-07",
+      "role": "official December 2026 opening announcement; 11 stores"
+    }
+  ],
+  "validation": {
+    "json_parse": "passed",
+    "item_count": 3051,
+    "required_fields_missing": 0,
+    "invalid_date_count": 0,
+    "chronological_order": "passed",
+    "exact_duplicate_groups": 0,
+    "normalized_name_prefecture_city_date_duplicate_groups": 15,
+    "normalized_duplicate_extra_records": 15,
+    "lawson_dec_10_candidates_checked": 12,
+    "lawson_dec_10_missing": 0,
+    "kfc_official_december_candidates": 11,
+    "kfc_candidates_with_existing_matches": 11,
+    "kfc_matches_per_official_candidate": 2,
+    "latest_json_blob_sha": "1c273200b3cd92b57f12c80e8fe118516b64957d"
+  },
+  "duplicate_groups": [
+    [
+      "らかんスタジオ Finelight 前橋店",
+      "",
+      "",
+      ""
+    ],
+    [
+      "ロンハーマン タカシマヤ ゲートタワーモール店",
+      "",
+      "",
+      ""
+    ],
+    [
+      "無印良品 久喜吉羽",
+      "",
+      "",
+      ""
+    ],
+    [
+      "スープカレーSAMA 羽田空港店",
+      "",
+      "",
+      ""
+    ],
+    [
+      "高価買取おたからや サンリブきふね店",
+      "",
+      "",
+      ""
+    ],
+    [
+      "LAWSON＋toks等々力緑地",
+      "",
+      "",
+      ""
+    ],
+    [
+      "ゴンチャ 豊田 T-FACE店",
+      "",
+      "",
+      ""
+    ],
+    [
+      "北野エース 山形屋店",
+      "",
+      "",
+      ""
+    ],
+    [
+      "ビッグ・エー 清瀬駅北口店",
+      "",
+      "",
+      ""
+    ],
+    [
+      "バースデイ FUKUOKA TENJIN(しまむら FUKUOKA TENJIN内)店",
+      "",
+      "",
+      ""
+    ],
+    [
+      "トライアル西友 小手指店",
+      "",
+      "",
+      ""
+    ],
+    [
+      "ウェンディーズ・ファーストキッチン ワカバウォーク店",
+      "",
+      "",
+      ""
+    ],
+    [
+      "MEGA ドン・キホーテ Olympic 洋光台店",
+      "",
+      "",
+      ""
+    ],
+    [
+      "ゴンチャ 富山 MAROOT店",
+      "",
+      "",
+      ""
+    ],
+    [
+      "かざぐるま with LAWSON",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "notes": [
+    "Lawson official current opening list checked. All twelve December 10 candidates in the current page were represented in latest.json by matching opening date, prefecture, city, and normalized store name; no new records were required.",
+    "KFC Japan's official December 2026 announcement lists eleven stores. All eleven were represented in latest.json; each matched two records with brand-prefixed and unprefixed name variants. No records were removed or merged.",
+    "The previous run's GitHub fetch failure was transient: latest.json was fetched successfully in this run and parsed as valid JSON.",
+    "latest.json was not changed because all verified official candidates were already represented.",
+    "No secondary-only information was used to add records."
+  ]
+}
