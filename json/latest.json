@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-08T20:10:46+09:00",
+  "updatetime": "2026-12-08T21:17:39+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -20981,6 +20981,13 @@
       "city": "豊中市",
       "opening_date": "2026-12-22",
       "category": "ファストフード"
+    },
+    {
+      "name": "ローソン 札幌麻生駅北口",
+      "prefecture": "北海道",
+      "city": "札幌市北区",
+      "opening_date": "2026-12-22",
+      "category": "コンビニ"
     },
     {
       "name": "Anker Store 東京ミッドタウン",
