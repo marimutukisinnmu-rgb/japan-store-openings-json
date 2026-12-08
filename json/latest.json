@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-09T02:15:06+09:00",
+  "updatetime": "2026-12-09T05:18:28+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -19385,6 +19385,13 @@
       "city": "東広島市",
       "opening_date": "2026-12-10",
       "category": "ホテル"
+    },
+    {
+      "name": "すし鳥商店 巣鴨店",
+      "prefecture": "東京都",
+      "city": "豊島区",
+      "opening_date": "2026-12-10",
+      "category": "寿司・焼き鳥・居酒屋"
     },
     {
       "name": "バーガーキング 西友福生店",
