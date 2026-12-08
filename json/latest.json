@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-09T01:19:38+09:00",
+  "updatetime": "2026-12-09T02:15:06+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -20995,6 +20995,13 @@
       "city": "豊中市",
       "opening_date": "2026-12-22",
       "category": "ファストフード"
+    },
+    {
+      "name": "ローソン Ｓ八戸赤十字病院",
+      "prefecture": "青森県",
+      "city": "八戸市",
+      "opening_date": "2026-12-22",
+      "category": "コンビニ"
     },
     {
       "name": "ローソン 札幌麻生駅北口",
