@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-08T16:10:58+09:00",
+  "updatetime": "2026-12-08T20:10:46+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -20640,6 +20640,13 @@
       "category": "フィットネスジム"
     },
     {
+      "name": "chocoZAP 鳥栖本通町店",
+      "prefecture": "佐賀県",
+      "city": "鳥栖市",
+      "opening_date": "2026-12-18",
+      "category": "フィットネスジム"
+    },
+    {
       "name": "ENHYPEN WORLD TOUR 'BLOOD SAGA' IN JAPAN POP UP STORE（愛知）",
       "prefecture": "愛知県",
       "city": "名古屋市中区",
@@ -20955,6 +20962,13 @@
       "category": "韓国料理店（日本初出店）"
     },
     {
+      "name": "chocoZAP 江田島大柿店",
+      "prefecture": "広島県",
+      "city": "江田島市",
+      "opening_date": "2026-12-22",
+      "category": "フィットネスジム"
+    },
+    {
       "name": "マクドナルド 寝屋川音羽店",
       "prefecture": "大阪府",
       "city": "寝屋川市",
@@ -21218,6 +21232,13 @@
       "prefecture": "北海道",
       "city": "帯広市",
       "opening_date": "2026-12-27",
+      "category": "フィットネスジム"
+    },
+    {
+      "name": "chocoZAP 甲州塩山店",
+      "prefecture": "山梨県",
+      "city": "甲州市",
+      "opening_date": "2026-12-28",
       "category": "フィットネスジム"
     },
     {
