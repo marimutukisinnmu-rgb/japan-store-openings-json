@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-08T10:18:35+09:00",
+  "updatetime": "2026-12-08T16:10:58+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -18265,6 +18265,13 @@
       "city": "仲多度郡琴平町",
       "opening_date": "2026-12-06",
       "category": "ブックラウンジ・交流拠点"
+    },
+    {
+      "name": "chocoZAP 桜並木駅店",
+      "prefecture": "福岡県",
+      "city": "福岡市博多区",
+      "opening_date": "2026-12-07",
+      "category": "フィットネスジム"
     },
     {
       "name": "fwee Agit HIROSHIMA",
