@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-09T09:14:43+09:00",
+  "updatetime": "2026-12-09T10:19:07+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -20269,6 +20269,13 @@
       "category": "完全個室型インドアゴルフ施設"
     },
     {
+      "name": "Joyfull kitchen ゆめシティ店",
+      "prefecture": "山口県",
+      "city": "下関市",
+      "opening_date": "2026-12-15",
+      "category": "ファミリーレストラン"
+    },
+    {
       "name": "KASANE 浅草店",
       "prefecture": "東京都",
       "city": "台東区",
@@ -20302,6 +20309,13 @@
       "city": "名古屋市中区",
       "opening_date": "2026-12-15",
       "category": "ベーカリー・カフェ"
+    },
+    {
+      "name": "Umi & Yama Kitchen（海と山キッチン）エスパル仙台店",
+      "prefecture": "宮城県",
+      "city": "仙台市青葉区",
+      "opening_date": "2026-12-15",
+      "category": "サラダ専門店・レストラン"
     },
     {
       "name": "Umi&Yama Kitchen（エスパル仙台）",
@@ -20843,6 +20857,13 @@
       "category": "期間限定公式ポップアップ（2026-12-19〜2026-12-27）"
     },
     {
+      "name": "MOE Dorf Hakuba（モエ ドルフ 白馬）",
+      "prefecture": "長野県",
+      "city": "北安曇郡白馬村",
+      "opening_date": "2026-12-19",
+      "category": "宿泊施設・トレーラーハウス型一棟貸し"
+    },
+    {
       "name": "XL PHOTO STUDIO 渋谷道玄坂店",
       "prefecture": "東京都",
       "city": "渋谷区",
@@ -21002,6 +21023,13 @@
       "city": "江田島市",
       "opening_date": "2026-12-22",
       "category": "フィットネスジム"
+    },
+    {
+      "name": "JOYFULL EXPRESS ゆめタウン飯塚店",
+      "prefecture": "福岡県",
+      "city": "飯塚市",
+      "opening_date": "2026-12-22",
+      "category": "ファミリーレストラン・フードコート"
     },
     {
       "name": "マクドナルド 寝屋川音羽店",
