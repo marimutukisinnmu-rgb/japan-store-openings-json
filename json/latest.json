@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-09T08:19:19+09:00",
+  "updatetime": "2026-12-09T09:14:43+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -18489,6 +18489,13 @@
       "city": "豊島区",
       "opening_date": "2026-12-09",
       "category": "ライフスタイル雑貨・セレクトショップ"
+    },
+    {
+      "name": "DIFFERENCE 西武池袋本店",
+      "prefecture": "東京都",
+      "city": "豊島区",
+      "opening_date": "2026-12-09",
+      "category": "オーダースーツ・ファッション"
     },
     {
       "name": "Francfranc（アトレ中野）",
