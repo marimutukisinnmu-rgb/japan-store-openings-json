@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-09T12:16:42+09:00",
+  "updatetime": "2026-12-09T13:13:46+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -21088,6 +21088,13 @@
       "category": "ファミリーレストラン・フードコート"
     },
     {
+      "name": "Ｓ八戸赤十字病院",
+      "prefecture": "青森県",
+      "city": "八戸市",
+      "opening_date": "2026-12-22",
+      "category": "コンビニエンスストア"
+    },
+    {
       "name": "キッチンMORI ニユー・トーキヨー（エスパル仙台）",
       "prefecture": "宮城県",
       "city": "仙台市青葉区",
@@ -21121,6 +21128,13 @@
       "city": "札幌市北区",
       "opening_date": "2026-12-22",
       "category": "コンビニ"
+    },
+    {
+      "name": "札幌麻生駅北口",
+      "prefecture": "北海道",
+      "city": "札幌市北区",
+      "opening_date": "2026-12-22",
+      "category": "コンビニエンスストア"
     },
     {
       "name": "Anker Store 東京ミッドタウン",
