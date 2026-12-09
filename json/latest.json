@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-09T17:14:00+09:00",
+  "updatetime": "2026-12-09T20:19:25+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -18533,6 +18533,13 @@
       "category": "フランス料理レストラン"
     },
     {
+      "name": "KUA`AINA’s Smashed Burger アトレ中野店",
+      "prefecture": "東京都",
+      "city": "中野区",
+      "opening_date": "2026-12-09",
+      "category": "ハンバーガー"
+    },
+    {
       "name": "KUA`AINA’s Smashed Burger（アトレ中野）",
       "prefecture": "東京都",
       "city": "中野区",
@@ -18813,6 +18820,13 @@
       "category": "スープ専門店"
     },
     {
+      "name": "すき家 みどり大間々店",
+      "prefecture": "群馬県",
+      "city": "みどり市",
+      "opening_date": "2026-12-09",
+      "category": "牛丼チェーン"
+    },
+    {
       "name": "スターバックスコーヒー（アトレ中野）",
       "prefecture": "東京都",
       "city": "中野区",
@@ -19037,6 +19051,13 @@
       "category": "炭火焼鳥"
     },
     {
+      "name": "新宿高野 アトレ中野店",
+      "prefecture": "東京都",
+      "city": "中野区",
+      "opening_date": "2026-12-09",
+      "category": "フルーツ・ケーキ・食品"
+    },
+    {
       "name": "森の朝 cue（アトレ中野）",
       "prefecture": "東京都",
       "city": "中野区",
@@ -19077,6 +19098,13 @@
       "city": "三郷市",
       "opening_date": "2026-12-09",
       "category": "天ぷら・海鮮料理"
+    },
+    {
+      "name": "豚山 新潟万代店",
+      "prefecture": "新潟県",
+      "city": "新潟市中央区",
+      "opening_date": "2026-12-09",
+      "category": "ラーメン"
     },
     {
       "name": "富澤商店 アトレ中野店",
@@ -19133,13 +19161,6 @@
       "city": "中野区",
       "opening_date": "2026-12-09",
       "category": "惣菜・和食"
-    },
-    {
-      "name": "すき家 みどり大間々店",
-      "prefecture": "群馬県",
-      "city": "みどり市",
-      "opening_date": "2026-12-09",
-      "category": "牛丼チェーン"
     },
     {
       "name": "&TEAM CAFE～THE WOLF BUTLERS～（渋谷）",
