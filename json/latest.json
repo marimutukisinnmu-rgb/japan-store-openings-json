@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-09T13:13:46+09:00",
+  "updatetime": "2026-12-09T14:10:21+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -19924,6 +19924,13 @@
       "city": "港区",
       "opening_date": "2026-12-11",
       "category": "食品スーパー（リニューアル）"
+    },
+    {
+      "name": "まいばすけっと大和南２丁目店",
+      "prefecture": "神奈川県",
+      "city": "大和市",
+      "opening_date": "2026-12-11",
+      "category": "食品スーパー"
     },
     {
       "name": "ローソン かざぐるま with LAWSON",
