@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-10T06:14:07+09:00",
+  "updatetime": "2026-12-10T08:14:03+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -18554,6 +18554,13 @@
       "category": "スーパーマーケット"
     },
     {
+      "name": "喪服ステーション 北千住店",
+      "prefecture": "東京都",
+      "city": "足立区",
+      "opening_date": "2026-12-09",
+      "category": "喪服レンタル店"
+    },
+    {
       "name": "THE NEW NORMAL 浅草",
       "prefecture": "東京都",
       "city": "台東区",
@@ -19161,6 +19168,13 @@
       "city": "豊島区",
       "opening_date": "2026-12-09",
       "category": "オーダースーツ・ファッション"
+    },
+    {
+      "name": "nishikawa shop 西武池袋本店",
+      "prefecture": "東京都",
+      "city": "豊島区",
+      "opening_date": "2026-12-09",
+      "category": "寝具・睡眠相談専門店"
     },
     {
       "name": "Sybilla BLACK（シビラ ブラック）西武池袋本店",
@@ -20640,6 +20654,13 @@
       "category": "ステーキレストラン"
     },
     {
+      "name": "Hetki.（ヘトキ）",
+      "prefecture": "愛知県",
+      "city": "名古屋市昭和区",
+      "opening_date": "2026-12-16",
+      "category": "デザートレストラン・パティスリー"
+    },
+    {
       "name": "chocoZAP 東別院店",
       "prefecture": "愛知県",
       "city": "名古屋市中区",
@@ -21086,6 +21107,13 @@
       "city": "大阪市中央区",
       "opening_date": "2026-12-19",
       "category": "アーティスト・イラスト公式グッズ・ポップアップ（2026-12-19〜2027-01-04）"
+    },
+    {
+      "name": "TEA/TEA（ティーパーティー）",
+      "prefecture": "長野県",
+      "city": "松本市",
+      "opening_date": "2026-12-19",
+      "category": "茶・ドリンク・和スイーツ（テイクアウト専門店）"
     },
     {
       "name": "MOE Dorf Hakuba（モエ ドルフ 白馬）",
