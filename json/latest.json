@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-10T11:19:25+09:00",
+  "updatetime": "2026-12-10T13:16:06+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -20792,6 +20792,13 @@
       "city": "富山市",
       "opening_date": "2026-12-16",
       "category": "コンビニエンスストア"
+    },
+    {
+      "name": "広島お好み焼みっちゃんTOKYO新宿三丁目店",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "opening_date": "2026-12-16",
+      "category": "お好み焼き"
     },
     {
       "name": "chocoZAP 加古川別府店",
