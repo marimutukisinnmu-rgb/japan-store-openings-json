@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-11T21:11:18+09:00",
+  "updatetime": "2026-12-11T22:16:25+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -20374,6 +20374,13 @@
       "category": "キャラクターグッズ・生活雑貨（期間限定ポップアップ）"
     },
     {
+      "name": "NOMUCHA 渡辺通本店",
+      "prefecture": "福岡県",
+      "city": "福岡市中央区",
+      "opening_date": "2026-12-12",
+      "category": "フルーツティー専門店・テイクアウト"
+    },
+    {
       "name": "バーミヤン BiVi仙台駅東口店",
       "prefecture": "宮城県",
       "city": "仙台市宮城野区",
@@ -20913,6 +20920,13 @@
       "category": "ハンバーガー・ファストフード"
     },
     {
+      "name": "アクアポニックスバー（AQUAPONICS BAR）",
+      "prefecture": "東京都",
+      "city": "豊島区",
+      "opening_date": "2026-12-16",
+      "category": "バー"
+    },
+    {
       "name": "ゴンチャ イオンモール豊川店",
       "prefecture": "愛知県",
       "city": "豊川市",
@@ -21275,6 +21289,13 @@
       "city": "紀の川市",
       "opening_date": "2026-12-18",
       "category": "ファストフード"
+    },
+    {
+      "name": "LIVE DINING MOANA（ライブダイニング モアナ）",
+      "prefecture": "静岡県",
+      "city": "賀茂郡東伊豆町",
+      "opening_date": "2026-12-18",
+      "category": "レストラン・ライブダイニング"
     },
     {
       "name": "アニメ「ぼっち・ざ・ろっく！」ポップアップショップ～Winter 2026/2027～（ジーストア名古屋）",
