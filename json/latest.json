@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-12T02:12:28+09:00",
+  "updatetime": "2026-12-12T03:14:49+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -20400,6 +20400,27 @@
       "city": "大阪市北区",
       "opening_date": "2026-12-12",
       "category": "スーパーマーケット"
+    },
+    {
+      "name": "ZARA HOME AOYAMA",
+      "prefecture": "東京都",
+      "city": "港区",
+      "opening_date": "2026-12-12",
+      "category": "ホームファニシング（リニューアル）"
+    },
+    {
+      "name": "らぁ麺 富士虎屋 成田店",
+      "prefecture": "千葉県",
+      "city": "成田市",
+      "opening_date": "2026-12-12",
+      "category": "ラーメン店"
+    },
+    {
+      "name": "MAHALO SHRIMP（URUUMI PARK）",
+      "prefecture": "沖縄県",
+      "city": "国頭郡恩納村",
+      "opening_date": "2026-12-12",
+      "category": "ガーリックシュリンプ専門店"
     },
     {
       "name": "BAC Shibuya（BUB ACTIVITY CENTER Shibuya）",
