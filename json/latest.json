@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-11T20:13:22+09:00",
+  "updatetime": "2026-12-11T21:11:18+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -20031,6 +20031,13 @@
       "category": "ティーカフェ"
     },
     {
+      "name": "名代 もつ鍋 お多福 熊本西銀座通り店",
+      "prefecture": "熊本県",
+      "city": "熊本市中央区",
+      "opening_date": "2026-12-11",
+      "category": "もつ鍋・九州料理"
+    },
+    {
       "name": "セカンドストリート 高松国分寺店",
       "prefecture": "香川県",
       "city": "高松市",
@@ -21765,6 +21772,13 @@
       "city": "練馬区",
       "opening_date": "2026-12-24",
       "category": "ファストフード"
+    },
+    {
+      "name": "SHOGUN BURGER 福岡天神店",
+      "prefecture": "福岡県",
+      "city": "福岡市中央区",
+      "opening_date": "2026-12-24",
+      "category": "ハンバーガー専門店"
     },
     {
       "name": "chocoZAP 大橋駅前（女性専用）店",
