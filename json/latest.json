@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-11T23:10:35+09:00",
+  "updatetime": "2026-12-12T00:16:24+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -20386,6 +20386,13 @@
       "city": "三豊市",
       "opening_date": "2026-12-12",
       "category": "衣料品・ビジネスウェア"
+    },
+    {
+      "name": "FOOD LAB MELON LAB.立川店",
+      "prefecture": "東京都",
+      "city": "立川市",
+      "opening_date": "2026-12-12",
+      "category": "期間限定メロンパン専門店"
     },
     {
       "name": "バーミヤン BiVi仙台駅東口店",
