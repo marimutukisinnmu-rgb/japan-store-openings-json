@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-12T06:12:06+09:00",
+  "updatetime": "2026-12-12T07:10:34+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -20822,6 +20822,13 @@
       "category": "コロッケ・惣菜専門店"
     },
     {
+      "name": "博多大衆酒場 あいらしか 愛媛松山店",
+      "prefecture": "愛媛県",
+      "city": "松山市",
+      "opening_date": "2026-12-15",
+      "category": "博多大衆酒場"
+    },
+    {
       "name": "富久栄珈琲 FUKUEI COFFEE and CHOCOLATE（エスパル仙台）",
       "prefecture": "宮城県",
       "city": "仙台市青葉区",
@@ -20834,6 +20841,13 @@
       "city": "港区",
       "opening_date": "2026-12-15",
       "category": "ファストフード"
+    },
+    {
+      "name": "麺酒一照庵 杜の街グレース店",
+      "prefecture": "岡山県",
+      "city": "岡山市北区",
+      "opening_date": "2026-12-15",
+      "category": "ラーメン店"
     },
     {
       "name": "洋食 浅草軒（エスパル仙台）",
