@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-12T05:14:44+09:00",
+  "updatetime": "2026-12-12T06:12:06+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -21849,6 +21849,13 @@
       "city": "利根郡みなかみ町",
       "opening_date": "2026-12-24",
       "category": "体験型リゾート・宿泊施設（プレオープン）"
+    },
+    {
+      "name": "Can★Do 鹿角店",
+      "prefecture": "秋田県",
+      "city": "鹿角市",
+      "opening_date": "2026-12-24",
+      "category": "100円ショップ"
     },
     {
       "name": "chocoZAP 大橋駅前（女性専用）店",
