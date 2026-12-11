@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-12T03:14:49+09:00",
+  "updatetime": "2026-12-12T04:14:32+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -19968,6 +19968,13 @@
       "category": "アウトドア用品（期間限定）"
     },
     {
+      "name": "BABY CUEトライアル日向店",
+      "prefecture": "宮崎県",
+      "city": "日向市",
+      "opening_date": "2026-12-11",
+      "category": "クレーンゲーム・カプセルトイ専門店"
+    },
+    {
       "name": "CASIO WATCH OUTLET（ジャズドリーム長島）",
       "prefecture": "三重県",
       "city": "桑名市",
@@ -20297,13 +20304,6 @@
       "category": "和食レストラン（そば・うどん・和膳）"
     },
     {
-      "name": "BABY CUEトライアル日向店",
-      "prefecture": "宮崎県",
-      "city": "日向市",
-      "opening_date": "2026-12-11",
-      "category": "クレーンゲーム・カプセルトイ専門店"
-    },
-    {
       "name": "『夢色パティシエール』POP UP SHOP in マルイ（上野マルイ）",
       "prefecture": "東京都",
       "city": "台東区",
@@ -20332,6 +20332,13 @@
       "category": "バッグ・アクセサリー（期間限定出店）"
     },
     {
+      "name": "MAHALO SHRIMP（URUUMI PARK）",
+      "prefecture": "沖縄県",
+      "city": "国頭郡恩納村",
+      "opening_date": "2026-12-12",
+      "category": "ガーリックシュリンプ専門店"
+    },
+    {
       "name": "NOMUCHA 渡辺通本店",
       "prefecture": "福岡県",
       "city": "福岡市中央区",
@@ -20358,6 +20365,13 @@
       "city": "新宿区",
       "opening_date": "2026-12-12",
       "category": "とうふ料理店"
+    },
+    {
+      "name": "ZARA HOME AOYAMA",
+      "prefecture": "東京都",
+      "city": "港区",
+      "opening_date": "2026-12-12",
+      "category": "ホームファニシング（リニューアル）"
     },
     {
       "name": "サンキューマート イオンモール和歌山店",
@@ -20402,13 +20416,6 @@
       "category": "スーパーマーケット"
     },
     {
-      "name": "ZARA HOME AOYAMA",
-      "prefecture": "東京都",
-      "city": "港区",
-      "opening_date": "2026-12-12",
-      "category": "ホームファニシング（リニューアル）"
-    },
-    {
       "name": "らぁ麺 富士虎屋 成田店",
       "prefecture": "千葉県",
       "city": "成田市",
@@ -20416,11 +20423,11 @@
       "category": "ラーメン店"
     },
     {
-      "name": "MAHALO SHRIMP（URUUMI PARK）",
-      "prefecture": "沖縄県",
-      "city": "国頭郡恩納村",
+      "name": "髙木珈琲 イオンタウン金沢示野店",
+      "prefecture": "石川県",
+      "city": "金沢市",
       "opening_date": "2026-12-12",
-      "category": "ガーリックシュリンプ専門店"
+      "category": "カフェ・パンケーキ"
     },
     {
       "name": "BAC Shibuya（BUB ACTIVITY CENTER Shibuya）",
@@ -21011,6 +21018,13 @@
       "category": "酸素サロン"
     },
     {
+      "name": "SÉON（セオン）",
+      "prefecture": "東京都",
+      "city": "中央区",
+      "opening_date": "2026-12-17",
+      "category": "ビューティーセレクトショップ"
+    },
+    {
       "name": "コメダ珈琲店 若江岩田店",
       "prefecture": "大阪府",
       "city": "東大阪市",
@@ -21228,6 +21242,13 @@
       "category": "ポテトスナック・焼き芋（期間限定催事・2026-12-18〜2026-12-30）"
     },
     {
+      "name": "サブウェイ イオンモール上尾店",
+      "prefecture": "埼玉県",
+      "city": "上尾市",
+      "opening_date": "2026-12-18",
+      "category": "サンドイッチ専門店"
+    },
+    {
       "name": "しゃぶ葉 イオン松江店",
       "prefecture": "島根県",
       "city": "松江市",
@@ -21368,6 +21389,13 @@
       "category": "カフェ・アパレルショップ"
     },
     {
+      "name": "SHOGUN BURGER 国際通り店",
+      "prefecture": "沖縄県",
+      "city": "那覇市",
+      "opening_date": "2026-12-19",
+      "category": "和牛バーガー専門店"
+    },
+    {
       "name": "TEA/TEA（ティーパーティー）",
       "prefecture": "長野県",
       "city": "松本市",
@@ -21466,13 +21494,6 @@
       "category": "期間限定食品ポップアップ（2026-12-19〜2026-12-25）"
     },
     {
-      "name": "SHOGUN BURGER 国際通り店",
-      "prefecture": "沖縄県",
-      "city": "那覇市",
-      "opening_date": "2026-12-19",
-      "category": "和牛バーガー専門店"
-    },
-    {
       "name": "CARINITO OKINAWA | KOZA",
       "prefecture": "沖縄県",
       "city": "沖縄市",
@@ -21480,18 +21501,18 @@
       "category": "タコス専門店"
     },
     {
-      "name": "アイスヴィレッジ（星野リゾート トマム）",
-      "prefecture": "北海道",
-      "city": "占冠村",
-      "opening_date": "2026-12-20",
-      "category": "期間限定観光施設（冬季営業）"
-    },
-    {
       "name": "GOTO-CHI名古屋店",
       "prefecture": "愛知県",
       "city": "名古屋市中村区",
       "opening_date": "2026-12-20",
       "category": "土産物・地域特産品専門店"
+    },
+    {
+      "name": "アイスヴィレッジ（星野リゾート トマム）",
+      "prefecture": "北海道",
+      "city": "占冠村",
+      "opening_date": "2026-12-20",
+      "category": "期間限定観光施設（冬季営業）"
     },
     {
       "name": "monet 白髪染めと髪質改善のサロン 本通り院",
