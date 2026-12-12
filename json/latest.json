@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-13T01:19:46+09:00",
+  "updatetime": "2026-12-13T02:18:56+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -20528,6 +20528,13 @@
       "category": "かにラーメン専門店"
     },
     {
+      "name": "個室完備 大衆とり酒場 とりいちず蒲田西口店",
+      "prefecture": "東京都",
+      "city": "大田区",
+      "opening_date": "2026-12-14",
+      "category": "鶏料理居酒屋"
+    },
+    {
       "name": "焼肉きんぐ 愛媛松前町店",
       "prefecture": "愛媛県",
       "city": "松前町",
@@ -20547,13 +20554,6 @@
       "city": "札幌市中央区",
       "opening_date": "2026-12-14",
       "category": "天ぷら専門店・テイクアウト"
-    },
-    {
-      "name": "個室完備 大衆とり酒場 とりいちず蒲田西口店",
-      "prefecture": "東京都",
-      "city": "大田区",
-      "opening_date": "2026-12-14",
-      "category": "鶏料理居酒屋"
     },
     {
       "name": "＆found（グランスタ東京）",
@@ -20962,6 +20962,20 @@
       "category": "沿線セレクトショップ"
     },
     {
+      "name": "zen place pilates 武蔵新城",
+      "prefecture": "神奈川県",
+      "city": "川崎市中原区",
+      "opening_date": "2026-12-16",
+      "category": "ピラティススタジオ"
+    },
+    {
+      "name": "アベイル新発田店",
+      "prefecture": "新潟県",
+      "city": "新発田市",
+      "opening_date": "2026-12-16",
+      "category": "カジュアル衣料・シューズ（移転リニューアル）"
+    },
+    {
       "name": "ウェンディーズ・ファーストキッチン 神戸三宮店",
       "prefecture": "兵庫県",
       "city": "神戸市中央区",
@@ -20981,6 +20995,20 @@
       "city": "国立市",
       "opening_date": "2026-12-16",
       "category": "ティーカフェ"
+    },
+    {
+      "name": "しじみ炊き肉 くにき 赤坂店",
+      "prefecture": "東京都",
+      "city": "港区",
+      "opening_date": "2026-12-16",
+      "category": "しじみ炊き肉・鍋料理店"
+    },
+    {
+      "name": "シャンブル新発田店",
+      "prefecture": "新潟県",
+      "city": "新発田市",
+      "opening_date": "2026-12-16",
+      "category": "雑貨・ファッション"
     },
     {
       "name": "ステーキのあさくま 蒲郡店",
@@ -21037,27 +21065,6 @@
       "city": "富山市",
       "opening_date": "2026-12-16",
       "category": "コンビニエンスストア"
-    },
-    {
-      "name": "アベイル新発田店",
-      "prefecture": "新潟県",
-      "city": "新発田市",
-      "opening_date": "2026-12-16",
-      "category": "カジュアル衣料・シューズ（移転リニューアル）"
-    },
-    {
-      "name": "シャンブル新発田店",
-      "prefecture": "新潟県",
-      "city": "新発田市",
-      "opening_date": "2026-12-16",
-      "category": "雑貨・ファッション"
-    },
-    {
-      "name": "zen place pilates 武蔵新城",
-      "prefecture": "神奈川県",
-      "city": "川崎市中原区",
-      "opening_date": "2026-12-16",
-      "category": "ピラティススタジオ"
     },
     {
       "name": "Can★Do 坂田店",
@@ -21135,6 +21142,13 @@
       "city": "豊川市",
       "opening_date": "2026-12-17",
       "category": "ティーカフェ"
+    },
+    {
+      "name": "しまむら新発田店",
+      "prefecture": "新潟県",
+      "city": "新発田市",
+      "opening_date": "2026-12-17",
+      "category": "衣料品（移転リニューアル）"
     },
     {
       "name": "しゃぶ葉 恵比寿駅東口店",
@@ -21240,13 +21254,6 @@
       "city": "北九州市小倉北区",
       "opening_date": "2026-12-17",
       "category": "焼鳥・居酒屋"
-    },
-    {
-      "name": "しまむら新発田店",
-      "prefecture": "新潟県",
-      "city": "新発田市",
-      "opening_date": "2026-12-17",
-      "category": "衣料品（移転リニューアル）"
     },
     {
       "name": "ANELLA CAFE 出雲斐川店",
@@ -21613,6 +21620,13 @@
       "category": "セルフフォトスタジオ"
     },
     {
+      "name": "zen place pilates 目黒",
+      "prefecture": "東京都",
+      "city": "目黒区",
+      "opening_date": "2026-12-19",
+      "category": "ピラティススタジオ（拡張移転・リニューアル）"
+    },
+    {
       "name": "アニメ「ぼっち・ざ・ろっく！」ポップアップショップ～Winter 2026/2027～（ジーストア小倉）",
       "prefecture": "福岡県",
       "city": "北九州市小倉北区",
@@ -21688,13 +21702,6 @@
       "city": "江東区",
       "opening_date": "2026-12-19",
       "category": "期間限定食品ポップアップ（2026-12-19〜2026-12-25）"
-    },
-    {
-      "name": "zen place pilates 目黒",
-      "prefecture": "東京都",
-      "city": "目黒区",
-      "opening_date": "2026-12-19",
-      "category": "ピラティススタジオ（拡張移転・リニューアル）"
     },
     {
       "name": "CARINITO OKINAWA | KOZA",
@@ -21823,6 +21830,13 @@
       "category": "ハンバーガー・ファストフード"
     },
     {
+      "name": "ベーカリー&レストラン 沢村 高輪",
+      "prefecture": "東京都",
+      "city": "港区",
+      "opening_date": "2026-12-22",
+      "category": "ベーカリー・レストラン"
+    },
+    {
       "name": "マクドナルド 寝屋川音羽店",
       "prefecture": "大阪府",
       "city": "寝屋川市",
@@ -21863,13 +21877,6 @@
       "city": "加須市",
       "opening_date": "2026-12-22",
       "category": "牛めし・定食（松のや併設）"
-    },
-    {
-      "name": "ベーカリー&レストラン 沢村 高輪",
-      "prefecture": "東京都",
-      "city": "港区",
-      "opening_date": "2026-12-22",
-      "category": "ベーカリー・レストラン"
     },
     {
       "name": "Anker Store 東京ミッドタウン",
