@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-12T07:10:34+09:00",
+  "updatetime": "2026-12-12T09:12:47+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -21387,6 +21387,13 @@
       "city": "大田区",
       "opening_date": "2026-12-18",
       "category": "ラーメン店（業態転換・リニューアル）"
+    },
+    {
+      "name": "ゴンチャ 静岡モディ店",
+      "prefecture": "静岡県",
+      "city": "静岡市葵区",
+      "opening_date": "2026-12-18",
+      "category": "ティーカフェ"
     },
     {
       "name": "BEYBLADE X POP UP SHOP mini in アニメイト（アニメイト岐阜）",
