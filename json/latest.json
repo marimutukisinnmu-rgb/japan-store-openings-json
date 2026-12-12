@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-12T23:16:40+09:00",
+  "updatetime": "2026-12-13T01:19:46+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -20549,6 +20549,13 @@
       "category": "天ぷら専門店・テイクアウト"
     },
     {
+      "name": "個室完備 大衆とり酒場 とりいちず蒲田西口店",
+      "prefecture": "東京都",
+      "city": "大田区",
+      "opening_date": "2026-12-14",
+      "category": "鶏料理居酒屋"
+    },
+    {
       "name": "＆found（グランスタ東京）",
       "prefecture": "東京都",
       "city": "千代田区",
@@ -21032,6 +21039,27 @@
       "category": "コンビニエンスストア"
     },
     {
+      "name": "アベイル新発田店",
+      "prefecture": "新潟県",
+      "city": "新発田市",
+      "opening_date": "2026-12-16",
+      "category": "カジュアル衣料・シューズ（移転リニューアル）"
+    },
+    {
+      "name": "シャンブル新発田店",
+      "prefecture": "新潟県",
+      "city": "新発田市",
+      "opening_date": "2026-12-16",
+      "category": "雑貨・ファッション"
+    },
+    {
+      "name": "zen place pilates 武蔵新城",
+      "prefecture": "神奈川県",
+      "city": "川崎市中原区",
+      "opening_date": "2026-12-16",
+      "category": "ピラティススタジオ"
+    },
+    {
       "name": "Can★Do 坂田店",
       "prefecture": "沖縄県",
       "city": "西原町",
@@ -21212,6 +21240,13 @@
       "city": "北九州市小倉北区",
       "opening_date": "2026-12-17",
       "category": "焼鳥・居酒屋"
+    },
+    {
+      "name": "しまむら新発田店",
+      "prefecture": "新潟県",
+      "city": "新発田市",
+      "opening_date": "2026-12-17",
+      "category": "衣料品（移転リニューアル）"
     },
     {
       "name": "ANELLA CAFE 出雲斐川店",
@@ -21655,6 +21690,13 @@
       "category": "期間限定食品ポップアップ（2026-12-19〜2026-12-25）"
     },
     {
+      "name": "zen place pilates 目黒",
+      "prefecture": "東京都",
+      "city": "目黒区",
+      "opening_date": "2026-12-19",
+      "category": "ピラティススタジオ（拡張移転・リニューアル）"
+    },
+    {
       "name": "CARINITO OKINAWA | KOZA",
       "prefecture": "沖縄県",
       "city": "沖縄市",
@@ -21821,6 +21863,13 @@
       "city": "加須市",
       "opening_date": "2026-12-22",
       "category": "牛めし・定食（松のや併設）"
+    },
+    {
+      "name": "ベーカリー&レストラン 沢村 高輪",
+      "prefecture": "東京都",
+      "city": "港区",
+      "opening_date": "2026-12-22",
+      "category": "ベーカリー・レストラン"
     },
     {
       "name": "Anker Store 東京ミッドタウン",
@@ -22304,6 +22353,13 @@
       "city": "福岡市博多区",
       "opening_date": "2027-01-03",
       "category": "期間限定アニメ公式グッズ・コラボカフェ（2027-01-03〜2027-01-14）"
+    },
+    {
+      "name": "zen place pilates 向ヶ丘遊園",
+      "prefecture": "神奈川県",
+      "city": "川崎市多摩区",
+      "opening_date": "2027-01-04",
+      "category": "ピラティススタジオ（12月17日プレオープン）"
     },
     {
       "name": "ZEAL BOXING FITNESS 方南町店",
