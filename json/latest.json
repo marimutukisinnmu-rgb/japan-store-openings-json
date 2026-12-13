@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-13T10:10:48+09:00",
+  "updatetime": "2026-12-13T13:16:15+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -20239,6 +20239,13 @@
       "city": "目黒区",
       "opening_date": "2026-12-11",
       "category": "ブランド品買取専門店"
+    },
+    {
+      "name": "保険見直し本舗 宇都宮FKDインターパーク店",
+      "prefecture": "栃木県",
+      "city": "宇都宮市",
+      "opening_date": "2026-12-11",
+      "category": "保険代理店"
     },
     {
       "name": "HILLS BOWL 福岡久留米店",
