@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-13T23:15:33+09:00",
+  "updatetime": "2026-12-14T00:18:33+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -20988,6 +20988,13 @@
       "city": "静岡市葵区",
       "opening_date": "2026-12-15",
       "category": "喫茶店"
+    },
+    {
+      "name": "荻野屋 銀座茶屋",
+      "prefecture": "東京都",
+      "city": "中央区",
+      "opening_date": "2026-12-15",
+      "category": "和カフェ・飲食店"
     },
     {
       "name": "chocoZAP 行橋行事店",
