@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-13T21:14:44+09:00",
+  "updatetime": "2026-12-13T22:18:45+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -20535,6 +20535,13 @@
       "category": "コンビニエンスストア"
     },
     {
+      "name": "TRATTORIA VICINO",
+      "prefecture": "東京都",
+      "city": "品川区",
+      "opening_date": "2026-12-14",
+      "category": "イタリア料理店（リニューアル）"
+    },
+    {
       "name": "UDON STAND TOKYO",
       "prefecture": "東京都",
       "city": "大田区",
@@ -21347,6 +21354,13 @@
       "category": "焼鳥・居酒屋"
     },
     {
+      "name": "Alpen TOKYO 新宿三丁目店",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "opening_date": "2026-12-18",
+      "category": "スポーツ用品店"
+    },
+    {
       "name": "ANELLA CAFE 出雲斐川店",
       "prefecture": "島根県",
       "city": "出雲市",
@@ -21408,6 +21422,13 @@
       "city": "長崎市",
       "opening_date": "2026-12-18",
       "category": "クレーンゲーム専門店"
+    },
+    {
+      "name": "JINS 京阪百貨店守口店",
+      "prefecture": "大阪府",
+      "city": "守口市",
+      "opening_date": "2026-12-18",
+      "category": "眼鏡専門店"
     },
     {
       "name": "LEPSIM 銀座インズ店",
