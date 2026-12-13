@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-14T01:16:29+09:00",
+  "updatetime": "2026-12-14T02:10:23+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -20997,6 +20997,13 @@
       "category": "喫茶店"
     },
     {
+      "name": "餃子酒飯 大阪王 バルチカ03店",
+      "prefecture": "大阪府",
+      "city": "大阪市北区",
+      "opening_date": "2026-12-15",
+      "category": "餃子専門店・中華料理"
+    },
+    {
       "name": "chocoZAP 行橋行事店",
       "prefecture": "福岡県",
       "city": "行橋市",
@@ -21380,6 +21387,13 @@
       "city": "北九州市小倉北区",
       "opening_date": "2026-12-17",
       "category": "焼鳥・居酒屋"
+    },
+    {
+      "name": "和食麺処サガミ 豊橋飯村店",
+      "prefecture": "愛知県",
+      "city": "豊橋市",
+      "opening_date": "2026-12-17",
+      "category": "和食レストラン"
     },
     {
       "name": "Alpen TOKYO 新宿三丁目店",
