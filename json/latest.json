@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-15T01:13:53+09:00",
+  "updatetime": "2026-12-15T02:17:57+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -21634,11 +21634,25 @@
       "category": "食品スーパー（リニューアル）"
     },
     {
+      "name": "まいばすけっと 花月総持寺駅西店",
+      "prefecture": "神奈川県",
+      "city": "横浜市鶴見区",
+      "opening_date": "2026-12-18",
+      "category": "スーパーマーケット"
+    },
+    {
       "name": "KOMACHI YA（コマチヤ）",
       "prefecture": "神奈川県",
       "city": "鎌倉市",
       "opening_date": "2026-12-18",
       "category": "テイクアウトスタンド"
+    },
+    {
+      "name": "まいばすけっと 相模が丘１丁目店",
+      "prefecture": "神奈川県",
+      "city": "座間市",
+      "opening_date": "2026-12-18",
+      "category": "スーパーマーケット"
     },
     {
       "name": "LIVE DINING MOANA（ライブダイニング モアナ）",
@@ -21662,6 +21676,20 @@
       "category": "美容雑貨・美容機器（常設出店）"
     },
     {
+      "name": "まいばすけっと 馬橋駅西店",
+      "prefecture": "千葉県",
+      "city": "松戸市",
+      "opening_date": "2026-12-18",
+      "category": "スーパーマーケット"
+    },
+    {
+      "name": "まいばすけっと 六実駅西店",
+      "prefecture": "千葉県",
+      "city": "松戸市",
+      "opening_date": "2026-12-18",
+      "category": "スーパーマーケット"
+    },
+    {
       "name": "ファミリーマート成田空港T3出発ゲート店",
       "prefecture": "千葉県",
       "city": "成田市",
@@ -21674,6 +21702,13 @@
       "city": "千葉市中央区",
       "opening_date": "2026-12-18",
       "category": "オムライス・洋食専門店"
+    },
+    {
+      "name": "まいばすけっと Ｂｒｉｌｌｉａ　Ｔｏｗｅｒ　千葉店",
+      "prefecture": "千葉県",
+      "city": "千葉市中央区",
+      "opening_date": "2026-12-18",
+      "category": "スーパーマーケット"
     },
     {
       "name": "JINS 京阪百貨店守口店",
@@ -21746,6 +21781,13 @@
       "category": "買取専門店"
     },
     {
+      "name": "まいばすけっと 渋谷東１丁目店",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "opening_date": "2026-12-18",
+      "category": "スーパーマーケット"
+    },
+    {
       "name": "Alpen TOKYO 新宿三丁目店",
       "prefecture": "東京都",
       "city": "新宿区",
@@ -21781,11 +21823,25 @@
       "category": "ファッション"
     },
     {
+      "name": "まいばすけっと 八王子八幡町店",
+      "prefecture": "東京都",
+      "city": "八王子市",
+      "opening_date": "2026-12-18",
+      "category": "スーパーマーケット"
+    },
+    {
       "name": "セカンドストリート 武蔵小山PALM3店",
       "prefecture": "東京都",
       "city": "品川区",
       "opening_date": "2026-12-18",
       "category": "リユースショップ"
+    },
+    {
+      "name": "まいばすけっと 西巣鴨駅北店",
+      "prefecture": "東京都",
+      "city": "北区",
+      "opening_date": "2026-12-18",
+      "category": "スーパーマーケット"
     },
     {
       "name": "gashacoco アソビバ！徳島田宮",
