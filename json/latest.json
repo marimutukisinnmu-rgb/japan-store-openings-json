@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-14T02:10:23+09:00",
+  "updatetime": "2026-12-14T09:10:35+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -21002,6 +21002,13 @@
       "city": "大阪市北区",
       "opening_date": "2026-12-15",
       "category": "餃子専門店・中華料理"
+    },
+    {
+      "name": "菜遊記 麻辣湯",
+      "prefecture": "石川県",
+      "city": "白山市",
+      "opening_date": "2026-12-15",
+      "category": "麻辣湯専門店"
     },
     {
       "name": "chocoZAP 行橋行事店",
