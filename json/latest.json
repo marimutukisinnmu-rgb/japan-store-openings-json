@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-15T02:17:57+09:00",
+  "updatetime": "2026-12-15T03:19:03+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -21898,6 +21898,13 @@
       "city": "紀の川市",
       "opening_date": "2026-12-18",
       "category": "ファストフード"
+    },
+    {
+      "name": "LAGUNA GARDEN exercise & relaxation",
+      "prefecture": "沖縄県",
+      "city": "宜野湾市",
+      "opening_date": "2026-12-18",
+      "category": "ホテル内フィットネス・レジャー施設"
     },
     {
       "name": "アニメ「ぼっち・ざ・ろっく！」ポップアップショップ～Winter 2026/2027～（ジーストア名古屋）",
