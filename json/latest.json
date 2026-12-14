@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-15T07:14:52+09:00",
+  "updatetime": "2026-12-15T08:15:41+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -21072,6 +21072,13 @@
       "city": "明石市",
       "opening_date": "2026-12-15",
       "category": "パーソナルジム"
+    },
+    {
+      "name": "URBAN CLASSIC PILATES 洛西",
+      "prefecture": "京都府",
+      "city": "京都市西京区",
+      "opening_date": "2026-12-15",
+      "category": "ピラティススタジオ"
     },
     {
       "name": "ステーキのあさくま 蒲郡店",
