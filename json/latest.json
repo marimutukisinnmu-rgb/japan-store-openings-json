@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-02",
   "scope": "Japan",
-  "updatetime": "2026-12-14T11:17:14+09:00",
+  "updatetime": "2026-12-14T12:19:37+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -20561,6 +20561,13 @@
       "city": "五島市",
       "opening_date": "2026-12-14",
       "category": "コンビニ"
+    },
+    {
+      "name": "新時代 長崎思案橋店",
+      "prefecture": "長崎県",
+      "city": "長崎市",
+      "opening_date": "2026-12-14",
+      "category": "居酒屋（リニューアルオープン）"
     },
     {
       "name": "UDON STAND TOKYO",
