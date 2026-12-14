@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-14T21:10:21+09:00",
+  "updatetime": "2026-12-14T22:17:26+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -20668,6 +20668,13 @@
       "category": "韓国フライドチキン専門店"
     },
     {
+      "name": "BOTANICAL PILATES(ボタニカルピラティス)登戸店",
+      "prefecture": "神奈川県",
+      "city": "川崎市多摩区",
+      "opening_date": "2026-12-15",
+      "category": "パーソナルマシンピラティススタジオ"
+    },
+    {
       "name": "chocoZAP あずきもち店",
       "prefecture": "静岡県",
       "city": "浜松市中央区",
@@ -20869,6 +20876,13 @@
       "city": "仙台市青葉区",
       "opening_date": "2026-12-15",
       "category": "スープ専門店"
+    },
+    {
+      "name": "つけめんTETSU 新小岩店",
+      "prefecture": "東京都",
+      "city": "葛飾区",
+      "opening_date": "2026-12-15",
+      "category": "つけめん専門店"
     },
     {
       "name": "となりのてつ（エスパル仙台）",
@@ -21079,6 +21093,13 @@
       "city": "名古屋市中区",
       "opening_date": "2026-12-16",
       "category": "フィットネスジム"
+    },
+    {
+      "name": "Fluffy Wagon 表参道店",
+      "prefecture": "東京都",
+      "city": "港区",
+      "opening_date": "2026-12-16",
+      "category": "ぬいぐるみ・フラワー雑貨専門店"
     },
     {
       "name": "Hetki.（ヘトキ）",
@@ -21387,6 +21408,13 @@
       "city": "横浜市中区",
       "opening_date": "2026-12-17",
       "category": "洋食レストラン"
+    },
+    {
+      "name": "居酒屋それゆけ！鶏ヤロー！京都木屋町店",
+      "prefecture": "京都府",
+      "city": "京都市中京区",
+      "opening_date": "2026-12-17",
+      "category": "居酒屋"
     },
     {
       "name": "劇安ワンダーランド ココトク！まえばし赤城モール店",
@@ -22906,6 +22934,13 @@
       "city": "長岡京市",
       "opening_date": "2027-01-22",
       "category": "ホテル"
+    },
+    {
+      "name": "ZEAL BOXING FITNESS 天文館店",
+      "prefecture": "鹿児島県",
+      "city": "鹿児島市",
+      "opening_date": "2027-01-23",
+      "category": "ボクシングフィットネススタジオ"
     },
     {
       "name": "アニメ「ぼっち・ざ・ろっく！」ポップアップショップ～Winter 2026/2027～（ジーストア仙台）",
