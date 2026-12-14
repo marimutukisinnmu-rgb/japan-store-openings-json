@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-15T06:10:32+09:00",
+  "updatetime": "2026-12-15T07:14:52+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -22178,6 +22178,13 @@
       "city": "占冠村",
       "opening_date": "2026-12-20",
       "category": "期間限定観光施設（冬季営業）"
+    },
+    {
+      "name": "PATEK PHILIPPE BOUTIQUE TOKYO BY NISSHINDO",
+      "prefecture": "東京都",
+      "city": "中央区",
+      "opening_date": "2026-12-20",
+      "category": "高級時計ブティック"
     },
     {
       "name": "ガスト ミュープラット神宮前店",
