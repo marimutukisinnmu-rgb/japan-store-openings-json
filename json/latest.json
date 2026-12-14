@@ -1,7 +1,7 @@
 {
-  "period": "2026-09-04/2027-03-02",
+  "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-14T17:17:18+09:00",
+  "updatetime": "2026-12-14T19:14:09+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -20577,6 +20577,13 @@
       "category": "居酒屋（リニューアルオープン）"
     },
     {
+      "name": "ミートロア 田無北原店",
+      "prefecture": "東京都",
+      "city": "西東京市",
+      "opening_date": "2026-12-14",
+      "category": "焼肉・サラダダイニング"
+    },
+    {
       "name": "UDON STAND TOKYO",
       "prefecture": "東京都",
       "city": "大田区",
@@ -23116,6 +23123,90 @@
       "city": "板橋区",
       "opening_date": "2027-03-02",
       "category": "総合ディスカウントストア（業態転換・店名／開店予定日仮）"
+    },
+    {
+      "name": "OWNDAYS マチノマ平野店",
+      "prefecture": "大阪府",
+      "city": "大阪市平野区",
+      "opening_date": "2027-03-06",
+      "category": "眼鏡・アイウェア"
+    },
+    {
+      "name": "QB HOUSE マチノマ平野店",
+      "prefecture": "大阪府",
+      "city": "大阪市平野区",
+      "opening_date": "2027-03-06",
+      "category": "ヘアカット専門店"
+    },
+    {
+      "name": "おたからや マチノマ平野店",
+      "prefecture": "大阪府",
+      "city": "大阪市平野区",
+      "opening_date": "2027-03-06",
+      "category": "買取専門店"
+    },
+    {
+      "name": "クリーニングルビー マチノマ平野店",
+      "prefecture": "大阪府",
+      "city": "大阪市平野区",
+      "opening_date": "2027-03-06",
+      "category": "クリーニング"
+    },
+    {
+      "name": "ケンタッキーフライドチキン マチノマ平野店",
+      "prefecture": "大阪府",
+      "city": "大阪市平野区",
+      "opening_date": "2027-03-06",
+      "category": "ファストフード"
+    },
+    {
+      "name": "バーガーキング マチノマ平野店",
+      "prefecture": "大阪府",
+      "city": "大阪市平野区",
+      "opening_date": "2027-03-06",
+      "category": "ハンバーガー"
+    },
+    {
+      "name": "マツモトキヨシ マチノマ平野店",
+      "prefecture": "大阪府",
+      "city": "大阪市平野区",
+      "opening_date": "2027-03-06",
+      "category": "ドラッグストア"
+    },
+    {
+      "name": "ミスタードーナツ マチノマ平野ショップ",
+      "prefecture": "大阪府",
+      "city": "大阪市平野区",
+      "opening_date": "2027-03-06",
+      "category": "ドーナツ・飲食店"
+    },
+    {
+      "name": "ライフ マチノマ平野店",
+      "prefecture": "大阪府",
+      "city": "大阪市平野区",
+      "opening_date": "2027-03-06",
+      "category": "スーパーマーケット"
+    },
+    {
+      "name": "保険クリニック マチノマ平野店",
+      "prefecture": "大阪府",
+      "city": "大阪市平野区",
+      "opening_date": "2027-03-06",
+      "category": "保険相談・保険ショップ"
+    },
+    {
+      "name": "餃子の王将 マチノマ平野店",
+      "prefecture": "大阪府",
+      "city": "大阪市平野区",
+      "opening_date": "2027-03-06",
+      "category": "中華料理"
+    },
+    {
+      "name": "ヤマダデンキ マチノマ平野店",
+      "prefecture": "大阪府",
+      "city": "大阪市平野区",
+      "opening_date": "2027-03-19",
+      "category": "家電量販店"
     }
   ]
 }
