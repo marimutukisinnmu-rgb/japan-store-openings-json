@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-15T13:18:03+09:00",
+  "updatetime": "2026-12-15T14:13:52+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -20752,6 +20752,13 @@
       "category": "フィットネスジム"
     },
     {
+      "name": "D.TEA（ディー・ドット・ティー）",
+      "prefecture": "東京都",
+      "city": "目黒区",
+      "opening_date": "2026-12-15",
+      "category": "体験型ティーサロン"
+    },
+    {
       "name": "DOOR TO GOLF 大府店",
       "prefecture": "愛知県",
       "city": "大府市",
@@ -21093,13 +21100,6 @@
       "city": "大阪市北区",
       "opening_date": "2026-12-15",
       "category": "餃子専門店・中華料理"
-    },
-    {
-      "name": "D.TEA（ディー・ドット・ティー）",
-      "prefecture": "東京都",
-      "city": "目黒区",
-      "opening_date": "2026-12-15",
-      "category": "体験型ティーサロン"
     },
     {
       "name": "chocoZAP 行橋行事店",
@@ -21851,6 +21851,13 @@
       "category": "家具・インテリア"
     },
     {
+      "name": "ハートブレッドアンティーク 千葉中央店",
+      "prefecture": "千葉県",
+      "city": "千葉市中央区",
+      "opening_date": "2026-12-18",
+      "category": "ベーカリー・パティスリー"
+    },
+    {
       "name": "ビアードパパ（木の葉モール橋本）",
       "prefecture": "福岡県",
       "city": "福岡市西区",
@@ -22572,18 +22579,18 @@
       "category": "期間限定アニメ公式グッズ・ポップアップ（2026-12-23〜2027-01-05）"
     },
     {
-      "name": "麺屋武蔵 獨行（どっこう）",
-      "prefecture": "埼玉県",
-      "city": "さいたま市浦和区",
-      "opening_date": "2026-12-23",
-      "category": "ラーメン専門店"
-    },
-    {
       "name": "京都北白川 ラーメン魁力屋 ファボーレ富山店",
       "prefecture": "富山県",
       "city": "富山市",
       "opening_date": "2026-12-23",
       "category": "ラーメン店"
+    },
+    {
+      "name": "麺屋武蔵 獨行（どっこう）",
+      "prefecture": "埼玉県",
+      "city": "さいたま市浦和区",
+      "opening_date": "2026-12-23",
+      "category": "ラーメン専門店"
     },
     {
       "name": "AMERICAN RAG CIE（Nakame Village）",
