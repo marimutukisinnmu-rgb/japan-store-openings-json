@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-16T02:12:00+09:00",
+  "updatetime": "2026-12-16T06:15:43+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -21305,11 +21305,25 @@
       "category": "コンビニ"
     },
     {
+      "name": "割烹 吾汝",
+      "prefecture": "京都府",
+      "city": "京都市東山区",
+      "opening_date": "2026-12-16",
+      "category": "モダン割烹"
+    },
+    {
       "name": "京つけもの 西利（大丸福岡天神店）",
       "prefecture": "福岡県",
       "city": "福岡市中央区",
       "opening_date": "2026-12-16",
       "category": "京漬物"
+    },
+    {
+      "name": "吾座",
+      "prefecture": "京都府",
+      "city": "京都市東山区",
+      "opening_date": "2026-12-16",
+      "category": "和酒バー"
     },
     {
       "name": "厚切りとんかつ よし平 イオンモール富谷店",
@@ -21359,6 +21373,13 @@
       "city": "大阪市",
       "opening_date": "2026-12-16",
       "category": "中華料理・炒飯・餃子"
+    },
+    {
+      "name": "鮨 酒 肴 杉玉 京成船橋",
+      "prefecture": "千葉県",
+      "city": "船橋市",
+      "opening_date": "2026-12-16",
+      "category": "寿司居酒屋"
     },
     {
       "name": "Can★Do 坂田店",
