@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-15T20:19:03+09:00",
+  "updatetime": "2026-12-15T21:13:38+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -22369,6 +22369,13 @@
       "category": "韓国料理店（日本初出店）"
     },
     {
+      "name": "石松餃子 名駅シンフォニー豊田ビル店",
+      "prefecture": "愛知県",
+      "city": "名古屋市中村区",
+      "opening_date": "2026-12-21",
+      "category": "浜松餃子・中華料理"
+    },
+    {
       "name": "chocoZAP 江田島大柿店",
       "prefecture": "広島県",
       "city": "江田島市",
@@ -22472,6 +22479,13 @@
       "city": "加須市",
       "opening_date": "2026-12-22",
       "category": "牛めし・定食（松のや併設）"
+    },
+    {
+      "name": "DOOR TO GOLF 堺楠町店",
+      "prefecture": "大阪府",
+      "city": "堺市堺区",
+      "opening_date": "2026-12-22",
+      "category": "インドアゴルフ施設"
     },
     {
       "name": "Anker Store 東京ミッドタウン",
@@ -23116,6 +23130,13 @@
       "city": "大津市",
       "opening_date": "2027-01-08",
       "category": "期間限定キャラクターコラボイベント（2027-01-08〜2027-04-04）"
+    },
+    {
+      "name": "鳥貴族 イオンタウン須賀川店",
+      "prefecture": "福島県",
+      "city": "須賀川市",
+      "opening_date": "2027-01-08",
+      "category": "焼鳥・惣菜販売"
     },
     {
       "name": "BEYBLADE X POP UP SHOP mini in アニメイト（アニメイト高崎）",
