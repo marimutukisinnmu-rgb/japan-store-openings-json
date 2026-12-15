@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-15T15:12:12+09:00",
+  "updatetime": "2026-12-15T16:17:35+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -21583,6 +21583,13 @@
       "city": "豊橋市",
       "opening_date": "2026-12-17",
       "category": "和食レストラン"
+    },
+    {
+      "name": "いい部屋ネット帯広店",
+      "prefecture": "北海道",
+      "city": "帯広市",
+      "opening_date": "2026-12-17",
+      "category": "不動産・賃貸仲介店舗"
     },
     {
       "name": "Alpen TOKYO 新宿三丁目店",
