@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-15T21:13:38+09:00",
+  "updatetime": "2026-12-15T22:16:44+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -20850,6 +20850,13 @@
       "category": "うどん・和食"
     },
     {
+      "name": "エニタイムフィットネス新座野火止店",
+      "prefecture": "埼玉県",
+      "city": "新座市",
+      "opening_date": "2026-12-15",
+      "category": "フィットネスジム（リニューアルオープン）"
+    },
+    {
       "name": "おうちカンパニー姫路中地店",
       "prefecture": "兵庫県",
       "city": "姫路市",
@@ -22348,6 +22355,13 @@
       "category": "牛かつ専門店"
     },
     {
+      "name": "石松餃子 名駅シンフォニー豊田ビル店",
+      "prefecture": "愛知県",
+      "city": "名古屋市中村区",
+      "opening_date": "2026-12-21",
+      "category": "浜松餃子・中華料理"
+    },
+    {
       "name": "定食屋 道産「ひものと米」",
       "prefecture": "北海道",
       "city": "札幌市中央区",
@@ -22369,18 +22383,18 @@
       "category": "韓国料理店（日本初出店）"
     },
     {
-      "name": "石松餃子 名駅シンフォニー豊田ビル店",
-      "prefecture": "愛知県",
-      "city": "名古屋市中村区",
-      "opening_date": "2026-12-21",
-      "category": "浜松餃子・中華料理"
-    },
-    {
       "name": "chocoZAP 江田島大柿店",
       "prefecture": "広島県",
       "city": "江田島市",
       "opening_date": "2026-12-22",
       "category": "フィットネスジム"
+    },
+    {
+      "name": "DOOR TO GOLF 堺楠町店",
+      "prefecture": "大阪府",
+      "city": "堺市堺区",
+      "opening_date": "2026-12-22",
+      "category": "インドアゴルフ施設"
     },
     {
       "name": "JOYFULL EXPRESS ゆめタウン飯塚店",
@@ -22439,6 +22453,13 @@
       "category": "ベーカリー・レストラン"
     },
     {
+      "name": "ペッパーランチ 富山ファボーレ店",
+      "prefecture": "富山県",
+      "city": "富山市",
+      "opening_date": "2026-12-22",
+      "category": "ステーキ・ファストフード"
+    },
+    {
       "name": "マクドナルド 寝屋川音羽店",
       "prefecture": "大阪府",
       "city": "寝屋川市",
@@ -22479,13 +22500,6 @@
       "city": "加須市",
       "opening_date": "2026-12-22",
       "category": "牛めし・定食（松のや併設）"
-    },
-    {
-      "name": "DOOR TO GOLF 堺楠町店",
-      "prefecture": "大阪府",
-      "city": "堺市堺区",
-      "opening_date": "2026-12-22",
-      "category": "インドアゴルフ施設"
     },
     {
       "name": "Anker Store 東京ミッドタウン",
@@ -22717,6 +22731,13 @@
       "city": "豊見城市",
       "opening_date": "2026-12-24",
       "category": "ファミリーレストラン"
+    },
+    {
+      "name": "コンポーズコーヒー新宿本店",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "opening_date": "2026-12-24",
+      "category": "カフェ"
     },
     {
       "name": "ブランド買取販売 LIFE一番町店",
@@ -23200,6 +23221,13 @@
       "city": "大阪市中央区",
       "opening_date": "2027-01-14",
       "category": "期間限定キャラクターグッズ・ポップアップ（2027-01-14〜2027-01-27）"
+    },
+    {
+      "name": "HOTEL AZ 島根安来店",
+      "prefecture": "島根県",
+      "city": "安来市",
+      "opening_date": "2027-01-15",
+      "category": "ビジネスホテル"
     },
     {
       "name": "TVアニメ『HUNTER×HUNTER』POP UP STORE（なんばマルイ）",
