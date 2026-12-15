@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-15T12:17:26+09:00",
+  "updatetime": "2026-12-15T13:18:03+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -21095,6 +21095,13 @@
       "category": "餃子専門店・中華料理"
     },
     {
+      "name": "D.TEA（ディー・ドット・ティー）",
+      "prefecture": "東京都",
+      "city": "目黒区",
+      "opening_date": "2026-12-15",
+      "category": "体験型ティーサロン"
+    },
+    {
       "name": "chocoZAP 行橋行事店",
       "prefecture": "福岡県",
       "city": "行橋市",
@@ -22570,6 +22577,13 @@
       "city": "さいたま市浦和区",
       "opening_date": "2026-12-23",
       "category": "ラーメン専門店"
+    },
+    {
+      "name": "京都北白川 ラーメン魁力屋 ファボーレ富山店",
+      "prefecture": "富山県",
+      "city": "富山市",
+      "opening_date": "2026-12-23",
+      "category": "ラーメン店"
     },
     {
       "name": "AMERICAN RAG CIE（Nakame Village）",
