@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-16T16:17:54+09:00",
+  "updatetime": "2026-12-16T17:14:28+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -21389,6 +21389,20 @@
       "category": "寿司居酒屋"
     },
     {
+      "name": "クスリのアオキ佐川店",
+      "prefecture": "高知県",
+      "city": "高岡郡佐川町",
+      "opening_date": "2026-12-16",
+      "category": "ドラッグストア"
+    },
+    {
+      "name": "DUO BURGER 秋葉原店",
+      "prefecture": "東京都",
+      "city": "台東区",
+      "opening_date": "2026-12-16",
+      "category": "ハンバーガー"
+    },
+    {
       "name": "Can★Do 坂田店",
       "prefecture": "沖縄県",
       "city": "西原町",
@@ -22115,6 +22129,13 @@
       "city": "大田区",
       "opening_date": "2026-12-18",
       "category": "ラーメン店（業態転換・リニューアル）"
+    },
+    {
+      "name": "nishikawa shop 小田急新宿店",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "opening_date": "2026-12-18",
+      "category": "寝具・睡眠相談専門店"
     },
     {
       "name": "BEYBLADE X POP UP SHOP mini in アニメイト（アニメイト岐阜）",
