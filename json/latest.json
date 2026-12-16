@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-16T14:12:44+09:00",
+  "updatetime": "2026-12-16T16:17:54+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -21788,6 +21788,13 @@
       "category": "スポーツ＆アウトドア"
     },
     {
+      "name": "うなぎ屋 落合楼",
+      "prefecture": "静岡県",
+      "city": "伊豆市",
+      "opening_date": "2026-12-18",
+      "category": "うなぎ専門店"
+    },
+    {
       "name": "おたからや 森下駅前店",
       "prefecture": "東京都",
       "city": "江東区",
@@ -21865,6 +21872,13 @@
       "category": "文具・キャラクター雑貨専門店"
     },
     {
+      "name": "しまじろうストア ジュンク堂書店 難波店",
+      "prefecture": "大阪府",
+      "city": "大阪市浪速区",
+      "opening_date": "2026-12-18",
+      "category": "キャラクター公式ストア"
+    },
+    {
       "name": "しゃぶ葉 イオン松江店",
       "prefecture": "島根県",
       "city": "松江市",
@@ -21891,6 +21905,13 @@
       "city": "品川区",
       "opening_date": "2026-12-18",
       "category": "リユースショップ"
+    },
+    {
+      "name": "ソラリア西鉄ホテル大阪本町",
+      "prefecture": "大阪府",
+      "city": "大阪市中央区",
+      "opening_date": "2026-12-18",
+      "category": "ホテル"
     },
     {
       "name": "だし尾粂 横浜店",
@@ -22047,6 +22068,13 @@
       "category": "映画館（リニューアル）"
     },
     {
+      "name": "丸亀製麺ニッケパークタウン加古川",
+      "prefecture": "兵庫県",
+      "city": "加古川市",
+      "opening_date": "2026-12-18",
+      "category": "うどん・飲食店"
+    },
+    {
       "name": "元祖油堂 淵野辺店",
       "prefecture": "神奈川県",
       "city": "相模原市中央区",
@@ -22087,27 +22115,6 @@
       "city": "大田区",
       "opening_date": "2026-12-18",
       "category": "ラーメン店（業態転換・リニューアル）"
-    },
-    {
-      "name": "しまじろうストア ジュンク堂書店 難波店",
-      "prefecture": "大阪府",
-      "city": "大阪市浪速区",
-      "opening_date": "2026-12-18",
-      "category": "キャラクター公式ストア"
-    },
-    {
-      "name": "ソラリア西鉄ホテル大阪本町",
-      "prefecture": "大阪府",
-      "city": "大阪市中央区",
-      "opening_date": "2026-12-18",
-      "category": "ホテル"
-    },
-    {
-      "name": "うなぎ屋 落合楼",
-      "prefecture": "静岡県",
-      "city": "伊豆市",
-      "opening_date": "2026-12-18",
-      "category": "うなぎ専門店"
     },
     {
       "name": "BEYBLADE X POP UP SHOP mini in アニメイト（アニメイト岐阜）",
