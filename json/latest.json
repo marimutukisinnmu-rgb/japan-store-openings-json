@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-16T23:10:49+09:00",
+  "updatetime": "2026-12-17T00:16:18+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -22887,6 +22887,13 @@
       "category": "フィットネスジム"
     },
     {
+      "name": "Ｆレンタカー 八尾店",
+      "prefecture": "大阪府",
+      "city": "大阪市平野区",
+      "opening_date": "2026-12-24",
+      "category": "レンタカー"
+    },
+    {
       "name": "Anker Store Select ららぽーと和泉",
       "prefecture": "大阪府",
       "city": "和泉市",
@@ -23256,6 +23263,13 @@
       "city": "豊島区",
       "opening_date": "2027-01-06",
       "category": "期間限定コラボカフェ（2027-01-06〜2027-03-07）"
+    },
+    {
+      "name": "KATOJI NAGOYA",
+      "prefecture": "愛知県",
+      "city": "名古屋市中区",
+      "opening_date": "2027-01-07",
+      "category": "ベビー用品専門店"
     },
     {
       "name": "リラックマ × おふろcafé「おふろあがりのごゆるりタイム 2027」（おふろcafé りんねの湯）",
