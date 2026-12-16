@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-16T13:16:46+09:00",
+  "updatetime": "2026-12-16T14:12:44+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -22087,6 +22087,27 @@
       "city": "大田区",
       "opening_date": "2026-12-18",
       "category": "ラーメン店（業態転換・リニューアル）"
+    },
+    {
+      "name": "しまじろうストア ジュンク堂書店 難波店",
+      "prefecture": "大阪府",
+      "city": "大阪市浪速区",
+      "opening_date": "2026-12-18",
+      "category": "キャラクター公式ストア"
+    },
+    {
+      "name": "ソラリア西鉄ホテル大阪本町",
+      "prefecture": "大阪府",
+      "city": "大阪市中央区",
+      "opening_date": "2026-12-18",
+      "category": "ホテル"
+    },
+    {
+      "name": "うなぎ屋 落合楼",
+      "prefecture": "静岡県",
+      "city": "伊豆市",
+      "opening_date": "2026-12-18",
+      "category": "うなぎ専門店"
     },
     {
       "name": "BEYBLADE X POP UP SHOP mini in アニメイト（アニメイト岐阜）",
