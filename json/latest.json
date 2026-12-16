@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-17T00:16:18+09:00",
+  "updatetime": "2026-12-17T02:10:46+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -20647,6 +20647,13 @@
       "category": "天ぷら専門店・テイクアウト"
     },
     {
+      "name": "しゃぶ菜 イオンモール岡崎",
+      "prefecture": "愛知県",
+      "city": "岡崎市",
+      "opening_date": "2026-12-15",
+      "category": "しゃぶしゃぶ・すき焼き"
+    },
+    {
       "name": "DOOR TO GOLF 大府店",
       "prefecture": "愛知県",
       "city": "大府市",
@@ -20701,6 +20708,13 @@
       "city": "宮崎市",
       "opening_date": "2026-12-15",
       "category": "ホテル（トレーラー型宿泊施設）"
+    },
+    {
+      "name": "Pizzeria TANTO TANTO エスパル仙台",
+      "prefecture": "宮城県",
+      "city": "仙台市青葉区",
+      "opening_date": "2026-12-15",
+      "category": "ピッツェリア・イタリアン"
     },
     {
       "name": "TANTO TANTO（タントタント）",
