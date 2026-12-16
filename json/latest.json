@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-17T02:10:46+09:00",
+  "updatetime": "2026-12-17T05:17:09+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -22013,6 +22013,13 @@
     },
     {
       "name": "ガシャポンバンダイオフィシャルショップ eQ PLAY BASE長崎浜町店",
+      "prefecture": "長崎県",
+      "city": "長崎市",
+      "opening_date": "2026-12-18",
+      "category": "カプセルトイ専門店"
+    },
+    {
+      "name": "ガシャポンバンダイオフィシャルショップeQ PLAY BASE長崎浜町店",
       "prefecture": "長崎県",
       "city": "長崎市",
       "opening_date": "2026-12-18",
