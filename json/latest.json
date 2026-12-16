@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-16T19:14:50+09:00",
+  "updatetime": "2026-12-16T20:11:56+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -21977,6 +21977,13 @@
       "category": "フィットネスジム"
     },
     {
+      "name": "福恩麻辣湯 トキハ わさだタウン店",
+      "prefecture": "大分県",
+      "city": "大分市",
+      "opening_date": "2026-12-18",
+      "category": "麻辣湯専門店"
+    },
+    {
       "name": "GiGOクレーンゲームオアシス長崎スタジアムシティ",
       "prefecture": "長崎県",
       "city": "長崎市",
@@ -22059,6 +22066,13 @@
       "city": "新宿区",
       "opening_date": "2026-12-18",
       "category": "寝具・睡眠相談専門店"
+    },
+    {
+      "name": "小田急百貨店新宿店 nishikawa shop",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "opening_date": "2026-12-18",
+      "category": "寝具・睡眠関連用品"
     },
     {
       "name": "ガシャポンバンダイオフィシャルショップ TSUTAYA西荻窪店",
@@ -22927,6 +22941,13 @@
       "city": "下関市",
       "opening_date": "2026-12-25",
       "category": "官民連携型リユース拠点"
+    },
+    {
+      "name": "AUN'S GYM川崎大島店",
+      "prefecture": "神奈川県",
+      "city": "川崎市川崎区",
+      "opening_date": "2026-12-25",
+      "category": "24時間フィットネスジム"
     },
     {
       "name": "バーガーキング MEGAドン・キホーテUNY掛川店",
