@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-16T09:17:31+09:00",
+  "updatetime": "2026-12-16T10:15:45+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -21352,6 +21352,13 @@
       "city": "新宿区",
       "opening_date": "2026-12-16",
       "category": "お好み焼き"
+    },
+    {
+      "name": "地爪ケアクリニックサロン奥州店",
+      "prefecture": "岩手県",
+      "city": "奥州市",
+      "opening_date": "2026-12-16",
+      "category": "地爪ケア専門サロン"
     },
     {
       "name": "鳥貴族 北浦和店",
