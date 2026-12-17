@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-17T17:18:32+09:00",
+  "updatetime": "2026-12-17T18:13:54+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -21515,6 +21515,13 @@
       "category": "ホテル"
     },
     {
+      "name": "MAX WASH 東京潮見駅前店",
+      "prefecture": "東京都",
+      "city": "江東区",
+      "opening_date": "2026-12-17",
+      "category": "コインランドリー"
+    },
+    {
       "name": "O2BOX京橋店",
       "prefecture": "東京都",
       "city": "中央区",
@@ -21641,6 +21648,13 @@
       "category": "コンビニ"
     },
     {
+      "name": "ワッツウィズ 宮若金丸ツルハドラッグ店",
+      "prefecture": "福岡県",
+      "city": "宮若市",
+      "opening_date": "2026-12-17",
+      "category": "100円ショップ"
+    },
+    {
       "name": "横濱洋食 鷗亭",
       "prefecture": "神奈川県",
       "city": "横浜市中区",
@@ -21758,13 +21772,6 @@
       "city": "豊橋市",
       "opening_date": "2026-12-17",
       "category": "和食レストラン"
-    },
-    {
-      "name": "MAX WASH 東京潮見駅前店",
-      "prefecture": "東京都",
-      "city": "江東区",
-      "opening_date": "2026-12-17",
-      "category": "コインランドリー"
     },
     {
       "name": "Alpen TOKYO 新宿三丁目店",
@@ -22313,6 +22320,13 @@
       "category": "期間限定公式ポップアップ（2026-12-19〜2026-12-27）"
     },
     {
+      "name": "BRAND OFF OMOTESANDO LUXE VINTAGE",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "opening_date": "2026-12-19",
+      "category": "ブランドリユース・小売"
+    },
+    {
       "name": "flour+water 吉祥寺店",
       "prefecture": "東京都",
       "city": "武蔵野市",
@@ -22500,13 +22514,6 @@
       "city": "武蔵野市",
       "opening_date": "2026-12-19",
       "category": "和ベーグル専門店"
-    },
-    {
-      "name": "BRAND OFF OMOTESANDO LUXE VINTAGE",
-      "prefecture": "東京都",
-      "city": "渋谷区",
-      "opening_date": "2026-12-19",
-      "category": "ブランドリユース・小売"
     },
     {
       "name": "CARINITO OKINAWA | KOZA",
@@ -23048,6 +23055,13 @@
       "category": "カフェ"
     },
     {
+      "name": "スシロー 新さっぽろデュオ店",
+      "prefecture": "北海道",
+      "city": "札幌市厚別区",
+      "opening_date": "2026-12-24",
+      "category": "回転寿司・飲食店"
+    },
+    {
       "name": "ブランド買取販売 LIFE一番町店",
       "prefecture": "宮城県",
       "city": "仙台市青葉区",
@@ -23067,13 +23081,6 @@
       "city": "目黒区",
       "opening_date": "2026-12-24",
       "category": "日本茶専門店"
-    },
-    {
-      "name": "スシロー 新さっぽろデュオ店",
-      "prefecture": "北海道",
-      "city": "札幌市厚別区",
-      "opening_date": "2026-12-24",
-      "category": "回転寿司・飲食店"
     },
     {
       "name": "「RAB展～はたちのオタクたち～」POP UP SHOP（神戸マルイ）",
