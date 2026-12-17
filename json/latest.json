@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-18T01:18:11+09:00",
+  "updatetime": "2026-12-18T02:12:03+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -22341,6 +22341,13 @@
       "category": "保険相談・保険ショップ"
     },
     {
+      "name": "保険見直し本舗 イオンモール下妻店",
+      "prefecture": "茨城県",
+      "city": "下妻市",
+      "opening_date": "2026-12-18",
+      "category": "保険相談・保険ショップ"
+    },
+    {
       "name": "保険見直し本舗 神戸キャンパススクエア店",
       "prefecture": "兵庫県",
       "city": "神戸市西区",
@@ -23172,6 +23179,34 @@
       "city": "練馬区",
       "opening_date": "2026-12-24",
       "category": "ファストフード"
+    },
+    {
+      "name": "西松屋 コープ高砂店",
+      "prefecture": "兵庫県",
+      "city": "高砂市",
+      "opening_date": "2026-12-24",
+      "category": "ベビー・子ども用品"
+    },
+    {
+      "name": "西松屋 伊勢玉城店",
+      "prefecture": "三重県",
+      "city": "度会郡玉城町",
+      "opening_date": "2026-12-24",
+      "category": "ベビー・子ども用品"
+    },
+    {
+      "name": "西松屋 久慈ショッピングセンター店",
+      "prefecture": "岩手県",
+      "city": "久慈市",
+      "opening_date": "2026-12-24",
+      "category": "ベビー・子ども用品"
+    },
+    {
+      "name": "西松屋 天理田井庄町店",
+      "prefecture": "奈良県",
+      "city": "天理市",
+      "opening_date": "2026-12-24",
+      "category": "ベビー・子ども用品"
     },
     {
       "name": "煎茶堂東京（Nakame Village）",
