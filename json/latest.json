@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-17T13:12:07+09:00",
+  "updatetime": "2026-12-17T14:12:12+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -20913,6 +20913,13 @@
       "category": "カレー専門店"
     },
     {
+      "name": "ジモティースポット京都伏見店",
+      "prefecture": "京都府",
+      "city": "京都市伏見区",
+      "opening_date": "2026-12-15",
+      "category": "リユース拠点"
+    },
+    {
       "name": "しゃぶ菜 イオンモール岡崎",
       "prefecture": "愛知県",
       "city": "岡崎市",
@@ -22661,6 +22668,13 @@
       "city": "長岡市",
       "opening_date": "2026-12-22",
       "category": "ティーカフェ"
+    },
+    {
+      "name": "サ電（SADEN）",
+      "prefecture": "山梨県",
+      "city": "富士吉田市",
+      "opening_date": "2026-12-22",
+      "category": "サウナ施設"
     },
     {
       "name": "すき家 288号郡山八山田店",
