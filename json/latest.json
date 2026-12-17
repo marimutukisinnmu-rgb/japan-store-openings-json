@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-18T03:11:21+09:00",
+  "updatetime": "2026-12-18T04:14:22+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -21179,6 +21179,13 @@
       "category": "ぬいぐるみ・フラワー雑貨専門店"
     },
     {
+      "name": "HATOKAI BAGEL（東京ドームシティ ラクーア）",
+      "prefecture": "東京都",
+      "city": "文京区",
+      "opening_date": "2026-12-16",
+      "category": "ベーグル専門店"
+    },
+    {
       "name": "Hetki.（ヘトキ）",
       "prefecture": "愛知県",
       "city": "名古屋市昭和区",
@@ -22754,6 +22761,13 @@
       "category": "韓国料理店（日本初出店）"
     },
     {
+      "name": "Blue Entrance Kitchen",
+      "prefecture": "東京都",
+      "city": "文京区",
+      "opening_date": "2026-12-22",
+      "category": "タコス専門店"
+    },
+    {
       "name": "chocoZAP 江田島大柿店",
       "prefecture": "広島県",
       "city": "江田島市",
@@ -23809,6 +23823,13 @@
       "city": "千代田区",
       "opening_date": "2027-01-20",
       "category": "ゲーム公式カフェ（常設）"
+    },
+    {
+      "name": "こめらくのこめべん（東京ドームシティ ラクーア）",
+      "prefecture": "東京都",
+      "city": "文京区",
+      "opening_date": "2027-01-21",
+      "category": "おむすび・弁当"
     },
     {
       "name": "資さんうどん 熱田一番店",
