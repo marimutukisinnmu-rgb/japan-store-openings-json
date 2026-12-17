@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-17T23:18:30+09:00",
+  "updatetime": "2026-12-18T00:18:01+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -21795,6 +21795,13 @@
       "category": "保護犬猫カフェ・福祉複合施設"
     },
     {
+      "name": "ASOBeeeBAR 天満店",
+      "prefecture": "大阪府",
+      "city": "大阪市北区",
+      "opening_date": "2026-12-18",
+      "category": "アミューズメントバー"
+    },
+    {
       "name": "BANDAI CANDY OFFICIAL SHOP イオンモール日吉津店",
       "prefecture": "鳥取県",
       "city": "西伯郡日吉津村",
@@ -21968,6 +21975,13 @@
       "city": "千葉市中央区",
       "opening_date": "2026-12-18",
       "category": "オムライス・洋食専門店"
+    },
+    {
+      "name": "ガシャポンのデパート アミパラ下関駅南店",
+      "prefecture": "山口県",
+      "city": "下関市",
+      "opening_date": "2026-12-18",
+      "category": "カプセルトイ専門店"
     },
     {
       "name": "ガシャポンバンダイオフィシャルショップ eQ PLAY BASE長崎浜町店",
@@ -22299,6 +22313,13 @@
       "category": "ラーメン店（業態転換・リニューアル）"
     },
     {
+      "name": "東筑軒 小倉南インター店",
+      "prefecture": "福岡県",
+      "city": "北九州市小倉南区",
+      "opening_date": "2026-12-18",
+      "category": "弁当・うどん・そば・飲食店"
+    },
+    {
       "name": "福恩麻辣湯 トキハ わさだタウン店",
       "prefecture": "大分県",
       "city": "大分市",
@@ -22313,25 +22334,11 @@
       "category": "保険相談・保険ショップ"
     },
     {
-      "name": "ASOBeeeBAR 天満店",
-      "prefecture": "大阪府",
-      "city": "大阪市北区",
-      "opening_date": "2026-12-18",
-      "category": "アミューズメントバー"
-    },
-    {
       "name": "保険見直し本舗 神戸キャンパススクエア店",
       "prefecture": "兵庫県",
       "city": "神戸市西区",
       "opening_date": "2026-12-18",
       "category": "保険相談・保険ショップ"
-    },
-    {
-      "name": "ガシャポンのデパート アミパラ下関駅南店",
-      "prefecture": "山口県",
-      "city": "下関市",
-      "opening_date": "2026-12-18",
-      "category": "カプセルトイ専門店"
     },
     {
       "name": "BEYBLADE X POP UP SHOP mini in アニメイト（アニメイト岐阜）",
@@ -22689,6 +22696,13 @@
       "city": "京都市中京区",
       "opening_date": "2026-12-21",
       "category": "ファストフード"
+    },
+    {
+      "name": "横浜家系ラーメン 一新家 梅田",
+      "prefecture": "大阪府",
+      "city": "大阪市北区",
+      "opening_date": "2026-12-21",
+      "category": "ラーメン店"
     },
     {
       "name": "牛かつもと村 東心斎橋店",
