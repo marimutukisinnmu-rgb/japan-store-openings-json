@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-17T12:10:54+09:00",
+  "updatetime": "2026-12-17T13:12:07+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -21891,6 +21891,13 @@
       "city": "大阪市中央区",
       "opening_date": "2026-12-18",
       "category": "ライフスタイル・シューズ専門店（旗艦店）"
+    },
+    {
+      "name": "SAHANJI イオンモール福岡店",
+      "prefecture": "福岡県",
+      "city": "糟屋郡粕屋町",
+      "opening_date": "2026-12-18",
+      "category": "抹茶ドリンク専門店"
     },
     {
       "name": "The Stellar Holiday Co. POP-UP（心斎橋PARCO）",
