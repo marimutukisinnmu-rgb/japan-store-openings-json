@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-17T16:14:40+09:00",
+  "updatetime": "2026-12-17T17:18:32+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -21760,6 +21760,13 @@
       "category": "和食レストラン"
     },
     {
+      "name": "MAX WASH 東京潮見駅前店",
+      "prefecture": "東京都",
+      "city": "江東区",
+      "opening_date": "2026-12-17",
+      "category": "コインランドリー"
+    },
+    {
       "name": "Alpen TOKYO 新宿三丁目店",
       "prefecture": "東京都",
       "city": "新宿区",
@@ -22495,6 +22502,13 @@
       "category": "和ベーグル専門店"
     },
     {
+      "name": "BRAND OFF OMOTESANDO LUXE VINTAGE",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "opening_date": "2026-12-19",
+      "category": "ブランドリユース・小売"
+    },
+    {
       "name": "CARINITO OKINAWA | KOZA",
       "prefecture": "沖縄県",
       "city": "沖縄市",
@@ -23053,6 +23067,13 @@
       "city": "目黒区",
       "opening_date": "2026-12-24",
       "category": "日本茶専門店"
+    },
+    {
+      "name": "スシロー 新さっぽろデュオ店",
+      "prefecture": "北海道",
+      "city": "札幌市厚別区",
+      "opening_date": "2026-12-24",
+      "category": "回転寿司・飲食店"
     },
     {
       "name": "「RAB展～はたちのオタクたち～」POP UP SHOP（神戸マルイ）",
