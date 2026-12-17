@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-17T19:18:24+09:00",
+  "updatetime": "2026-12-17T20:14:14+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -21676,6 +21676,13 @@
       "category": "居酒屋"
     },
     {
+      "name": "恐竜ワールド",
+      "prefecture": "千葉県",
+      "city": "袖ケ浦市",
+      "opening_date": "2026-12-17",
+      "category": "レジャー施設・アトラクション"
+    },
+    {
       "name": "劇安ワンダーランド ココトク！まえばし赤城モール店",
       "prefecture": "群馬県",
       "city": "前橋市",
@@ -21772,13 +21779,6 @@
       "city": "豊橋市",
       "opening_date": "2026-12-17",
       "category": "和食レストラン"
-    },
-    {
-      "name": "恐竜ワールド",
-      "prefecture": "千葉県",
-      "city": "袖ケ浦市",
-      "opening_date": "2026-12-17",
-      "category": "レジャー施設・アトラクション"
     },
     {
       "name": "Alpen TOKYO 新宿三丁目店",
@@ -22348,6 +22348,13 @@
       "category": "ベーカリービストロ"
     },
     {
+      "name": "HAKUBA RYUJIN Luxury Yakitori＆Italian by BOKUNOSTAND（ボクのスタンド白馬店）",
+      "prefecture": "長野県",
+      "city": "北安曇郡白馬村",
+      "opening_date": "2026-12-19",
+      "category": "焼き鳥・イタリアン・和牛料理"
+    },
+    {
       "name": "KOI Thé サンシャインシティアルパ店",
       "prefecture": "東京都",
       "city": "豊島区",
@@ -22374,6 +22381,13 @@
       "city": "小谷村",
       "opening_date": "2026-12-19",
       "category": "カフェ・アパレルショップ"
+    },
+    {
+      "name": "ROUTE39 MEGAドン・キホーテ豊橋店",
+      "prefecture": "愛知県",
+      "city": "豊橋市",
+      "opening_date": "2026-12-19",
+      "category": "タコライス専門店"
     },
     {
       "name": "SHOGUN BURGER 国際通り店",
@@ -22446,6 +22460,13 @@
       "category": "クレーンゲーム専門店"
     },
     {
+      "name": "クレーン横丁 極 高崎店",
+      "prefecture": "群馬県",
+      "city": "高崎市",
+      "opening_date": "2026-12-19",
+      "category": "アミューズメント施設（クレーンゲーム専門店）"
+    },
+    {
       "name": "ケンタッキーフライドチキン フジグラン広島店",
       "prefecture": "広島県",
       "city": "広島市中区",
@@ -22458,6 +22479,13 @@
       "city": "尼崎市",
       "opening_date": "2026-12-19",
       "category": "ファミリーレストラン（リニューアル）"
+    },
+    {
+      "name": "ストリートチュロス MEGAドン・キホーテ豊橋店",
+      "prefecture": "愛知県",
+      "city": "豊橋市",
+      "opening_date": "2026-12-19",
+      "category": "チュロス専門店"
     },
     {
       "name": "タイトーFステーション ジョイパーク泉ヶ丘店",
@@ -22528,13 +22556,6 @@
       "city": "武蔵野市",
       "opening_date": "2026-12-19",
       "category": "和ベーグル専門店"
-    },
-    {
-      "name": "クレーン横丁 極 高崎店",
-      "prefecture": "群馬県",
-      "city": "高崎市",
-      "opening_date": "2026-12-19",
-      "category": "アミューズメント施設（クレーンゲーム専門店）"
     },
     {
       "name": "CARINITO OKINAWA | KOZA",
@@ -22635,6 +22656,13 @@
       "category": "ファストフード"
     },
     {
+      "name": "ハクジュプラザ 八幡山店",
+      "prefecture": "東京都",
+      "city": "杉並区",
+      "opening_date": "2026-12-21",
+      "category": "健康関連ショールーム"
+    },
+    {
       "name": "マクドナルド 二条城南店",
       "prefecture": "京都府",
       "city": "京都市中京区",
@@ -22675,13 +22703,6 @@
       "city": "京都市",
       "opening_date": "2026-12-21",
       "category": "韓国料理店（日本初出店）"
-    },
-    {
-      "name": "ハクジュプラザ 八幡山店",
-      "prefecture": "東京都",
-      "city": "杉並区",
-      "opening_date": "2026-12-21",
-      "category": "健康関連ショールーム"
     },
     {
       "name": "chocoZAP 江田島大柿店",
@@ -23083,6 +23104,13 @@
       "category": "カフェ"
     },
     {
+      "name": "スウォッチストア仙台",
+      "prefecture": "宮城県",
+      "city": "仙台市青葉区",
+      "opening_date": "2026-12-24",
+      "category": "時計・ファッション小売"
+    },
+    {
       "name": "スシロー 新さっぽろデュオ店",
       "prefecture": "北海道",
       "city": "札幌市厚別区",
@@ -23109,13 +23137,6 @@
       "city": "目黒区",
       "opening_date": "2026-12-24",
       "category": "日本茶専門店"
-    },
-    {
-      "name": "スウォッチストア仙台",
-      "prefecture": "宮城県",
-      "city": "仙台市青葉区",
-      "opening_date": "2026-12-24",
-      "category": "時計・ファッション小売"
     },
     {
       "name": "「RAB展～はたちのオタクたち～」POP UP SHOP（神戸マルイ）",
@@ -23158,6 +23179,13 @@
       "city": "川崎市川崎区",
       "opening_date": "2026-12-25",
       "category": "24時間フィットネスジム"
+    },
+    {
+      "name": "RAWROW SHIBUYA",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "opening_date": "2026-12-25",
+      "category": "トラベル・ライフスタイル用品小売"
     },
     {
       "name": "Ｓ向日南七反田",
@@ -23221,13 +23249,6 @@
       "city": "新宿区",
       "opening_date": "2026-12-25",
       "category": "餃子・居酒屋"
-    },
-    {
-      "name": "RAWROW SHIBUYA",
-      "prefecture": "東京都",
-      "city": "渋谷区",
-      "opening_date": "2026-12-25",
-      "category": "トラベル・ライフスタイル用品小売"
     },
     {
       "name": "『銀河特急 ミルキー☆サブウェイ』POP UP STORE（博多マルイ）",
@@ -23746,6 +23767,13 @@
       "city": "名古屋市中区",
       "opening_date": "2027-01-27",
       "category": "期間限定キャラクターグッズ・ポップアップ（2027-01-27〜2027-02-02）"
+    },
+    {
+      "name": "オーケー下新庄店",
+      "prefecture": "大阪府",
+      "city": "大阪市東淀川区",
+      "opening_date": "2027-01-27",
+      "category": "ディスカウントスーパー"
     },
     {
       "name": "月島もんじゃ たまとや 仙台PARCO2店",
