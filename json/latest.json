@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-18T17:14:48+09:00",
+  "updatetime": "2026-12-18T18:14:49+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -22514,6 +22514,27 @@
       "city": "紀の川市",
       "opening_date": "2026-12-18",
       "category": "ファストフード"
+    },
+    {
+      "name": "ダイワサイクル 杉並店",
+      "prefecture": "東京都",
+      "city": "杉並区",
+      "opening_date": "2026-12-18",
+      "category": "自転車専門店"
+    },
+    {
+      "name": "大衆焼肉しんすけ 金山店",
+      "prefecture": "愛知県",
+      "city": "名古屋市中区",
+      "opening_date": "2026-12-18",
+      "category": "焼肉店"
+    },
+    {
+      "name": "MICHAEL KORS（マイケル・コース）那須ガーデンアウトレット店",
+      "prefecture": "栃木県",
+      "city": "那須塩原市",
+      "opening_date": "2026-12-18",
+      "category": "ファッション・アパレル（リニューアル）"
     },
     {
       "name": "HUMAN MADE NAGOYA",
