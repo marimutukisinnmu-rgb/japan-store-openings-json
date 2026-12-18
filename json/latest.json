@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-18T20:14:55+09:00",
+  "updatetime": "2026-12-18T21:15:07+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -22600,6 +22600,13 @@
       "category": "ティーカフェ（リニューアルオープン）"
     },
     {
+      "name": "MELON LAB.野方店",
+      "prefecture": "東京都",
+      "city": "中野区",
+      "opening_date": "2026-12-19",
+      "category": "ベーカリー"
+    },
+    {
       "name": "MOE Dorf Hakuba（モエ ドルフ 白馬）",
       "prefecture": "長野県",
       "city": "北安曇郡白馬村",
@@ -22745,6 +22752,13 @@
       "city": "広島市中区",
       "opening_date": "2026-12-19",
       "category": "ファストフード"
+    },
+    {
+      "name": "ブライトリング ブティック 西武池袋本店",
+      "prefecture": "東京都",
+      "city": "豊島区",
+      "opening_date": "2026-12-19",
+      "category": "高級時計専門店"
     },
     {
       "name": "稲葉曇×ぬくぬくにぎりめし RAINY POP UP STORE（なんばマルイ）",
