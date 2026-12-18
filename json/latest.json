@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-18T15:16:27+09:00",
+  "updatetime": "2026-12-18T16:13:50+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -21599,6 +21599,13 @@
       "category": "不動産・賃貸仲介店舗"
     },
     {
+      "name": "オリーブの丘 福島野田店",
+      "prefecture": "福島県",
+      "city": "福島市",
+      "opening_date": "2026-12-17",
+      "category": "イタリアンレストラン"
+    },
+    {
       "name": "カチタス船橋店",
       "prefecture": "千葉県",
       "city": "船橋市",
@@ -21660,6 +21667,34 @@
       "city": "廿日市市",
       "opening_date": "2026-12-17",
       "category": "ハンバーガー・ファストフード"
+    },
+    {
+      "name": "はま寿司 郡山八山田店",
+      "prefecture": "福島県",
+      "city": "郡山市",
+      "opening_date": "2026-12-17",
+      "category": "回転寿司"
+    },
+    {
+      "name": "はま寿司 足利堀込店",
+      "prefecture": "栃木県",
+      "city": "足利市",
+      "opening_date": "2026-12-17",
+      "category": "回転寿司"
+    },
+    {
+      "name": "はま寿司 八幡則松店",
+      "prefecture": "福岡県",
+      "city": "北九州市八幡西区",
+      "opening_date": "2026-12-17",
+      "category": "回転寿司"
+    },
+    {
+      "name": "はま寿司 名寄店",
+      "prefecture": "北海道",
+      "city": "名寄市",
+      "opening_date": "2026-12-17",
+      "category": "回転寿司"
     },
     {
       "name": "マクドナルド １３号湯沢店",
