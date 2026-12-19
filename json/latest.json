@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-19T22:17:33+09:00",
+  "updatetime": "2026-12-19T23:13:31+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -24021,6 +24021,13 @@
       "category": "インドアゴルフスクール"
     },
     {
+      "name": "ステップゴルフプラス福山御幸店",
+      "prefecture": "広島県",
+      "city": "福山市",
+      "opening_date": "2027-01-07",
+      "category": "インドアゴルフスクール"
+    },
+    {
       "name": "ALAND 表参道店",
       "prefecture": "東京都",
       "city": "渋谷区",
@@ -24334,6 +24341,13 @@
       "city": "福岡市博多区",
       "opening_date": "2027-01-16",
       "category": "期間限定漫画原画展（2027-01-16〜2027-01-31）"
+    },
+    {
+      "name": "旬肴なるみや",
+      "prefecture": "岐阜県",
+      "city": "下呂市",
+      "opening_date": "2027-01-19",
+      "category": "和風居酒屋"
     },
     {
       "name": "原神CAFE",
