@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-19T15:15:45+09:00",
+  "updatetime": "2026-12-19T16:18:15+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -23167,6 +23167,13 @@
       "category": "ファストフード"
     },
     {
+      "name": "ガスト 豊崎ＴＯＭＩＴＯＮ店",
+      "prefecture": "沖縄県",
+      "city": "豊見城市",
+      "opening_date": "2026-12-23",
+      "category": "ファミリーレストラン"
+    },
+    {
       "name": "chocoZAP 宮崎日向店",
       "prefecture": "宮崎県",
       "city": "日向市",
@@ -23326,13 +23333,6 @@
       "city": "福島市",
       "opening_date": "2026-12-23",
       "category": "フィットネスジム"
-    },
-    {
-      "name": "ガスト 豊崎ＴＯＭＩＴＯＮ店",
-      "prefecture": "沖縄県",
-      "city": "豊見城市",
-      "opening_date": "2026-12-23",
-      "category": "ファミリーレストラン"
     },
     {
       "name": "Ｆレンタカー尾張旭店",
@@ -23949,6 +23949,13 @@
       "city": "名古屋市中区",
       "opening_date": "2027-01-07",
       "category": "ベビー用品専門店"
+    },
+    {
+      "name": "KATOJI NAGOYA店",
+      "prefecture": "愛知県",
+      "city": "名古屋市中区",
+      "opening_date": "2027-01-07",
+      "category": "ベビー用品・育児用品専門店"
     },
     {
       "name": "STEPGOLF EXtra 青葉台",
