@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-19T10:15:32+09:00",
+  "updatetime": "2026-12-19T11:19:42+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -24518,6 +24518,13 @@
       "category": "ファミリーレストラン（リニューアル）"
     },
     {
+      "name": "ビッグ・エー南大塚駅北口店",
+      "prefecture": "埼玉県",
+      "city": "川越市",
+      "opening_date": "2027-02-06",
+      "category": "ディスカウントスーパー"
+    },
+    {
       "name": "unbilanc Aoyama",
       "prefecture": "東京都",
       "city": "港区",
@@ -24553,6 +24560,13 @@
       "category": "ファミリーレストラン（リニューアル）"
     },
     {
+      "name": "ビッグ・エー市川若宮店",
+      "prefecture": "千葉県",
+      "city": "市川市",
+      "opening_date": "2027-02-13",
+      "category": "ディスカウントスーパー"
+    },
+    {
       "name": "堀田湯 上目黒",
       "prefecture": "東京都",
       "city": "目黒区",
@@ -24579,6 +24593,20 @@
       "city": "青森市",
       "opening_date": "2027-02-20",
       "category": "期間限定公式ポップアップ（2027-02-20〜2027-02-28）"
+    },
+    {
+      "name": "ビッグ・エー横浜長沼町店",
+      "prefecture": "神奈川県",
+      "city": "横浜市栄区",
+      "opening_date": "2027-02-20",
+      "category": "ディスカウントスーパー"
+    },
+    {
+      "name": "ビッグ・エー川越仙波町店",
+      "prefecture": "埼玉県",
+      "city": "川越市",
+      "opening_date": "2027-02-20",
+      "category": "ディスカウントスーパー"
     },
     {
       "name": "MEGA ドン・キホーテ Olympic 千葉桜木店（仮称）",
