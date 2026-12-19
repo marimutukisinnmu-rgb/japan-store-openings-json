@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-19T08:16:07+09:00",
+  "updatetime": "2026-12-19T09:14:19+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -23426,6 +23426,13 @@
       "category": "カフェ"
     },
     {
+      "name": "サウィ食堂 和泉店",
+      "prefecture": "大阪府",
+      "city": "和泉市",
+      "opening_date": "2026-12-24",
+      "category": "韓国料理"
+    },
+    {
       "name": "スウォッチストア仙台",
       "prefecture": "宮城県",
       "city": "仙台市青葉区",
@@ -23487,6 +23494,13 @@
       "city": "目黒区",
       "opening_date": "2026-12-24",
       "category": "日本茶専門店"
+    },
+    {
+      "name": "二巛（Nakame Village）",
+      "prefecture": "東京都",
+      "city": "目黒区",
+      "opening_date": "2026-12-24",
+      "category": "飲食店"
     },
     {
       "name": "「RAB展～はたちのオタクたち～」POP UP SHOP（神戸マルイ）",
