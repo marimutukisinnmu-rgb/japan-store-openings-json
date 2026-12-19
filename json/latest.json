@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-20T03:25:17+09:00",
+  "updatetime": "2026-12-20T04:28:12+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -22934,6 +22934,13 @@
       "city": "名古屋市中村区",
       "opening_date": "2026-12-20",
       "category": "鶏専門居酒屋"
+    },
+    {
+      "name": "Sumo Studio Japan",
+      "prefecture": "東京都",
+      "city": "中央区",
+      "opening_date": "2026-12-20",
+      "category": "訪日客向け文化体験施設"
     },
     {
       "name": "monet 白髪染めと髪質改善のサロン 本通り院",
