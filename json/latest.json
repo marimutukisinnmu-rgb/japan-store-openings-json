@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-20T00:14:36+09:00",
+  "updatetime": "2026-12-20T02:19:55+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -24817,6 +24817,27 @@
       "city": "中央区",
       "opening_date": "2027-03-12",
       "category": "ファッション・アパレル（オープン予定）"
+    },
+    {
+      "name": "GREEN×EXPO 2027 GX ビレッジ店",
+      "prefecture": "神奈川県",
+      "city": "横浜市",
+      "opening_date": "2027-03-19",
+      "category": "コンビニエンスストア"
+    },
+    {
+      "name": "GREEN×EXPO 2027 メインゲート店",
+      "prefecture": "神奈川県",
+      "city": "横浜市",
+      "opening_date": "2027-03-19",
+      "category": "コンビニエンスストア"
+    },
+    {
+      "name": "GREEN×EXPO 2027 管理棟店",
+      "prefecture": "神奈川県",
+      "city": "横浜市",
+      "opening_date": "2027-03-19",
+      "category": "従業員専用コンビニエンスストア"
     },
     {
       "name": "ヤマダデンキ マチノマ平野店",
