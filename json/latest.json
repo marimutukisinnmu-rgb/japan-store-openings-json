@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-19T23:13:31+09:00",
+  "updatetime": "2026-12-20T00:14:36+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -21268,6 +21268,13 @@
       "city": "防府市",
       "opening_date": "2026-12-16",
       "category": "プライズゲーム専門店"
+    },
+    {
+      "name": "TAMBURINS JR NAGOYA TAKASHIMAYA",
+      "prefecture": "愛知県",
+      "city": "名古屋市中村区",
+      "opening_date": "2026-12-16",
+      "category": "フレグランス・コスメ専門店"
     },
     {
       "name": "THE STEAK HOUSE TREASURE STEAK 白馬",
