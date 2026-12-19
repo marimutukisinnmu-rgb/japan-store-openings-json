@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-19T17:14:39+09:00",
+  "updatetime": "2026-12-19T19:18:17+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -22005,6 +22005,13 @@
       "category": "レストラン・ライブダイニング"
     },
     {
+      "name": "MAX WASH & CAFE 姫路駅前店",
+      "prefecture": "兵庫県",
+      "city": "姫路市",
+      "opening_date": "2026-12-18",
+      "category": "コインランドリー・カフェ"
+    },
+    {
       "name": "MICHAEL KORS（マイケル・コース）那須ガーデンアウトレット店",
       "prefecture": "栃木県",
       "city": "那須塩原市",
@@ -22661,6 +22668,13 @@
       "city": "那覇市",
       "opening_date": "2026-12-19",
       "category": "和牛バーガー専門店"
+    },
+    {
+      "name": "STREET CHURROS MEGAドン・キホーテ豊橋店",
+      "prefecture": "愛知県",
+      "city": "豊橋市",
+      "opening_date": "2026-12-19",
+      "category": "チュロス専門店"
     },
     {
       "name": "TEA/TEA（ティーパーティー）",
@@ -23406,6 +23420,13 @@
     },
     {
       "name": "Ｆレンタカー 八尾店",
+      "prefecture": "大阪府",
+      "city": "大阪市平野区",
+      "opening_date": "2026-12-24",
+      "category": "レンタカー"
+    },
+    {
+      "name": "Fレンタカー 八尾店",
       "prefecture": "大阪府",
       "city": "大阪市平野区",
       "opening_date": "2026-12-24",
