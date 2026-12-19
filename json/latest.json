@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-19T09:14:19+09:00",
+  "updatetime": "2026-12-19T10:15:32+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -21093,6 +21093,13 @@
       "city": "仙台市青葉区",
       "opening_date": "2026-12-15",
       "category": "焼鳥・蕎麦"
+    },
+    {
+      "name": "食堂すゞめ 秋葉原UDX店",
+      "prefecture": "東京都",
+      "city": "千代田区",
+      "opening_date": "2026-12-15",
+      "category": "定食・御膳処"
     },
     {
       "name": "神戸コロッケ 桜新町駅店",
