@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-20T23:15:11+09:00",
+  "updatetime": "2026-12-21T01:13:19+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -24733,6 +24733,13 @@
       "city": "三養基郡基山町",
       "opening_date": "2027-01-30",
       "category": "観光農園・いちご狩り"
+    },
+    {
+      "name": "Cafe Roots Routes",
+      "prefecture": "東京都",
+      "city": "千代田区",
+      "opening_date": "2027-02-01",
+      "category": "カフェレストラン"
     },
     {
       "name": "LAVA新鎌ヶ谷店",
