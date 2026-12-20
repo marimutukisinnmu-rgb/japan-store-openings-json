@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-20T22:14:00+09:00",
+  "updatetime": "2026-12-20T23:15:11+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -21578,20 +21578,6 @@
       "category": "寿司居酒屋"
     },
     {
-      "name": "イズミヤ千里丘店",
-      "prefecture": "大阪府",
-      "city": "吹田市",
-      "opening_date": "2026-12-17",
-      "category": "ファストフード"
-    },
-    {
-      "name": "ケンタッキーフライドチキン イズミヤ千里丘店",
-      "prefecture": "大阪府",
-      "city": "吹田市",
-      "opening_date": "2026-12-17",
-      "category": "ファストフード"
-    },
-    {
       "name": "Can★Do 坂田店",
       "prefecture": "沖縄県",
       "city": "西原町",
@@ -21690,6 +21676,13 @@
       "category": "不動産・賃貸仲介店舗"
     },
     {
+      "name": "イズミヤ千里丘店",
+      "prefecture": "大阪府",
+      "city": "吹田市",
+      "opening_date": "2026-12-17",
+      "category": "ファストフード"
+    },
+    {
       "name": "オリーブの丘 福島野田店",
       "prefecture": "福島県",
       "city": "福島市",
@@ -21702,6 +21695,13 @@
       "city": "船橋市",
       "opening_date": "2026-12-17",
       "category": "中古住宅買取再販・不動産店舗"
+    },
+    {
+      "name": "ケンタッキーフライドチキン イズミヤ千里丘店",
+      "prefecture": "大阪府",
+      "city": "吹田市",
+      "opening_date": "2026-12-17",
+      "category": "ファストフード"
     },
     {
       "name": "コメダ珈琲店 麹町店",
@@ -23755,6 +23755,13 @@
       "category": "アミューズメント施設"
     },
     {
+      "name": "ゴンチャ アリオ川口店",
+      "prefecture": "埼玉県",
+      "city": "川口市",
+      "opening_date": "2026-12-25",
+      "category": "ティーカフェ"
+    },
+    {
       "name": "ジモティースポット下関",
       "prefecture": "山口県",
       "city": "下関市",
@@ -23830,6 +23837,13 @@
       "city": "向日市",
       "opening_date": "2026-12-25",
       "category": "コンビニ"
+    },
+    {
+      "name": "月島もんじゃ もへじ 熊本",
+      "prefecture": "熊本県",
+      "city": "熊本市中央区",
+      "opening_date": "2026-12-25",
+      "category": "もんじゃ焼き"
     },
     {
       "name": "健蔵商店",
@@ -24210,6 +24224,13 @@
       "category": "インドアゴルフスクール"
     },
     {
+      "name": "セルフ脱毛サロンONESELF（ワンセルフ）要町店",
+      "prefecture": "東京都",
+      "city": "板橋区",
+      "opening_date": "2027-01-07",
+      "category": "セルフ脱毛サロン"
+    },
+    {
       "name": "ALAND 表参道店",
       "prefecture": "東京都",
       "city": "渋谷区",
@@ -24532,18 +24553,18 @@
       "category": "和風居酒屋"
     },
     {
-      "name": "原神CAFE",
-      "prefecture": "東京都",
-      "city": "千代田区",
-      "opening_date": "2027-01-20",
-      "category": "ゲーム公式カフェ（常設）"
-    },
-    {
       "name": "バロー本羽田店",
       "prefecture": "東京都",
       "city": "大田区",
       "opening_date": "2027-01-20",
       "category": "ベビー・子供服"
+    },
+    {
+      "name": "原神CAFE",
+      "prefecture": "東京都",
+      "city": "千代田区",
+      "opening_date": "2027-01-20",
+      "category": "ゲーム公式カフェ（常設）"
     },
     {
       "name": "こめらくのこめべん（東京ドームシティ ラクーア）",
