@@ -19401,13 +19401,6 @@
       "category": "串焼き・居酒屋"
     },
     {
-      "name": "イズミヤ千里丘店",
-      "prefecture": "大阪府",
-      "city": "吹田市",
-      "opening_date": "2026-12-10",
-      "category": "ファストフード"
-    },
-    {
       "name": "うなぎ四代目菊川 秋葉原UDX店",
       "prefecture": "東京都",
       "city": "千代田区",
@@ -19495,13 +19488,6 @@
       "name": "ケンタッキーフライドチキン イオン一日橋店",
       "prefecture": "沖縄県",
       "city": "島尻郡南風原町",
-      "opening_date": "2026-12-10",
-      "category": "ファストフード"
-    },
-    {
-      "name": "ケンタッキーフライドチキン イズミヤ千里丘店",
-      "prefecture": "大阪府",
-      "city": "吹田市",
       "opening_date": "2026-12-10",
       "category": "ファストフード"
     },
@@ -21590,6 +21576,20 @@
       "city": "船橋市",
       "opening_date": "2026-12-16",
       "category": "寿司居酒屋"
+    },
+    {
+      "name": "イズミヤ千里丘店",
+      "prefecture": "大阪府",
+      "city": "吹田市",
+      "opening_date": "2026-12-17",
+      "category": "ファストフード"
+    },
+    {
+      "name": "ケンタッキーフライドチキン イズミヤ千里丘店",
+      "prefecture": "大阪府",
+      "city": "吹田市",
+      "opening_date": "2026-12-17",
+      "category": "ファストフード"
     },
     {
       "name": "Can★Do 坂田店",
