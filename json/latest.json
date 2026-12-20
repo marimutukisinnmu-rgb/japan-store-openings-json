@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-20T15:15:17+09:00",
+  "updatetime": "2026-12-20T16:10:45+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -23594,13 +23594,6 @@
       "category": "ハンバーガー専門店"
     },
     {
-      "name": "ガスト 豊崎ＴＯＭＩＴＯＮ店",
-      "prefecture": "沖縄県",
-      "city": "豊見城市",
-      "opening_date": "2026-12-24",
-      "category": "ファミリーレストラン"
-    },
-    {
       "name": "コンポーズコーヒー新宿本店",
       "prefecture": "東京都",
       "city": "新宿区",
@@ -24138,6 +24131,20 @@
       "city": "川崎市多摩区",
       "opening_date": "2027-01-04",
       "category": "ピラティススタジオ（12月17日プレオープン）"
+    },
+    {
+      "name": "ケンタッキーフライドチキン 自由が丘しらかば通り店",
+      "prefecture": "東京都",
+      "city": "目黒区",
+      "opening_date": "2027-01-05",
+      "category": "ファストフード"
+    },
+    {
+      "name": "ケンタッキーフライドチキン 矢部駅南口店",
+      "prefecture": "神奈川県",
+      "city": "相模原市中央区",
+      "opening_date": "2027-01-05",
+      "category": "ファストフード"
     },
     {
       "name": "ZEAL BOXING FITNESS 方南町店",
