@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-22T02:17:24+09:00",
+  "updatetime": "2026-12-22T03:10:39+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -23193,6 +23193,13 @@
       "city": "墨田区",
       "opening_date": "2026-12-22",
       "category": "ハワイアンレストラン"
+    },
+    {
+      "name": "Gelato Gelato GotTea",
+      "prefecture": "静岡県",
+      "city": "富士市",
+      "opening_date": "2026-12-22",
+      "category": "ジェラート専門店"
     },
     {
       "name": "JOYFULL EXPRESS ゆめタウン飯塚店",
