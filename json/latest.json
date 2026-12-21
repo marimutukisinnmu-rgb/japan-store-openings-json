@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-22T06:11:27+09:00",
+  "updatetime": "2026-12-22T07:14:41+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -23039,6 +23039,13 @@
       "city": "名古屋市中村区",
       "opening_date": "2026-12-20",
       "category": "鶏専門居酒屋"
+    },
+    {
+      "name": "GOOD NEWS TABLE",
+      "prefecture": "奈良県",
+      "city": "奈良市",
+      "opening_date": "2026-12-21",
+      "category": "ベーカリーレストラン"
     },
     {
       "name": "monet 白髪染めと髪質改善のサロン 本通り院",
