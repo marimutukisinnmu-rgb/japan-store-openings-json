@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-21T17:17:04+09:00",
+  "updatetime": "2026-12-21T22:14:01+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -23601,6 +23601,13 @@
       "category": "エッグタルト専門店"
     },
     {
+      "name": "OWNDAYS 下北沢店",
+      "prefecture": "東京都",
+      "city": "世田谷区",
+      "opening_date": "2026-12-24",
+      "category": "メガネ・アイウェア"
+    },
+    {
       "name": "SHOGUN BURGER 福岡天神店",
       "prefecture": "福岡県",
       "city": "福岡市中央区",
@@ -23704,13 +23711,6 @@
       "city": "目黒区",
       "opening_date": "2026-12-24",
       "category": "飲食店"
-    },
-    {
-      "name": "OWNDAYS 下北沢店",
-      "prefecture": "東京都",
-      "city": "世田谷区",
-      "opening_date": "2026-12-24",
-      "category": "メガネ・アイウェア"
     },
     {
       "name": "「RAB展～はたちのオタクたち～」POP UP SHOP（神戸マルイ）",
@@ -25090,6 +25090,13 @@
       "city": "大阪市平野区",
       "opening_date": "2027-03-19",
       "category": "家電量販店"
+    },
+    {
+      "name": "BUKURO FOOD HALL",
+      "prefecture": "東京都",
+      "city": "豊島区",
+      "opening_date": "2027-04-15",
+      "category": "フードホール"
     }
   ]
 }
