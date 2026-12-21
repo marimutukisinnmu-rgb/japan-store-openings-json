@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-22T01:18:34+09:00",
+  "updatetime": "2026-12-22T02:17:24+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -23384,6 +23384,13 @@
       "category": "ゲーム・キャラクター公式グッズショップ"
     },
     {
+      "name": "STREET CHURROS イオンモール広島府中店",
+      "prefecture": "広島県",
+      "city": "安芸郡府中町",
+      "opening_date": "2026-12-23",
+      "category": "チュロス専門店"
+    },
+    {
       "name": "ガスト 豊崎ＴＯＭＩＴＯＮ店",
       "prefecture": "沖縄県",
       "city": "豊見城市",
@@ -23566,6 +23573,13 @@
       "category": "フィットネスジム"
     },
     {
+      "name": "DOOR TO GOLF 平井店",
+      "prefecture": "東京都",
+      "city": "江戸川区",
+      "opening_date": "2026-12-24",
+      "category": "インドアゴルフ施設"
+    },
+    {
       "name": "Ｆレンタカー 八尾店",
       "prefecture": "大阪府",
       "city": "大阪市平野区",
@@ -23711,6 +23725,13 @@
       "city": "目黒区",
       "opening_date": "2026-12-24",
       "category": "飲食店"
+    },
+    {
+      "name": "麻辣湯 天宝",
+      "prefecture": "東京都",
+      "city": "立川市",
+      "opening_date": "2026-12-24",
+      "category": "麻辣湯専門店"
     },
     {
       "name": "「RAB展～はたちのオタクたち～」POP UP SHOP（神戸マルイ）",
@@ -23991,6 +24012,13 @@
       "city": "門真市",
       "opening_date": "2026-12-28",
       "category": "ティーカフェ"
+    },
+    {
+      "name": "トンちゃんラーメン 天満店",
+      "prefecture": "大阪府",
+      "city": "大阪市北区",
+      "opening_date": "2026-12-28",
+      "category": "ラーメン店"
     },
     {
       "name": "バーガーキング ホームズ与野店",
