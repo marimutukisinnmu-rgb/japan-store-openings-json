@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-03-19",
   "scope": "Japan",
-  "updatetime": "2026-12-21T03:11:01+09:00",
+  "updatetime": "2026-12-21T17:17:04+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -23704,6 +23704,13 @@
       "city": "目黒区",
       "opening_date": "2026-12-24",
       "category": "飲食店"
+    },
+    {
+      "name": "OWNDAYS 下北沢店",
+      "prefecture": "東京都",
+      "city": "世田谷区",
+      "opening_date": "2026-12-24",
+      "category": "メガネ・アイウェア"
     },
     {
       "name": "「RAB展～はたちのオタクたち～」POP UP SHOP（神戸マルイ）",
