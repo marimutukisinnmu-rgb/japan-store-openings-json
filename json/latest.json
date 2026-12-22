@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-23T07:16:16+09:00",
+  "updatetime": "2026-12-23T08:13:22+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -23818,13 +23818,6 @@
       "category": "ゲーム・キャラクター公式グッズショップ"
     },
     {
-      "name": "STREET CHURROS イオンモール広島府中店",
-      "prefecture": "広島県",
-      "city": "安芸郡府中町",
-      "opening_date": "2026-12-23",
-      "category": "チュロス専門店"
-    },
-    {
       "name": "ガスト 豊崎ＴＯＭＩＴＯＮ店",
       "prefecture": "沖縄県",
       "city": "豊見城市",
@@ -24103,6 +24096,13 @@
       "city": "福岡市中央区",
       "opening_date": "2026-12-24",
       "category": "ハンバーガー専門店"
+    },
+    {
+      "name": "STREET CHURROS イオンモール広島府中店",
+      "prefecture": "広島県",
+      "city": "安芸郡府中町",
+      "opening_date": "2026-12-24",
+      "category": "チュロス専門店"
     },
     {
       "name": "コンポーズコーヒー新宿本店",
@@ -25085,6 +25085,13 @@
       "category": "ハンバーガー専門店"
     },
     {
+      "name": "SANDO STAND",
+      "prefecture": "静岡県",
+      "city": "三島市",
+      "opening_date": "2027-01-09",
+      "category": "立ち飲みスタンド"
+    },
+    {
       "name": "アニメ「ぼっち・ざ・ろっく！」ポップアップショップ～Winter 2026/2027～（ジーストア大阪）",
       "prefecture": "大阪府",
       "city": "大阪市中央区",
@@ -25524,6 +25531,13 @@
       "city": "三養基郡基山町",
       "opening_date": "2027-01-30",
       "category": "観光農園・いちご狩り"
+    },
+    {
+      "name": "Albright 高須店",
+      "prefecture": "高知県",
+      "city": "高知市",
+      "opening_date": "2027-02-01",
+      "category": "ピラティススタジオ"
     },
     {
       "name": "Cafe Roots Routes",
