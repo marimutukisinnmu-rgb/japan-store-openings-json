@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-23T18:16:45+09:00",
+  "updatetime": "2026-12-23T19:12:01+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -18610,6 +18610,13 @@
       "category": "中古車販売・整備・買取"
     },
     {
+      "name": "源泉食堂 蒸汎景（じょうはんけい）",
+      "prefecture": "大分県",
+      "city": "別府市",
+      "opening_date": "2026-12-07",
+      "category": "和食・地獄蒸し料理"
+    },
+    {
       "name": "高価買取おたからや和白店",
       "prefecture": "福岡県",
       "city": "福岡市東区",
@@ -21417,6 +21424,13 @@
       "category": "フルサービス型カフェ"
     },
     {
+      "name": "ラダシア綱島店",
+      "prefecture": "神奈川県",
+      "city": "横浜市港北区",
+      "opening_date": "2026-12-15",
+      "category": "タイ古式マッサージ・バリニーズアロマ"
+    },
+    {
       "name": "ローズガーデン名護店",
       "prefecture": "沖縄県",
       "city": "名護市",
@@ -22171,6 +22185,13 @@
       "city": "宮若市",
       "opening_date": "2026-12-17",
       "category": "100円ショップ"
+    },
+    {
+      "name": "一乗谷 燈 AKARI",
+      "prefecture": "福井県",
+      "city": "福井市",
+      "opening_date": "2026-12-17",
+      "category": "宿泊施設"
     },
     {
       "name": "横濱洋食 鷗亭",
@@ -24238,6 +24259,13 @@
       "category": "エッグタルト専門店"
     },
     {
+      "name": "HATCH（ハッチ）",
+      "prefecture": "東京都",
+      "city": "目黒区",
+      "opening_date": "2026-12-24",
+      "category": "エッグタルト専門店"
+    },
+    {
       "name": "OWNDAYS 下北沢店",
       "prefecture": "東京都",
       "city": "世田谷区",
@@ -25762,6 +25790,13 @@
       "city": "三養基郡基山町",
       "opening_date": "2027-01-30",
       "category": "観光農園・いちご狩り"
+    },
+    {
+      "name": "箱根ときのみ",
+      "prefecture": "神奈川県",
+      "city": "箱根町",
+      "opening_date": "2027-01-31",
+      "category": "菓子販売・カフェ"
     },
     {
       "name": "Albright 高須店",
