@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-23T22:10:23+09:00",
+  "updatetime": "2026-12-24T01:19:47+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -24418,6 +24418,13 @@
       "city": "天理市",
       "opening_date": "2026-12-24",
       "category": "ベビー・子ども用品"
+    },
+    {
+      "name": "煎茶堂東京 中目黒店",
+      "prefecture": "東京都",
+      "city": "目黒区",
+      "opening_date": "2026-12-24",
+      "category": "日本茶専門店"
     },
     {
       "name": "煎茶堂東京（Nakame Village）",
