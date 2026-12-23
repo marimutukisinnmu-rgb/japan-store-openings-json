@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-24T06:16:02+09:00",
+  "updatetime": "2026-12-24T07:17:15+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -24488,6 +24488,13 @@
       "city": "立川市",
       "opening_date": "2026-12-24",
       "category": "麻辣湯専門店"
+    },
+    {
+      "name": "恵星 博多町中華",
+      "prefecture": "福岡県",
+      "city": "福岡市博多区",
+      "opening_date": "2026-12-24",
+      "category": "中華料理・立ち飲み／着席飲食店"
     },
     {
       "name": "「RAB展～はたちのオタクたち～」POP UP SHOP（神戸マルイ）",
