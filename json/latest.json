@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-24T04:14:10+09:00",
+  "updatetime": "2026-12-24T05:14:11+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -25692,6 +25692,13 @@
       "city": "下呂市",
       "opening_date": "2027-01-19",
       "category": "和風居酒屋"
+    },
+    {
+      "name": "ITA CAFE",
+      "prefecture": "東京都",
+      "city": "板橋区",
+      "opening_date": "2027-01-19",
+      "category": "イタリアンカフェ"
     },
     {
       "name": "原神CAFE",
