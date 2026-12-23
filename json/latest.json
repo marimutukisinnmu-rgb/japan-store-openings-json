@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-23T11:18:24+09:00",
+  "updatetime": "2026-12-23T12:13:19+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -23846,6 +23846,13 @@
       "category": "ファストフード"
     },
     {
+      "name": "ファミリーマート日立市役所店",
+      "prefecture": "茨城県",
+      "city": "日立市",
+      "opening_date": "2026-12-23",
+      "category": "コンビニエンスストア"
+    },
+    {
       "name": "ガスト 豊崎ＴＯＭＩＴＯＮ店",
       "prefecture": "沖縄県",
       "city": "豊見城市",
@@ -23937,6 +23944,13 @@
       "category": "ファストフード"
     },
     {
+      "name": "コーナンPRO 横須賀店",
+      "prefecture": "神奈川県",
+      "city": "横須賀市",
+      "opening_date": "2026-12-23",
+      "category": "ホームセンター・プロ向け店舗"
+    },
+    {
       "name": "マクドナルド 川崎等々力緑地店",
       "prefecture": "神奈川県",
       "city": "川崎市中原区",
@@ -23970,6 +23984,13 @@
       "city": "千葉市中央区",
       "opening_date": "2026-12-23",
       "category": "カプセルトイ専門店"
+    },
+    {
+      "name": "丸福珈琲店 東武船橋店",
+      "prefecture": "千葉県",
+      "city": "船橋市",
+      "opening_date": "2026-12-23",
+      "category": "喫茶店・カフェ"
     },
     {
       "name": "SQUARE ENIX NEXUS（LUCUA SOUTH）",
@@ -24033,6 +24054,13 @@
       "city": "青梅市",
       "opening_date": "2026-12-23",
       "category": "フィットネスジム"
+    },
+    {
+      "name": "リンガーハット 中野坂上店",
+      "prefecture": "東京都",
+      "city": "中野区",
+      "opening_date": "2026-12-23",
+      "category": "長崎ちゃんぽん・飲食店"
     },
     {
       "name": "gashacoco まちキャラ町田ジョルナ",
