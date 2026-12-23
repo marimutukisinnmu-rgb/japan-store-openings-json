@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-23T08:13:22+09:00",
+  "updatetime": "2026-12-23T10:14:41+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -18841,6 +18841,20 @@
       "category": "フランス料理レストラン"
     },
     {
+      "name": "KeePer LABO カインズ堀田店",
+      "prefecture": "愛知県",
+      "city": "名古屋市瑞穂区",
+      "opening_date": "2026-12-09",
+      "category": "カーコーティング・洗車専門店"
+    },
+    {
+      "name": "KeePer LABO 京都銀閣寺店",
+      "prefecture": "京都府",
+      "city": "京都市左京区",
+      "opening_date": "2026-12-09",
+      "category": "カーコーティング・洗車専門店"
+    },
+    {
       "name": "KUA`AINA’s Smashed Burger アトレ中野店",
       "prefecture": "東京都",
       "city": "中野区",
@@ -25085,6 +25099,13 @@
       "category": "ハンバーガー専門店"
     },
     {
+      "name": "KeePer LABO 倉敷店",
+      "prefecture": "岡山県",
+      "city": "倉敷市",
+      "opening_date": "2027-01-09",
+      "category": "カーコーティング・洗車専門店"
+    },
+    {
       "name": "SANDO STAND",
       "prefecture": "静岡県",
       "city": "三島市",
@@ -25223,6 +25244,13 @@
       "city": "中頭郡北谷町",
       "opening_date": "2027-01-13",
       "category": "アミューズメントフィットネスクラブ"
+    },
+    {
+      "name": "KeePer LABO 松江駅前店",
+      "prefecture": "島根県",
+      "city": "松江市",
+      "opening_date": "2027-01-13",
+      "category": "カーコーティング・洗車専門店"
     },
     {
       "name": "勉強カフェ本厚木スタジオ",
