@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-24T11:15:58+09:00",
+  "updatetime": "2026-12-24T12:19:13+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -24201,6 +24201,13 @@
       "city": "和泉市",
       "opening_date": "2026-12-24",
       "category": "モバイル・家電アクセサリー専門店"
+    },
+    {
+      "name": "Astérisques（アスタリスク）",
+      "prefecture": "沖縄県",
+      "city": "宮古島市",
+      "opening_date": "2026-12-24",
+      "category": "フレンチレストラン（ホテル内シグネチャーレストラン）"
     },
     {
       "name": "BATTLE OF TOKYO 超東京拡張展2.0（新宿マルイ 本館）",
