@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-24T15:18:12+09:00",
+  "updatetime": "2026-12-24T16:11:22+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -23984,6 +23984,13 @@
       "city": "大阪市北区",
       "opening_date": "2026-12-23",
       "category": "ゲーム・キャラクター公式グッズショップ"
+    },
+    {
+      "name": "THE HOUSE OF SUNTORY（羽田空港第3ターミナル）",
+      "prefecture": "東京都",
+      "city": "大田区",
+      "opening_date": "2026-12-23",
+      "category": "免税店内ショップインショップ"
     },
     {
       "name": "お料理とお酒 結い廻（ゆいまーる）",
