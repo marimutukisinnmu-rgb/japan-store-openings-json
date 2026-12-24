@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-25T02:10:44+09:00",
+  "updatetime": "2026-12-25T03:15:03+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -24259,6 +24259,13 @@
       "category": "ラーメン専門店"
     },
     {
+      "name": "マクドナルド 清水町徳倉店",
+      "prefecture": "静岡県",
+      "city": "駿東郡清水町",
+      "opening_date": "2026-12-23",
+      "category": "ファストフード"
+    },
+    {
       "name": "AMERICAN RAG CIE 旗艦店（Nakame Village）",
       "prefecture": "東京都",
       "city": "目黒区",
@@ -24859,6 +24866,13 @@
       "city": "新宿区",
       "opening_date": "2026-12-25",
       "category": "餃子・居酒屋"
+    },
+    {
+      "name": "マクドナルド 菊川加茂店",
+      "prefecture": "静岡県",
+      "city": "菊川市",
+      "opening_date": "2026-12-25",
+      "category": "ファストフード"
     },
     {
       "name": "『銀河特急 ミルキー☆サブウェイ』POP UP STORE（博多マルイ）",
