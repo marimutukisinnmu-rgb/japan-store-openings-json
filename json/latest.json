@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-24T12:19:13+09:00",
+  "updatetime": "2026-12-24T13:16:24+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -23641,6 +23641,13 @@
       "city": "京都市",
       "opening_date": "2026-12-21",
       "category": "韓国料理店（日本初出店）"
+    },
+    {
+      "name": "新宮斎場",
+      "prefecture": "福岡県",
+      "city": "新宮町",
+      "opening_date": "2026-12-21",
+      "category": "葬儀場・斎場"
     },
     {
       "name": "Blue Entrance Kitchen",
