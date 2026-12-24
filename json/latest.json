@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-24T07:17:15+09:00",
+  "updatetime": "2026-12-24T09:18:39+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -24420,6 +24420,13 @@
       "category": "smallEVショールーム"
     },
     {
+      "name": "恵星 博多町中華",
+      "prefecture": "福岡県",
+      "city": "福岡市博多区",
+      "opening_date": "2026-12-24",
+      "category": "中華料理・立ち飲み／着席飲食店"
+    },
+    {
       "name": "松屋 北広島店（松のや併設）",
       "prefecture": "北海道",
       "city": "北広島市",
@@ -24488,13 +24495,6 @@
       "city": "立川市",
       "opening_date": "2026-12-24",
       "category": "麻辣湯専門店"
-    },
-    {
-      "name": "恵星 博多町中華",
-      "prefecture": "福岡県",
-      "city": "福岡市博多区",
-      "opening_date": "2026-12-24",
-      "category": "中華料理・立ち飲み／着席飲食店"
     },
     {
       "name": "「RAB展～はたちのオタクたち～」POP UP SHOP（神戸マルイ）",
@@ -25930,6 +25930,13 @@
       "city": "箱根町",
       "opening_date": "2027-01-31",
       "category": "菓子販売・カフェ"
+    },
+    {
+      "name": "民宿MARU〜稲敷〜",
+      "prefecture": "茨城県",
+      "city": "稲敷市",
+      "opening_date": "2027-01-31",
+      "category": "民宿・宿泊施設"
     },
     {
       "name": "Albright 高須店",
