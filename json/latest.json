@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-24T13:16:24+09:00",
+  "updatetime": "2026-12-24T15:18:12+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -23069,6 +23069,13 @@
       "category": "ブランドリユース・小売"
     },
     {
+      "name": "Craft Studio ZENNE Shibuya",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "opening_date": "2026-12-19",
+      "category": "クラフト体験施設"
+    },
+    {
       "name": "flour+water 吉祥寺店",
       "prefecture": "東京都",
       "city": "武蔵野市",
@@ -23601,6 +23608,20 @@
       "category": "和食・飲食店"
     },
     {
+      "name": "新宮斎場",
+      "prefecture": "福岡県",
+      "city": "新宮町",
+      "opening_date": "2026-12-21",
+      "category": "葬儀場・斎場"
+    },
+    {
+      "name": "石松ぎょうざ 名駅シンフォニー豊田ビル店",
+      "prefecture": "愛知県",
+      "city": "名古屋市中村区",
+      "opening_date": "2026-12-21",
+      "category": "浜松餃子専門店（プレオープン。2027-01-04にディナー営業開始・グランドオープン）"
+    },
+    {
       "name": "石松餃子 名駅シンフォニー豊田ビル店",
       "prefecture": "愛知県",
       "city": "名古屋市中村区",
@@ -23641,13 +23662,6 @@
       "city": "京都市",
       "opening_date": "2026-12-21",
       "category": "韓国料理店（日本初出店）"
-    },
-    {
-      "name": "新宮斎場",
-      "prefecture": "福岡県",
-      "city": "新宮町",
-      "opening_date": "2026-12-21",
-      "category": "葬儀場・斎場"
     },
     {
       "name": "Blue Entrance Kitchen",
@@ -24280,6 +24294,13 @@
       "category": "インドアゴルフ施設"
     },
     {
+      "name": "EXEレンタカー松山",
+      "prefecture": "愛媛県",
+      "city": "松山市",
+      "opening_date": "2026-12-24",
+      "category": "レンタカー店舗"
+    },
+    {
       "name": "Fレンタカー 八尾店",
       "prefecture": "大阪府",
       "city": "大阪市平野区",
@@ -24306,6 +24327,13 @@
       "city": "尾張旭市",
       "opening_date": "2026-12-24",
       "category": "レンタカー（名古屋東店から移転）"
+    },
+    {
+      "name": "GSTV浜松ショールーム",
+      "prefecture": "静岡県",
+      "city": "浜松市中央区",
+      "opening_date": "2026-12-24",
+      "category": "宝飾品ショールーム"
     },
     {
       "name": "HATCH（Nakame Village）",
