@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-25T00:18:16+09:00",
+  "updatetime": "2026-12-25T01:10:48+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -24175,6 +24175,13 @@
       "category": "ファストフード"
     },
     {
+      "name": "ラーメン山岡家 新宮店",
+      "prefecture": "福岡県",
+      "city": "糟屋郡新宮町",
+      "opening_date": "2026-12-23",
+      "category": "ラーメン店"
+    },
+    {
       "name": "ラブライブ！虹ヶ咲学園スクールアイドル同好会 POP UP STORE（なんばロフト）",
       "prefecture": "大阪府",
       "city": "大阪市浪速区",
@@ -24474,6 +24481,13 @@
       "city": "高槻市",
       "opening_date": "2026-12-24",
       "category": "買取専門店"
+    },
+    {
+      "name": "ブランド買取専門店 BRAND OFF LIFE仙台一番町店",
+      "prefecture": "宮城県",
+      "city": "仙台市青葉区",
+      "opening_date": "2026-12-24",
+      "category": "ブランド買取専門店"
     },
     {
       "name": "ブランド買取販売 LIFE一番町店",
@@ -25097,6 +25111,13 @@
       "city": "熊本市中央区",
       "opening_date": "2026-12-29",
       "category": "ハンバーガー・ファストフード"
+    },
+    {
+      "name": "ラーメン山岡家 福山南蔵王店",
+      "prefecture": "広島県",
+      "city": "福山市",
+      "opening_date": "2026-12-29",
+      "category": "ラーメン店"
     },
     {
       "name": "祖師ヶ谷大蔵店",
