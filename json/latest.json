@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-25T06:14:20+09:00",
+  "updatetime": "2026-12-25T07:16:29+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -24728,6 +24728,13 @@
       "category": "和風パスタ・玄米丼・和スイーツ"
     },
     {
+      "name": "オフハウス洲本店",
+      "prefecture": "兵庫県",
+      "city": "南あわじ市",
+      "opening_date": "2026-12-25",
+      "category": "中古品買取・販売（オフハウス）"
+    },
+    {
       "name": "キャッチ・ミー横須賀店",
       "prefecture": "神奈川県",
       "city": "横須賀市",
@@ -24789,6 +24796,13 @@
       "city": "掛川市",
       "opening_date": "2026-12-25",
       "category": "ハンバーガー・ファストフード"
+    },
+    {
+      "name": "ハードオフ洲本店",
+      "prefecture": "兵庫県",
+      "city": "南あわじ市",
+      "opening_date": "2026-12-25",
+      "category": "中古品買取・販売（ハードオフ）"
     },
     {
       "name": "バイセル イオンモール姫路大津店",
@@ -24887,6 +24901,13 @@
       "city": "大和市",
       "opening_date": "2026-12-25",
       "category": "麻辣湯・スープ春雨専門店"
+    },
+    {
+      "name": "島しゃぶしゃぶNAKAMA 国際通り別館",
+      "prefecture": "沖縄県",
+      "city": "那覇市",
+      "opening_date": "2026-12-25",
+      "category": "しゃぶしゃぶ・沖縄料理"
     },
     {
       "name": "東横INN JR宇治駅南口",
@@ -25664,6 +25685,20 @@
       "city": "福岡市博多区",
       "opening_date": "2027-01-09",
       "category": "ハンバーガー専門店"
+    },
+    {
+      "name": "CHARTピラティス 中井店",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "opening_date": "2027-01-09",
+      "category": "女性専用マシンピラティススタジオ"
+    },
+    {
+      "name": "CHART新井薬師前店",
+      "prefecture": "東京都",
+      "city": "中野区",
+      "opening_date": "2027-01-09",
+      "category": "パーソナルジム・マシンピラティス"
     },
     {
       "name": "KeePer LABO 倉敷店",
