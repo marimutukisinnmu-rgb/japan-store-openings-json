@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-25T05:14:54+09:00",
+  "updatetime": "2026-12-25T06:14:20+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -24259,6 +24259,13 @@
       "category": "ラーメン店（リニューアル）"
     },
     {
+      "name": "占いアストローザー",
+      "prefecture": "福岡県",
+      "city": "大牟田市",
+      "opening_date": "2026-12-23",
+      "category": "占いサービス"
+    },
+    {
       "name": "鳥貴族 北浦和店",
       "prefecture": "埼玉県",
       "city": "さいたま市浦和区",
@@ -24726,6 +24733,13 @@
       "city": "横須賀市",
       "opening_date": "2026-12-25",
       "category": "アミューズメント施設"
+    },
+    {
+      "name": "クレーンパラダイス長野駅前店",
+      "prefecture": "長野県",
+      "city": "長野市",
+      "opening_date": "2026-12-25",
+      "category": "クレーンゲーム専門アミューズメント施設"
     },
     {
       "name": "ゴンチャ アリオ川口店",
@@ -25713,6 +25727,13 @@
       "city": "千代田区",
       "opening_date": "2027-01-11",
       "category": "ゴルフラウンジ（正式オープン予定）"
+    },
+    {
+      "name": "EAGLE PILATES 駒込店",
+      "prefecture": "東京都",
+      "city": "北区",
+      "opening_date": "2027-01-12",
+      "category": "女性専用マシンピラティススタジオ"
     },
     {
       "name": "FIT-EASY 市ヶ谷店",
