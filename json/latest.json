@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-26T07:17:44+09:00",
+  "updatetime": "2026-12-26T08:13:43+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -23130,6 +23130,13 @@
       "city": "名古屋市中区",
       "opening_date": "2026-12-19",
       "category": "ファッション・アパレル"
+    },
+    {
+      "name": "K Village 韓国語 岡山駅前校",
+      "prefecture": "岡山県",
+      "city": "岡山市北区",
+      "opening_date": "2026-12-19",
+      "category": "韓国語教室"
     },
     {
       "name": "KOI Thé サンシャインシティアルパ店",
