@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-25T18:13:27+09:00",
+  "updatetime": "2026-12-25T19:14:31+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -24957,6 +24957,27 @@
       "city": "北葛城郡上牧町",
       "opening_date": "2026-12-25",
       "category": "麻辣湯専門店"
+    },
+    {
+      "name": "薬王堂 宇都宮関堀店",
+      "prefecture": "栃木県",
+      "city": "宇都宮市",
+      "opening_date": "2026-12-25",
+      "category": "ドラッグストア"
+    },
+    {
+      "name": "薬王堂 山形菅沢店",
+      "prefecture": "山形県",
+      "city": "山形市",
+      "opening_date": "2026-12-25",
+      "category": "ドラッグストア"
+    },
+    {
+      "name": "薬王堂 由利本荘岩城店",
+      "prefecture": "秋田県",
+      "city": "由利本荘市",
+      "opening_date": "2026-12-25",
+      "category": "ドラッグストア"
     },
     {
       "name": "『銀河特急 ミルキー☆サブウェイ』POP UP STORE（博多マルイ）",
