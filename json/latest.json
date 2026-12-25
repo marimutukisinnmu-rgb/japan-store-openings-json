@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-26T01:15:20+09:00",
+  "updatetime": "2026-12-26T02:17:03+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -25029,6 +25029,13 @@
       "category": "飲食店"
     },
     {
+      "name": "スターバックス コーヒー ＪＲ高知駅店",
+      "prefecture": "高知県",
+      "city": "高知市",
+      "opening_date": "2026-12-26",
+      "category": "カフェ"
+    },
+    {
       "name": "セルフカフェ下高井戸店",
       "prefecture": "東京都",
       "city": "世田谷区",
@@ -26245,6 +26252,13 @@
       "city": "仙台市青葉区",
       "opening_date": "2027-01-28",
       "category": "もんじゃ焼き"
+    },
+    {
+      "name": "資さんうどん 西橋本店",
+      "prefecture": "神奈川県",
+      "city": "相模原市緑区",
+      "opening_date": "2027-01-28",
+      "category": "うどん"
     },
     {
       "name": "博多もつ鍋おおやま 仙台PARCO2店（リニューアル）",
