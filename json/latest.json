@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-25T22:12:01+09:00",
+  "updatetime": "2026-12-25T23:14:51+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -24700,6 +24700,13 @@
       "category": "フィットネスジム"
     },
     {
+      "name": "GiGOクレーンゲームオアシス イオンモール高松",
+      "prefecture": "香川県",
+      "city": "高松市",
+      "opening_date": "2026-12-25",
+      "category": "クレーンゲーム専門店（フルリニューアル）"
+    },
+    {
       "name": "MAX WASH 倉敷駅前店",
       "prefecture": "岡山県",
       "city": "倉敷市",
@@ -25013,6 +25020,13 @@
       "city": "香取市",
       "opening_date": "2026-12-26",
       "category": "飲食店"
+    },
+    {
+      "name": "セルフカフェ下高井戸店",
+      "prefecture": "東京都",
+      "city": "世田谷区",
+      "opening_date": "2026-12-26",
+      "category": "無人カフェ"
     },
     {
       "name": "まちキャラ町田店",
