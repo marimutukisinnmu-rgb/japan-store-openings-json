@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-26T04:15:15+09:00",
+  "updatetime": "2026-12-26T05:13:54+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -25041,6 +25041,13 @@
       "city": "札幌市中央区",
       "opening_date": "2026-12-26",
       "category": "インドアゴルフ練習場"
+    },
+    {
+      "name": "TAKEO KIKUCHI 西武池袋本店",
+      "prefecture": "東京都",
+      "city": "豊島区",
+      "opening_date": "2026-12-26",
+      "category": "メンズファッション・旗艦店"
     },
     {
       "name": "THE FARMジンギスカン小屋",
