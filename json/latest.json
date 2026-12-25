@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-25T23:14:51+09:00",
+  "updatetime": "2026-12-26T00:15:49+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -26562,6 +26562,13 @@
       "category": "総合ディスカウントストア（業態転換・店名／開店予定日仮）"
     },
     {
+      "name": "ALBIENNE",
+      "prefecture": "東京都",
+      "city": "立川市",
+      "opening_date": "2027-03-01",
+      "category": "ギフトショップ・カフェ"
+    },
+    {
       "name": "THE NEXTT BAKERY",
       "prefecture": "東京都",
       "city": "立川市",
@@ -26574,6 +26581,27 @@
       "city": "立川市",
       "opening_date": "2027-03-01",
       "category": "オールデイダイニング・レストラン"
+    },
+    {
+      "name": "希須林 立川",
+      "prefecture": "東京都",
+      "city": "立川市",
+      "opening_date": "2027-03-01",
+      "category": "中華料理店"
+    },
+    {
+      "name": "原始焼 火鉢・鮨吟",
+      "prefecture": "東京都",
+      "city": "立川市",
+      "opening_date": "2027-03-01",
+      "category": "炉端焼き・寿司"
+    },
+    {
+      "name": "酉井 TORII",
+      "prefecture": "東京都",
+      "city": "立川市",
+      "opening_date": "2027-03-01",
+      "category": "焼鳥店"
     },
     {
       "name": "MEGA ドン・キホーテ Olympic 志村坂下店（仮称）",
