@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-26T10:14:13+09:00",
+  "updatetime": "2026-12-26T15:14:48+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -25078,6 +25078,20 @@
       "category": "買取専門店"
     },
     {
+      "name": "エコリング久喜テラレス店",
+      "prefecture": "埼玉県",
+      "city": "久喜市",
+      "opening_date": "2026-12-26",
+      "category": "買取専門店"
+    },
+    {
+      "name": "エコリング宮城の萩大通り店",
+      "prefecture": "宮城県",
+      "city": "仙台市若林区",
+      "opening_date": "2026-12-26",
+      "category": "買取専門店"
+    },
+    {
       "name": "スターバックス コーヒー ＪＲ高知駅店",
       "prefecture": "高知県",
       "city": "高知市",
@@ -26261,6 +26275,13 @@
       "category": "油そば専門店"
     },
     {
+      "name": "Flora Notis JILL STUART 大丸札幌店",
+      "prefecture": "北海道",
+      "city": "札幌市中央区",
+      "opening_date": "2027-01-22",
+      "category": "化粧品・フレグランス専門店"
+    },
+    {
       "name": "びっくりドンキー 姫路大津店",
       "prefecture": "兵庫県",
       "city": "姫路市",
@@ -26273,13 +26294,6 @@
       "city": "長岡京市",
       "opening_date": "2027-01-22",
       "category": "ホテル"
-    },
-    {
-      "name": "Flora Notis JILL STUART 大丸札幌店",
-      "prefecture": "北海道",
-      "city": "札幌市中央区",
-      "opening_date": "2027-01-22",
-      "category": "化粧品・フレグランス専門店"
     },
     {
       "name": "ZEAL BOXING FITNESS 天文館店",
