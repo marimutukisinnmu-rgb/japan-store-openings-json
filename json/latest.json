@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-26T08:13:43+09:00",
+  "updatetime": "2026-12-26T10:14:13+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -25139,6 +25139,13 @@
       "city": "帯広市",
       "opening_date": "2026-12-27",
       "category": "フィットネスジム"
+    },
+    {
+      "name": "DOOR TO GOLF 弁天町店",
+      "prefecture": "大阪府",
+      "city": "大阪市港区",
+      "opening_date": "2026-12-27",
+      "category": "完全個室型インドアゴルフ施設"
     },
     {
       "name": "季ららHarajuku",
