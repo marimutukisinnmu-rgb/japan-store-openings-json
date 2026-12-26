@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-27T02:19:03+09:00",
+  "updatetime": "2026-12-27T03:12:00+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -26198,6 +26198,13 @@
       "category": "スポーツ自転車専門店"
     },
     {
+      "name": "YUZU 両国店",
+      "prefecture": "東京都",
+      "city": "墨田区",
+      "opening_date": "2027-01-16",
+      "category": "パーソナルマシンピラティス"
+    },
+    {
       "name": "パルクール教室 PTvillage PARK 蒲田校",
       "prefecture": "東京都",
       "city": "大田区",
@@ -27101,11 +27108,25 @@
       "category": "家電量販店"
     },
     {
+      "name": "駿河屋 福岡小田部店",
+      "prefecture": "福岡県",
+      "city": "福岡市早良区",
+      "opening_date": "2027-03-24",
+      "category": "ホビー・中古品販売"
+    },
+    {
       "name": "駿河屋 MEGAドン・キホーテ長野店",
       "prefecture": "長野県",
       "city": "長野市",
       "opening_date": "2027-03-26",
       "category": "ホビー・アニメ雑貨・ゲーム"
+    },
+    {
+      "name": "薬膳料理「ZEN」",
+      "prefecture": "宮崎県",
+      "city": "児湯郡新富町",
+      "opening_date": "2027-03-26",
+      "category": "飲食店・薬膳料理"
     },
     {
       "name": "東横INN小樽駅前",
