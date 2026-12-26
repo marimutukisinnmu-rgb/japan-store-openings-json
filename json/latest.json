@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-26T17:18:36+09:00",
+  "updatetime": "2026-12-26T18:11:40+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -26184,6 +26184,13 @@
       "category": "スポーツ自転車専門店"
     },
     {
+      "name": "アクタス ゲートフロント久屋大通店",
+      "prefecture": "愛知県",
+      "city": "名古屋市中区",
+      "opening_date": "2027-01-15",
+      "category": "家具・インテリア・生活雑貨"
+    },
+    {
       "name": "パルクール教室 PTvillage PARK 蒲田校",
       "prefecture": "東京都",
       "city": "大田区",
@@ -26303,6 +26310,13 @@
       "category": "油そば専門店"
     },
     {
+      "name": "エアウィーヴ ゲートフロント久屋大通店",
+      "prefecture": "愛知県",
+      "city": "名古屋市中区",
+      "opening_date": "2027-01-21",
+      "category": "寝具専門店"
+    },
+    {
       "name": "Flora Notis JILL STUART 大丸札幌店",
       "prefecture": "北海道",
       "city": "札幌市中央区",
@@ -26357,6 +26371,13 @@
       "city": "長岡京市",
       "opening_date": "2027-01-22",
       "category": "ホテル"
+    },
+    {
+      "name": "松屋 姫路辻井店（松のや併設）",
+      "prefecture": "兵庫県",
+      "city": "姫路市",
+      "opening_date": "2027-01-22",
+      "category": "牛めし・とんかつ（松のや併設）"
     },
     {
       "name": "ZEAL BOXING FITNESS 天文館店",
@@ -26723,6 +26744,13 @@
       "category": "漫画公式15周年記念ポップアップ（2027-02-11〜2027-02-28）"
     },
     {
+      "name": "スガキヤ コーナン港北センター南店",
+      "prefecture": "神奈川県",
+      "city": "横浜市都筑区",
+      "opening_date": "2027-02-11",
+      "category": "ラーメン・ファストフード"
+    },
+    {
       "name": "ココス 仙台長町店",
       "prefecture": "宮城県",
       "city": "仙台市太白区",
@@ -26749,6 +26777,13 @@
       "city": "白馬村",
       "opening_date": "2027-02-16",
       "category": "宿泊施設"
+    },
+    {
+      "name": "スガキヤ ザ・ビッグエクストラ関店",
+      "prefecture": "岐阜県",
+      "city": "関市",
+      "opening_date": "2027-02-19",
+      "category": "ラーメン・ファストフード"
     },
     {
       "name": "BATTLE OF TOKYO 超東京拡張展2.0（博多マルイ）",
@@ -26952,6 +26987,13 @@
       "city": "中央区",
       "opening_date": "2027-03-12",
       "category": "ファッション・アパレル（オープン予定）"
+    },
+    {
+      "name": "スガキヤ マルイファミリー溝口店",
+      "prefecture": "神奈川県",
+      "city": "川崎市高津区",
+      "opening_date": "2027-03-18",
+      "category": "ラーメン・ファストフード"
     },
     {
       "name": "GREEN×EXPO 2027 GX ビレッジ店",
