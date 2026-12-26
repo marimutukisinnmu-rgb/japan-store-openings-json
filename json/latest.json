@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-27T00:17:15+09:00",
+  "updatetime": "2026-12-27T02:19:03+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -26289,6 +26289,13 @@
       "category": "餃子・居酒屋"
     },
     {
+      "name": "SMART GOLF 八王子西甲州街道店",
+      "prefecture": "東京都",
+      "city": "八王子市",
+      "opening_date": "2027-01-21",
+      "category": "インドアゴルフ練習場（2027-01-21プレオープン／2027-02-04グランドオープン）"
+    },
+    {
       "name": "エアウィーヴ ゲートフロント久屋大通店",
       "prefecture": "愛知県",
       "city": "名古屋市中区",
@@ -26387,6 +26394,13 @@
       "category": "ホテル"
     },
     {
+      "name": "SMART GOLF 石神井台ANNEX店",
+      "prefecture": "東京都",
+      "city": "練馬区",
+      "opening_date": "2027-01-23",
+      "category": "インドアゴルフ練習場（2027-01-23プレオープン／2027-02-06グランドオープン）"
+    },
+    {
       "name": "ZEAL BOXING FITNESS 天文館店",
       "prefecture": "鹿児島県",
       "city": "鹿児島市",
@@ -26455,6 +26469,13 @@
       "city": "名古屋市中区",
       "opening_date": "2027-01-27",
       "category": "期間限定キャラクターグッズ・ポップアップ（2027-01-27〜2027-02-02）"
+    },
+    {
+      "name": "SMART GOLF 新高円寺梅里松ノ木店",
+      "prefecture": "東京都",
+      "city": "杉並区",
+      "opening_date": "2027-01-27",
+      "category": "インドアゴルフ練習場（2027-01-27プレオープン／2027-02-10グランドオープン）"
     },
     {
       "name": "オーケー下新庄店",
@@ -26674,6 +26695,13 @@
       "category": "フィットネスクラブ"
     },
     {
+      "name": "SMART GOLF 桃山台二ノ切池公園前店",
+      "prefecture": "大阪府",
+      "city": "豊中市",
+      "opening_date": "2027-02-04",
+      "category": "インドアゴルフ練習場（2027-02-04プレオープン／2027-02-18グランドオープン）"
+    },
+    {
       "name": "THE GUNDAM BASE OSAKA（ガンダムベース大阪）",
       "prefecture": "大阪府",
       "city": "大阪市北区",
@@ -26695,6 +26723,13 @@
       "category": "ファミリーレストラン（リニューアル）"
     },
     {
+      "name": "SMART GOLF 戸田市役所南通り店",
+      "prefecture": "埼玉県",
+      "city": "戸田市",
+      "opening_date": "2027-02-06",
+      "category": "インドアゴルフ練習場（2027-02-06プレオープン／2027-02-20グランドオープン）"
+    },
+    {
       "name": "ビッグ・エー南大塚駅北口店",
       "prefecture": "埼玉県",
       "city": "川越市",
@@ -26707,6 +26742,13 @@
       "city": "長岡市",
       "opening_date": "2027-02-06",
       "category": "ホテル"
+    },
+    {
+      "name": "SMART GOLF PREMIUM 福島大淀南店",
+      "prefecture": "大阪府",
+      "city": "大阪市北区",
+      "opening_date": "2027-02-08",
+      "category": "インドアゴルフ練習場（2027-02-08プレオープン／2027-02-22グランドオープン）"
     },
     {
       "name": "unbilanc Aoyama",
@@ -26735,6 +26777,13 @@
       "city": "山形市",
       "opening_date": "2027-02-09",
       "category": "アミューズメントフィットネスクラブ"
+    },
+    {
+      "name": "SMART GOLF 沼袋駅北店",
+      "prefecture": "東京都",
+      "city": "中野区",
+      "opening_date": "2027-02-09",
+      "category": "インドアゴルフ練習場（2027-02-09プレオープン／2027-02-23グランドオープン）"
     },
     {
       "name": "家から逃げ出したい私が、うっかり憧れの大魔法使い様を買ってしまったら Jewel Tale Cafe（motto cafe 大阪店）",
