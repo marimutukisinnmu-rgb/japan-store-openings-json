@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-26T18:11:40+09:00",
+  "updatetime": "2026-12-26T21:11:22+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -24581,6 +24581,13 @@
       "category": "smallEVショールーム"
     },
     {
+      "name": "魚貝 とろぼっち 道玄坂",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "opening_date": "2026-12-24",
+      "category": "海鮮料理・和食・居酒屋"
+    },
+    {
       "name": "恵星 博多町中華",
       "prefecture": "福岡県",
       "city": "福岡市博多区",
@@ -26156,6 +26163,13 @@
       "category": "期間限定アニメ公式ポップアップ（2027-01-15〜2027-01-31）"
     },
     {
+      "name": "アクタス ゲートフロント久屋大通店",
+      "prefecture": "愛知県",
+      "city": "名古屋市中区",
+      "opening_date": "2027-01-15",
+      "category": "家具・インテリア・生活雑貨"
+    },
+    {
       "name": "カプセル楽局 学芸大学店",
       "prefecture": "東京都",
       "city": "目黒区",
@@ -26182,13 +26196,6 @@
       "city": "箕面市",
       "opening_date": "2027-01-15",
       "category": "スポーツ自転車専門店"
-    },
-    {
-      "name": "アクタス ゲートフロント久屋大通店",
-      "prefecture": "愛知県",
-      "city": "名古屋市中区",
-      "opening_date": "2027-01-15",
-      "category": "家具・インテリア・生活雑貨"
     },
     {
       "name": "パルクール教室 PTvillage PARK 蒲田校",
@@ -26282,6 +26289,13 @@
       "category": "餃子・居酒屋"
     },
     {
+      "name": "エアウィーヴ ゲートフロント久屋大通店",
+      "prefecture": "愛知県",
+      "city": "名古屋市中区",
+      "opening_date": "2027-01-21",
+      "category": "寝具専門店"
+    },
+    {
       "name": "こめらくのこめべん（東京ドームシティ ラクーア）",
       "prefecture": "東京都",
       "city": "文京区",
@@ -26308,13 +26322,6 @@
       "city": "大田区",
       "opening_date": "2027-01-21",
       "category": "油そば専門店"
-    },
-    {
-      "name": "エアウィーヴ ゲートフロント久屋大通店",
-      "prefecture": "愛知県",
-      "city": "名古屋市中区",
-      "opening_date": "2027-01-21",
-      "category": "寝具専門店"
     },
     {
       "name": "Flora Notis JILL STUART 大丸札幌店",
@@ -26366,18 +26373,18 @@
       "category": "ハンバーグレストラン"
     },
     {
-      "name": "東横INN京都長岡京",
-      "prefecture": "京都府",
-      "city": "長岡京市",
-      "opening_date": "2027-01-22",
-      "category": "ホテル"
-    },
-    {
       "name": "松屋 姫路辻井店（松のや併設）",
       "prefecture": "兵庫県",
       "city": "姫路市",
       "opening_date": "2027-01-22",
       "category": "牛めし・とんかつ（松のや併設）"
+    },
+    {
+      "name": "東横INN京都長岡京",
+      "prefecture": "京都府",
+      "city": "長岡京市",
+      "opening_date": "2027-01-22",
+      "category": "ホテル"
     },
     {
       "name": "ZEAL BOXING FITNESS 天文館店",
@@ -26737,18 +26744,18 @@
       "category": "アミューズメントフィットネスクラブ"
     },
     {
-      "name": "ホリミヤ15th POP UP SHOP（名古屋PARCO）",
-      "prefecture": "愛知県",
-      "city": "名古屋市中区",
-      "opening_date": "2027-02-11",
-      "category": "漫画公式15周年記念ポップアップ（2027-02-11〜2027-02-28）"
-    },
-    {
       "name": "スガキヤ コーナン港北センター南店",
       "prefecture": "神奈川県",
       "city": "横浜市都筑区",
       "opening_date": "2027-02-11",
       "category": "ラーメン・ファストフード"
+    },
+    {
+      "name": "ホリミヤ15th POP UP SHOP（名古屋PARCO）",
+      "prefecture": "愛知県",
+      "city": "名古屋市中区",
+      "opening_date": "2027-02-11",
+      "category": "漫画公式15周年記念ポップアップ（2027-02-11〜2027-02-28）"
     },
     {
       "name": "ココス 仙台長町店",
