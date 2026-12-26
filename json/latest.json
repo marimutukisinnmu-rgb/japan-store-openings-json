@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-27T05:16:04+09:00",
+  "updatetime": "2026-12-27T07:19:15+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -26861,6 +26861,13 @@
       "city": "関市",
       "opening_date": "2027-02-19",
       "category": "ラーメン・ファストフード"
+    },
+    {
+      "name": "ガチャガチャの森 アスティ大垣店",
+      "prefecture": "岐阜県",
+      "city": "大垣市",
+      "opening_date": "2027-02-19",
+      "category": "カプセルトイ専門店"
     },
     {
       "name": "BATTLE OF TOKYO 超東京拡張展2.0（博多マルイ）",
