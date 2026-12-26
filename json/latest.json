@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-26T21:11:22+09:00",
+  "updatetime": "2026-12-27T00:17:15+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -26674,6 +26674,13 @@
       "category": "フィットネスクラブ"
     },
     {
+      "name": "THE GUNDAM BASE OSAKA（ガンダムベース大阪）",
+      "prefecture": "大阪府",
+      "city": "大阪市北区",
+      "opening_date": "2027-02-05",
+      "category": "ホビー・アニメ雑貨・ゲーム"
+    },
+    {
       "name": "TOUGEN ANKI POP UP STORE（博多マルイ）",
       "prefecture": "福岡県",
       "city": "福岡市博多区",
@@ -26693,6 +26700,13 @@
       "city": "川越市",
       "opening_date": "2027-02-06",
       "category": "ディスカウントスーパー"
+    },
+    {
+      "name": "東横INN長岡駅前",
+      "prefecture": "新潟県",
+      "city": "長岡市",
+      "opening_date": "2027-02-06",
+      "category": "ホテル"
     },
     {
       "name": "unbilanc Aoyama",
@@ -26826,6 +26840,13 @@
       "city": "川越市",
       "opening_date": "2027-02-20",
       "category": "ディスカウントスーパー"
+    },
+    {
+      "name": "東横INN鶴岡駅",
+      "prefecture": "山形県",
+      "city": "鶴岡市",
+      "opening_date": "2027-02-20",
+      "category": "ホテル"
     },
     {
       "name": "MEGA ドン・キホーテ Olympic 千葉桜木店（仮称）",
@@ -27036,6 +27057,13 @@
       "city": "長野市",
       "opening_date": "2027-03-26",
       "category": "ホビー・アニメ雑貨・ゲーム"
+    },
+    {
+      "name": "東横INN小樽駅前",
+      "prefecture": "北海道",
+      "city": "小樽市",
+      "opening_date": "2027-03-29",
+      "category": "ホテル"
     },
     {
       "name": "BUKURO FOOD HALL",
