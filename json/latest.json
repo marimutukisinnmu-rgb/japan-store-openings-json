@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-27T14:15:02+09:00",
+  "updatetime": "2026-12-27T17:13:06+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -26282,6 +26282,13 @@
       "category": "期間限定漫画原画展（2027-01-16〜2027-01-31）"
     },
     {
+      "name": "セルフカフェ 今池店",
+      "prefecture": "愛知県",
+      "city": "名古屋市千種区",
+      "opening_date": "2027-01-16",
+      "category": "無人カフェ"
+    },
+    {
       "name": "三井住友銀行 永福町店",
       "prefecture": "東京都",
       "city": "杉並区",
@@ -26546,6 +26553,13 @@
       "city": "北九州市小倉北区",
       "opening_date": "2027-01-23",
       "category": "期間限定ゲームグッズ・展示ポップアップ（2027-01-23〜2027-01-31）"
+    },
+    {
+      "name": "セルフカフェ 知多半田駅前店",
+      "prefecture": "愛知県",
+      "city": "半田市",
+      "opening_date": "2027-01-23",
+      "category": "無人カフェ"
     },
     {
       "name": "Matcha Stand Tatamo Asakusa",
