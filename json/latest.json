@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-27T17:13:06+09:00",
+  "updatetime": "2026-12-27T20:12:10+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -25188,6 +25188,20 @@
       "city": "福山市",
       "opening_date": "2026-12-27",
       "category": "餃子・居酒屋"
+    },
+    {
+      "name": "Pilates Mirror 南浦和",
+      "prefecture": "埼玉県",
+      "city": "さいたま市南区",
+      "opening_date": "2026-12-27",
+      "category": "マシンピラティススタジオ"
+    },
+    {
+      "name": "ASTERA札幌スタジオ",
+      "prefecture": "北海道",
+      "city": "札幌市白石区",
+      "opening_date": "2026-12-27",
+      "category": "HYROX認定フィットネススタジオ"
     },
     {
       "name": "chocoZAP 岡崎百々西（女性専用）店",
