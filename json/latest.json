@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-27T20:12:10+09:00",
+  "updatetime": "2026-12-27T21:11:25+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -25029,6 +25029,13 @@
       "category": "オーダースーツ専門店"
     },
     {
+      "name": "Hair & Nail MITSUMARU（ヘアーアンドネイル ミツマル）",
+      "prefecture": "京都府",
+      "city": "京都市南区",
+      "opening_date": "2026-12-26",
+      "category": "美容室併設ネイルサロン"
+    },
+    {
       "name": "LifeFit 蕨駅前店",
       "prefecture": "埼玉県",
       "city": "蕨市",
@@ -25155,6 +25162,13 @@
       "category": "麻辣湯専門店"
     },
     {
+      "name": "ASTERA札幌スタジオ",
+      "prefecture": "北海道",
+      "city": "札幌市白石区",
+      "opening_date": "2026-12-27",
+      "category": "HYROX認定フィットネススタジオ"
+    },
+    {
       "name": "chocoZAP 帯広西21条南店",
       "prefecture": "北海道",
       "city": "帯広市",
@@ -25167,6 +25181,13 @@
       "city": "大阪市港区",
       "opening_date": "2026-12-27",
       "category": "完全個室型インドアゴルフ施設"
+    },
+    {
+      "name": "Pilates Mirror 南浦和",
+      "prefecture": "埼玉県",
+      "city": "さいたま市南区",
+      "opening_date": "2026-12-27",
+      "category": "マシンピラティススタジオ"
     },
     {
       "name": "季ららHarajuku",
@@ -25188,20 +25209,6 @@
       "city": "福山市",
       "opening_date": "2026-12-27",
       "category": "餃子・居酒屋"
-    },
-    {
-      "name": "Pilates Mirror 南浦和",
-      "prefecture": "埼玉県",
-      "city": "さいたま市南区",
-      "opening_date": "2026-12-27",
-      "category": "マシンピラティススタジオ"
-    },
-    {
-      "name": "ASTERA札幌スタジオ",
-      "prefecture": "北海道",
-      "city": "札幌市白石区",
-      "opening_date": "2026-12-27",
-      "category": "HYROX認定フィットネススタジオ"
     },
     {
       "name": "chocoZAP 岡崎百々西（女性専用）店",
@@ -26261,6 +26268,13 @@
       "category": "パーソナルマシンピラティス"
     },
     {
+      "name": "セルフカフェ 今池店",
+      "prefecture": "愛知県",
+      "city": "名古屋市千種区",
+      "opening_date": "2027-01-16",
+      "category": "無人カフェ"
+    },
+    {
       "name": "パルクール教室 PTvillage PARK 蒲田校",
       "prefecture": "東京都",
       "city": "大田区",
@@ -26294,13 +26308,6 @@
       "city": "福岡市博多区",
       "opening_date": "2027-01-16",
       "category": "期間限定漫画原画展（2027-01-16〜2027-01-31）"
-    },
-    {
-      "name": "セルフカフェ 今池店",
-      "prefecture": "愛知県",
-      "city": "名古屋市千種区",
-      "opening_date": "2027-01-16",
-      "category": "無人カフェ"
     },
     {
       "name": "三井住友銀行 永福町店",
@@ -26555,6 +26562,13 @@
       "category": "期間限定アニメ公式グッズ・ポップアップ（2027-01-23〜2027-01-31）"
     },
     {
+      "name": "セルフカフェ 知多半田駅前店",
+      "prefecture": "愛知県",
+      "city": "半田市",
+      "opening_date": "2027-01-23",
+      "category": "無人カフェ"
+    },
+    {
       "name": "ビッグ・エー新狭山駅南口店",
       "prefecture": "埼玉県",
       "city": "狭山市",
@@ -26567,13 +26581,6 @@
       "city": "北九州市小倉北区",
       "opening_date": "2027-01-23",
       "category": "期間限定ゲームグッズ・展示ポップアップ（2027-01-23〜2027-01-31）"
-    },
-    {
-      "name": "セルフカフェ 知多半田駅前店",
-      "prefecture": "愛知県",
-      "city": "半田市",
-      "opening_date": "2027-01-23",
-      "category": "無人カフェ"
     },
     {
       "name": "Matcha Stand Tatamo Asakusa",
