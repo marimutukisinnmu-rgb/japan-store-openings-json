@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-27T21:11:25+09:00",
+  "updatetime": "2026-12-27T22:14:18+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -27169,6 +27169,20 @@
       "city": "横浜市戸塚区",
       "opening_date": "2027-02-24",
       "category": "総合ディスカウントストア（業態転換・店名／開店予定日仮）"
+    },
+    {
+      "name": "Meld DINING",
+      "prefecture": "神奈川県",
+      "city": "鎌倉市",
+      "opening_date": "2027-02-28",
+      "category": "イタリアンダイニング"
+    },
+    {
+      "name": "Meld SUSHI",
+      "prefecture": "神奈川県",
+      "city": "鎌倉市",
+      "opening_date": "2027-02-28",
+      "category": "鮨処"
     },
     {
       "name": "ALBIENNE",
