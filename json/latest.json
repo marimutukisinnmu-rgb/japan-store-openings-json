@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-27T09:10:33+09:00",
+  "updatetime": "2026-12-27T11:19:50+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -25526,6 +25526,13 @@
       "category": "茶寮・酒寮（プレオープン2026-12-27〜2026-12-31）"
     },
     {
+      "name": "Bicerin GINZA",
+      "prefecture": "東京都",
+      "city": "中央区",
+      "opening_date": "2027-01-02",
+      "category": "焼菓子・ギフト販売（期間限定店舗）"
+    },
+    {
       "name": "Stray Kids WINTER POPUP STORE 2027（SHIBUYA109阿倍野店）",
       "prefecture": "大阪府",
       "city": "大阪市阿倍野区",
@@ -25923,6 +25930,20 @@
       "city": "倉敷市",
       "opening_date": "2027-01-09",
       "category": "カーコーティング・洗車専門店"
+    },
+    {
+      "name": "Kia PBV 沖縄",
+      "prefecture": "沖縄県",
+      "city": "島尻郡南風原町",
+      "opening_date": "2027-01-09",
+      "category": "自動車販売・サービス拠点（仮店舗）"
+    },
+    {
+      "name": "Kia PBV 名古屋東",
+      "prefecture": "愛知県",
+      "city": "愛知郡東郷町",
+      "opening_date": "2027-01-09",
+      "category": "自動車販売・サービス拠点"
     },
     {
       "name": "アニメ「ぼっち・ざ・ろっく！」ポップアップショップ～Winter 2026/2027～（ジーストア大阪）",
@@ -26469,6 +26490,13 @@
       "city": "長岡京市",
       "opening_date": "2027-01-22",
       "category": "ホテル"
+    },
+    {
+      "name": "INPEK FITNESS 24 大雄山駅前店",
+      "prefecture": "神奈川県",
+      "city": "南足柄市",
+      "opening_date": "2027-01-23",
+      "category": "24時間フィットネスジム"
     },
     {
       "name": "SMART GOLF 石神井台ANNEX店",
