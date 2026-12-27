@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-27T08:14:40+09:00",
+  "updatetime": "2026-12-27T09:10:33+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -25517,6 +25517,13 @@
       "city": "生駒市",
       "opening_date": "2027-01-01",
       "category": "眼鏡・補聴器販売店"
+    },
+    {
+      "name": "富士山抹茶－縁－",
+      "prefecture": "静岡県",
+      "city": "富士宮市",
+      "opening_date": "2027-01-01",
+      "category": "茶寮・酒寮（プレオープン2026-12-27〜2026-12-31）"
     },
     {
       "name": "Stray Kids WINTER POPUP STORE 2027（SHIBUYA109阿倍野店）",
