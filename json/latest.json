@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-28T13:11:13+09:00",
+  "updatetime": "2026-12-28T18:11:44+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -27449,6 +27449,20 @@
       "city": "豊島区",
       "opening_date": "2027-04-15",
       "category": "フードホール"
+    },
+    {
+      "name": "LAVAガーデン前橋店",
+      "prefecture": "群馬県",
+      "city": "前橋市",
+      "opening_date": "2027-03-01",
+      "category": "ホットヨガ・マシンピラティス"
+    },
+    {
+      "name": "LAVA前橋おおごモール店",
+      "prefecture": "群馬県",
+      "city": "前橋市",
+      "opening_date": "2027-03-01",
+      "category": "ホットヨガ・マシンピラティス"
     }
   ]
 }
