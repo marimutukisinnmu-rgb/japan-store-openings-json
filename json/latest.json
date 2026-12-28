@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-28T05:18:11+09:00",
+  "updatetime": "2026-12-28T09:18:45+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -27428,6 +27428,13 @@
       "city": "豊島区",
       "opening_date": "2027-04-15",
       "category": "フードホール"
+    },
+    {
+      "name": "麺屋 聖～kiyo～",
+      "prefecture": "大阪府",
+      "city": "大阪市都島区",
+      "opening_date": "2026-12-28",
+      "category": "醤油ラーメン専門店"
     }
   ]
 }
