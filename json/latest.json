@@ -27491,6 +27491,20 @@
       "city": "横浜市",
       "opening_date": "2027-01-01",
       "category": "トランクルーム"
+    },
+    {
+      "name": "スペラボ新宿上落合店",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "opening_date": "2027-01-01",
+      "category": "トランクルーム"
+    },
+    {
+      "name": "スペラボ府中緑町店",
+      "prefecture": "東京都",
+      "city": "府中市",
+      "opening_date": "2027-01-01",
+      "category": "トランクルーム"
     }
   ]
 }
