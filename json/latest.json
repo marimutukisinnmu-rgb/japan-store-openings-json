@@ -27470,6 +27470,27 @@
       "city": "春日市",
       "opening_date": "2027-01-01",
       "category": "トランクルーム"
+    },
+    {
+      "name": "スペラボ青山4丁目店",
+      "prefecture": "東京都",
+      "city": "港区",
+      "opening_date": "2027-01-01",
+      "category": "トランクルーム"
+    },
+    {
+      "name": "スペラボ横浜芹が谷店",
+      "prefecture": "神奈川県",
+      "city": "横浜市",
+      "opening_date": "2027-01-01",
+      "category": "トランクルーム"
+    },
+    {
+      "name": "スペラボ横浜新吉田東店",
+      "prefecture": "神奈川県",
+      "city": "横浜市",
+      "opening_date": "2027-01-01",
+      "category": "トランクルーム"
     }
   ]
 }
