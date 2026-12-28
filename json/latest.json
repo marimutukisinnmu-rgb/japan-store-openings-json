@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-29T01:16:36+09:00",
+  "updatetime": "2026-12-29T02:14:11+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -27547,6 +27547,20 @@
       "city": "新宿区",
       "opening_date": "2026-12-28",
       "category": "焼肉・冷麺"
+    },
+    {
+      "name": "アートホテル倉敷",
+      "prefecture": "岡山県",
+      "city": "倉敷市",
+      "opening_date": "2026-12-29",
+      "category": "ホテル（リブランド）"
+    },
+    {
+      "name": "コメダ珈琲店 高崎モントレー店",
+      "prefecture": "群馬県",
+      "city": "高崎市",
+      "opening_date": "2027-01-04",
+      "category": "喫茶店"
     }
   ]
 }
