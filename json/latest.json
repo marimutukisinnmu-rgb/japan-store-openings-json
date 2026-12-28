@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-28T18:11:44+09:00",
+  "updatetime": "2026-12-28T22:13:00+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -27512,6 +27512,27 @@
       "city": "姫路市",
       "opening_date": "2026-12-29",
       "category": "ファストフード"
+    },
+    {
+      "name": "Arlodge 白馬乗鞍",
+      "prefecture": "長野県",
+      "city": "小谷村",
+      "opening_date": "2026-12-28",
+      "category": "宿泊施設"
+    },
+    {
+      "name": "トランクデイズ物置 北越谷",
+      "prefecture": "埼玉県",
+      "city": "越谷市",
+      "opening_date": "2026-12-01",
+      "category": "トランクルーム・物置"
+    },
+    {
+      "name": "トランクデイズバイク 大和田2",
+      "prefecture": "埼玉県",
+      "city": "さいたま市見沼区",
+      "opening_date": "2026-12-17",
+      "category": "バイクガレージ・トランクルーム"
     }
   ]
 }
