@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-29T18:13:09+09:00",
+  "updatetime": "2026-12-29T19:13:46+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -10322,6 +10322,13 @@
       "category": "牛丼・定食（営業再開）"
     },
     {
+      "name": "睡眠整体 SLEEPY心斎橋",
+      "prefecture": "大阪府",
+      "city": "大阪市中央区",
+      "opening_date": "2026-11-16",
+      "category": "整体・睡眠整体"
+    },
+    {
       "name": "大あんまきの藤田屋",
       "prefecture": "静岡県",
       "city": "浜松市中央区",
@@ -10355,13 +10362,6 @@
       "city": "福岡市博多区",
       "opening_date": "2026-11-16",
       "category": "ラーメン店"
-    },
-    {
-      "name": "睡眠整体 SLEEPY心斎橋",
-      "prefecture": "大阪府",
-      "city": "大阪市中央区",
-      "opening_date": "2026-11-16",
-      "category": "整体・睡眠整体"
     },
     {
       "name": "chocoZAP 花川戸二丁目",
@@ -18603,6 +18603,13 @@
       "category": "韓国スキンケア直営店"
     },
     {
+      "name": "アイケアLaBo 西宮北口駅ナカ店",
+      "prefecture": "兵庫県",
+      "city": "西宮市",
+      "opening_date": "2026-12-07",
+      "category": "アイケア・整体"
+    },
+    {
       "name": "ヴィンテージウォッチ専門店「小路（komichi）」",
       "prefecture": "東京都",
       "city": "千代田区",
@@ -18638,6 +18645,13 @@
       "category": "買取専門店"
     },
     {
+      "name": "住友不動産芝公園ファーストビル無人決済コンビニ",
+      "prefecture": "東京都",
+      "city": "港区",
+      "opening_date": "2026-12-07",
+      "category": "無人決済コンビニ"
+    },
+    {
       "name": "小路（komichi）",
       "prefecture": "東京都",
       "city": "千代田区",
@@ -18657,20 +18671,6 @@
       "city": "渋谷区",
       "opening_date": "2026-12-07",
       "category": "居酒屋・博多料理"
-    },
-    {
-      "name": "アイケアLaBo 西宮北口駅ナカ店",
-      "prefecture": "兵庫県",
-      "city": "西宮市",
-      "opening_date": "2026-12-07",
-      "category": "アイケア・整体"
-    },
-    {
-      "name": "住友不動産芝公園ファーストビル無人決済コンビニ",
-      "prefecture": "東京都",
-      "city": "港区",
-      "opening_date": "2026-12-07",
-      "category": "無人決済コンビニ"
     },
     {
       "name": "chocoZAP 宇都宮泉が丘店",
@@ -18993,6 +18993,13 @@
       "city": "荒川区",
       "opening_date": "2026-12-09",
       "category": "インドアゴルフ練習場"
+    },
+    {
+      "name": "STUDIO IVY 徳島川内店",
+      "prefecture": "徳島県",
+      "city": "徳島市",
+      "opening_date": "2026-12-09",
+      "category": "パーソナルマシンピラティス"
     },
     {
       "name": "Sybilla BLACK（シビラ ブラック）西武池袋本店",
@@ -19588,13 +19595,6 @@
       "city": "中野区",
       "opening_date": "2026-12-09",
       "category": "惣菜・和食"
-    },
-    {
-      "name": "STUDIO IVY 徳島川内店",
-      "prefecture": "徳島県",
-      "city": "徳島市",
-      "opening_date": "2026-12-09",
-      "category": "パーソナルマシンピラティス"
     },
     {
       "name": "&TEAM CAFE～THE WOLF BUTLERS～（渋谷）",
@@ -21312,6 +21312,13 @@
       "category": "ホテル（新ブランド第1号施設）"
     },
     {
+      "name": "アイケアLaBo 町田店",
+      "prefecture": "東京都",
+      "city": "町田市",
+      "opening_date": "2026-12-15",
+      "category": "アイケア・整体"
+    },
+    {
       "name": "アフタヌーンティー・ティールーム（エスパル仙台）",
       "prefecture": "宮城県",
       "city": "仙台市青葉区",
@@ -21639,13 +21646,6 @@
       "city": "大阪市北区",
       "opening_date": "2026-12-15",
       "category": "餃子専門店・中華料理"
-    },
-    {
-      "name": "アイケアLaBo 町田店",
-      "prefecture": "東京都",
-      "city": "町田市",
-      "opening_date": "2026-12-15",
-      "category": "アイケア・整体"
     },
     {
       "name": "chocoZAP 行橋行事店",
@@ -23335,6 +23335,13 @@
       "category": "アミューズメント施設（クレーンゲーム専門店）"
     },
     {
+      "name": "ケイトステージラッシュ練馬店",
+      "prefecture": "東京都",
+      "city": "練馬区",
+      "opening_date": "2026-12-19",
+      "category": "まつ毛・眉毛サロン"
+    },
+    {
       "name": "ケンタッキーフライドチキン フジグラン広島店",
       "prefecture": "広島県",
       "city": "広島市中区",
@@ -23473,13 +23480,6 @@
       "city": "武蔵野市",
       "opening_date": "2026-12-19",
       "category": "和ベーグル専門店"
-    },
-    {
-      "name": "ケイトステージラッシュ練馬店",
-      "prefecture": "東京都",
-      "city": "練馬区",
-      "opening_date": "2026-12-19",
-      "category": "まつ毛・眉毛サロン"
     },
     {
       "name": "CARIÑITO OKINAWA | KOZA",
@@ -25680,6 +25680,13 @@
       "category": "中古車販売店"
     },
     {
+      "name": "スペラボコンテナ甲斐市島上条店",
+      "prefecture": "山梨県",
+      "city": "甲斐市",
+      "opening_date": "2027-01-01",
+      "category": "トランクルーム"
+    },
+    {
       "name": "スペラボコンテナ函館五稜郭店",
       "prefecture": "北海道",
       "city": "函館市",
@@ -25776,13 +25783,6 @@
       "city": "富士宮市",
       "opening_date": "2027-01-01",
       "category": "茶寮・酒寮（プレオープン2026-12-27〜2026-12-31）"
-    },
-    {
-      "name": "スペラボコンテナ甲斐市島上条店",
-      "prefecture": "山梨県",
-      "city": "甲斐市",
-      "opening_date": "2027-01-01",
-      "category": "トランクルーム"
     },
     {
       "name": "Bicerin GINZA",
@@ -27169,6 +27169,13 @@
       "city": "宮崎市",
       "opening_date": "2027-02-03",
       "category": "フィットネスクラブ"
+    },
+    {
+      "name": "トランクデイズ 緑区原山",
+      "prefecture": "埼玉県",
+      "city": "さいたま市緑区",
+      "opening_date": "2027-02-03",
+      "category": "トランクルーム"
     },
     {
       "name": "SMART GOLF 桃山台二ノ切池公園前店",
