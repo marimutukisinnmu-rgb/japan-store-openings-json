@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-29T06:20:00+09:00",
+  "updatetime": "2026-12-29T11:17:37+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -27582,6 +27582,20 @@
       "city": "福岡市中央区",
       "opening_date": "2027-01-03",
       "category": "ブランド品買取・販売"
+    },
+    {
+      "name": "TKP SHIBUYA LOUNGE",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "opening_date": "2026-12-28",
+      "category": "貸切イベントスペース"
+    },
+    {
+      "name": "TKP SHIBUYA SPACE",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "opening_date": "2026-12-28",
+      "category": "貸切イベントスペース"
     }
   ]
 }
