@@ -10357,6 +10357,13 @@
       "category": "ラーメン店"
     },
     {
+      "name": "睡眠整体 SLEEPY心斎橋",
+      "prefecture": "大阪府",
+      "city": "大阪市中央区",
+      "opening_date": "2026-11-16",
+      "category": "整体・睡眠整体"
+    },
+    {
       "name": "chocoZAP 花川戸二丁目",
       "prefecture": "東京都",
       "city": "台東区",
@@ -18652,6 +18659,13 @@
       "category": "居酒屋・博多料理"
     },
     {
+      "name": "アイケアLaBo 西宮北口駅ナカ店",
+      "prefecture": "兵庫県",
+      "city": "西宮市",
+      "opening_date": "2026-12-07",
+      "category": "アイケア・整体"
+    },
+    {
       "name": "chocoZAP 宇都宮泉が丘店",
       "prefecture": "栃木県",
       "city": "宇都宮市",
@@ -19567,6 +19581,13 @@
       "city": "中野区",
       "opening_date": "2026-12-09",
       "category": "惣菜・和食"
+    },
+    {
+      "name": "STUDIO IVY 徳島川内店",
+      "prefecture": "徳島県",
+      "city": "徳島市",
+      "opening_date": "2026-12-09",
+      "category": "パーソナルマシンピラティス"
     },
     {
       "name": "&TEAM CAFE～THE WOLF BUTLERS～（渋谷）",
@@ -21611,6 +21632,13 @@
       "city": "大阪市北区",
       "opening_date": "2026-12-15",
       "category": "餃子専門店・中華料理"
+    },
+    {
+      "name": "アイケアLaBo 町田店",
+      "prefecture": "東京都",
+      "city": "町田市",
+      "opening_date": "2026-12-15",
+      "category": "アイケア・整体"
     },
     {
       "name": "chocoZAP 行橋行事店",
