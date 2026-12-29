@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-30T04:14:35+09:00",
+  "updatetime": "2026-12-30T05:18:15+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -27764,6 +27764,13 @@
       "city": "豊島区",
       "opening_date": "2027-04-15",
       "category": "フードホール"
+    },
+    {
+      "name": "日の出食堂",
+      "prefecture": "群馬県",
+      "city": "佐波郡玉村町",
+      "opening_date": "2026-12-09",
+      "category": "定食・食堂"
     }
   ]
 }
