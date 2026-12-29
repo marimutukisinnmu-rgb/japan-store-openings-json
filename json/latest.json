@@ -22453,6 +22453,13 @@
       "category": "ホテル内フィットネス・レジャー施設"
     },
     {
+      "name": "YUM GELATO（ヤムジェラート）",
+      "prefecture": "沖縄県",
+      "city": "名護市",
+      "opening_date": "2026-12-18",
+      "category": "ジェラート・カフェ"
+    },
+    {
       "name": "ニトリ 宮古マリンコープDORA店",
       "prefecture": "岩手県",
       "city": "宮古市",
@@ -23571,6 +23578,13 @@
       "city": "名古屋市熱田区",
       "opening_date": "2026-12-21",
       "category": "ファミリーレストラン"
+    },
+    {
+      "name": "中華そばとめしSimple",
+      "prefecture": "愛媛県",
+      "city": "松山市",
+      "opening_date": "2026-12-21",
+      "category": "中華そば・飲食店"
     },
     {
       "name": "バイセル PESCA岡山店",
