@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-29T16:13:07+09:00",
+  "updatetime": "2026-12-29T17:19:06+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -23440,6 +23440,13 @@
       "category": "和ベーグル専門店"
     },
     {
+      "name": "ケイトステージラッシュ練馬店",
+      "prefecture": "東京都",
+      "city": "練馬区",
+      "opening_date": "2026-12-19",
+      "category": "まつ毛・眉毛サロン"
+    },
+    {
       "name": "CARIÑITO OKINAWA | KOZA",
       "prefecture": "沖縄県",
       "city": "沖縄市",
@@ -25734,6 +25741,13 @@
       "city": "富士宮市",
       "opening_date": "2027-01-01",
       "category": "茶寮・酒寮（プレオープン2026-12-27〜2026-12-31）"
+    },
+    {
+      "name": "スペラボコンテナ甲斐市島上条店",
+      "prefecture": "山梨県",
+      "city": "甲斐市",
+      "opening_date": "2027-01-01",
+      "category": "トランクルーム"
     },
     {
       "name": "Bicerin GINZA",
