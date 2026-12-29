@@ -23489,13 +23489,6 @@
       "category": "和ベーグル専門店"
     },
     {
-      "name": "CAFEDEMIA",
-      "prefecture": "福井県",
-      "city": "福井市",
-      "opening_date": "2026-12-20",
-      "category": "カフェ"
-    },
-    {
       "name": "CARIÑITO OKINAWA | KOZA",
       "prefecture": "沖縄県",
       "city": "沖縄市",
@@ -23606,6 +23599,13 @@
       "city": "名古屋市中村区",
       "opening_date": "2026-12-20",
       "category": "鶏専門居酒屋"
+    },
+    {
+      "name": "CAFEDEMIA",
+      "prefecture": "福井県",
+      "city": "福井市",
+      "opening_date": "2026-12-20",
+      "category": "カフェ"
     },
     {
       "name": "GOOD NEWS TABLE",
@@ -25281,20 +25281,6 @@
       "category": "マシンピラティススタジオ"
     },
     {
-      "name": "ダイコクドラッグ東新町店",
-      "prefecture": "愛知県",
-      "city": "名古屋市中区",
-      "opening_date": "2026-12-27",
-      "category": "ドラッグストア"
-    },
-    {
-      "name": "メジャーロード柏崎店",
-      "prefecture": "新潟県",
-      "city": "柏崎市",
-      "opening_date": "2026-12-27",
-      "category": "アミューズメント施設（ゲーム・カラオケ）"
-    },
-    {
       "name": "一日一宇.（イチジツイチウ）",
       "prefecture": "新潟県",
       "city": "南魚沼市",
@@ -25321,6 +25307,20 @@
       "city": "福山市",
       "opening_date": "2026-12-27",
       "category": "餃子・居酒屋"
+    },
+    {
+      "name": "メジャーロード柏崎店",
+      "prefecture": "新潟県",
+      "city": "柏崎市",
+      "opening_date": "2026-12-27",
+      "category": "アミューズメント施設（ゲーム・カラオケ）"
+    },
+    {
+      "name": "ダイコクドラッグ東新町店",
+      "prefecture": "愛知県",
+      "city": "名古屋市中区",
+      "opening_date": "2026-12-27",
+      "category": "ドラッグストア"
     },
     {
       "name": "Arlodge 白馬乗鞍",
@@ -25645,13 +25645,6 @@
       "category": "ラーメン店（移転オープン）"
     },
     {
-      "name": "SHOGUN PRIVATE RESIDENCE Shibuya Sakuragaoka",
-      "prefecture": "東京都",
-      "city": "渋谷区",
-      "opening_date": "2026-12-30",
-      "category": "ホテル・宿泊施設"
-    },
-    {
       "name": "イオンモール幕張新都心エキマエモール店",
       "prefecture": "千葉県",
       "city": "千葉市美浜区",
@@ -25706,6 +25699,13 @@
       "city": "葛飾区",
       "opening_date": "2026-12-30",
       "category": "フライドチキン・ファストフード"
+    },
+    {
+      "name": "SHOGUN PRIVATE RESIDENCE Shibuya Sakuragaoka",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "opening_date": "2026-12-30",
+      "category": "ホテル・宿泊施設"
     },
     {
       "name": "ガリバー弘前店",
