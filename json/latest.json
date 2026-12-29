@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-29T19:13:46+09:00",
+  "updatetime": "2026-12-29T20:17:14+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -25230,6 +25230,13 @@
       "city": "苫小牧市",
       "opening_date": "2026-12-26",
       "category": "麻辣湯専門店"
+    },
+    {
+      "name": "や台ずし 長崎住吉町",
+      "prefecture": "長崎県",
+      "city": "長崎市",
+      "opening_date": "2026-12-26",
+      "category": "寿司・居酒屋"
     },
     {
       "name": "ASTERA札幌スタジオ",
