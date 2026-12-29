@@ -27610,6 +27610,13 @@
       "city": "富士宮市",
       "opening_date": "2027-01-01",
       "category": "カフェ・抹茶専門店"
+    },
+    {
+      "name": "BLUENESS Copper Craft & Cafe",
+      "prefecture": "宮城県",
+      "city": "仙台市青葉区",
+      "opening_date": "2027-01-23",
+      "category": "カフェ・工芸体験"
     }
   ]
 }
