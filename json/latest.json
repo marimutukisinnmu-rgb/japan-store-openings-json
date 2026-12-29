@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-29T17:19:06+09:00",
+  "updatetime": "2026-12-29T18:13:09+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -18664,6 +18664,13 @@
       "city": "西宮市",
       "opening_date": "2026-12-07",
       "category": "アイケア・整体"
+    },
+    {
+      "name": "住友不動産芝公園ファーストビル無人決済コンビニ",
+      "prefecture": "東京都",
+      "city": "港区",
+      "opening_date": "2026-12-07",
+      "category": "無人決済コンビニ"
     },
     {
       "name": "chocoZAP 宇都宮泉が丘店",
