@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-30T17:19:54+09:00",
+  "updatetime": "2026-12-30T20:11:02+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -27813,6 +27813,13 @@
       "city": "田辺市",
       "opening_date": "2027-01-13",
       "category": "コンビニエンスストア"
+    },
+    {
+      "name": "GOLF．K 久宝寺口店",
+      "prefecture": "大阪府",
+      "city": "八尾市",
+      "opening_date": "2027-04-01",
+      "category": "インドアゴルフ練習場"
     }
   ]
 }
