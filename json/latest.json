@@ -27792,6 +27792,27 @@
       "city": "安城市",
       "opening_date": "2026-12-09",
       "category": "カフェ・和喫茶"
+    },
+    {
+      "name": "池袋二丁目平和通り",
+      "prefecture": "東京都",
+      "city": "豊島区",
+      "opening_date": "2027-01-13",
+      "category": "コンビニエンスストア"
+    },
+    {
+      "name": "岐阜県庁東",
+      "prefecture": "岐阜県",
+      "city": "岐阜市",
+      "opening_date": "2027-01-13",
+      "category": "コンビニエンスストア"
+    },
+    {
+      "name": "闘鶏神社前",
+      "prefecture": "和歌山県",
+      "city": "田辺市",
+      "opening_date": "2027-01-13",
+      "category": "コンビニエンスストア"
     }
   ]
 }
