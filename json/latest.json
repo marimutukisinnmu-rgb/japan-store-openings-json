@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-30T20:11:02+09:00",
+  "updatetime": "2026-12-31T08:18:54+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -19597,6 +19597,20 @@
       "category": "惣菜・和食"
     },
     {
+      "name": "日の出食堂",
+      "prefecture": "群馬県",
+      "city": "佐波郡玉村町",
+      "opening_date": "2026-12-09",
+      "category": "定食・食堂"
+    },
+    {
+      "name": "コメダ和喫茶おかげ庵 安城店",
+      "prefecture": "愛知県",
+      "city": "安城市",
+      "opening_date": "2026-12-09",
+      "category": "カフェ・和喫茶"
+    },
+    {
       "name": "&TEAM CAFE～THE WOLF BUTLERS～（渋谷）",
       "prefecture": "東京都",
       "city": "渋谷区",
@@ -25253,6 +25267,13 @@
       "category": "麻辣湯専門店"
     },
     {
+      "name": "クレーンマート千葉四街道店",
+      "prefecture": "千葉県",
+      "city": "四街道市",
+      "opening_date": "2026-12-26",
+      "category": "アミューズメント施設・クレーンゲーム専門店"
+    },
+    {
       "name": "ASTERA札幌スタジオ",
       "prefecture": "北海道",
       "city": "札幌市白石区",
@@ -26471,6 +26492,27 @@
       "category": "寿司"
     },
     {
+      "name": "池袋二丁目平和通り",
+      "prefecture": "東京都",
+      "city": "豊島区",
+      "opening_date": "2027-01-13",
+      "category": "コンビニエンスストア"
+    },
+    {
+      "name": "岐阜県庁東",
+      "prefecture": "岐阜県",
+      "city": "岐阜市",
+      "opening_date": "2027-01-13",
+      "category": "コンビニエンスストア"
+    },
+    {
+      "name": "闘鶏神社前",
+      "prefecture": "和歌山県",
+      "city": "田辺市",
+      "opening_date": "2027-01-13",
+      "category": "コンビニエンスストア"
+    },
+    {
       "name": "Identity V 第五人格 POP UP SHOP in ハンズ横浜店",
       "prefecture": "神奈川県",
       "city": "横浜市西区",
@@ -26609,6 +26651,13 @@
       "city": "福岡市博多区",
       "opening_date": "2027-01-16",
       "category": "期間限定漫画原画展（2027-01-16〜2027-01-31）"
+    },
+    {
+      "name": "ファイブボックスヘアー 西原店",
+      "prefecture": "広島県",
+      "city": "広島市安佐南区",
+      "opening_date": "2027-01-16",
+      "category": "美容室・ヘアカラー専門サロン"
     },
     {
       "name": "三井住友銀行 永福町店",
@@ -27262,6 +27311,13 @@
       "category": "ファミリーレストラン（リニューアル）"
     },
     {
+      "name": "Purse（パース） 有明ガーデン店",
+      "prefecture": "東京都",
+      "city": "江東区",
+      "opening_date": "2027-02-05",
+      "category": "ファンシー雑貨"
+    },
+    {
       "name": "SMART GOLF 戸田市役所南通り店",
       "prefecture": "埼玉県",
       "city": "戸田市",
@@ -27407,6 +27463,13 @@
       "city": "名古屋市中区",
       "opening_date": "2027-02-11",
       "category": "漫画公式15周年記念ポップアップ（2027-02-11〜2027-02-28）"
+    },
+    {
+      "name": "MACHAMON 有明ガーデン店",
+      "prefecture": "東京都",
+      "city": "江東区",
+      "opening_date": "2027-02-11",
+      "category": "日本産抹茶ドリンク・スイーツ"
     },
     {
       "name": "ココス 仙台長町店",
@@ -27696,6 +27759,13 @@
       "category": "ファッション・アパレル（オープン予定）"
     },
     {
+      "name": "セカンドストリート 有明ガーデン店",
+      "prefecture": "東京都",
+      "city": "江東区",
+      "opening_date": "2027-03-12",
+      "category": "中古衣料・服飾雑貨"
+    },
+    {
       "name": "スガキヤ マルイファミリー溝口店",
       "prefecture": "神奈川県",
       "city": "川崎市高津区",
@@ -27759,67 +27829,25 @@
       "category": "ホテル"
     },
     {
-      "name": "BUKURO FOOD HALL",
-      "prefecture": "東京都",
-      "city": "豊島区",
-      "opening_date": "2027-04-15",
-      "category": "フードホール"
-    },
-    {
-      "name": "日の出食堂",
-      "prefecture": "群馬県",
-      "city": "佐波郡玉村町",
-      "opening_date": "2026-12-09",
-      "category": "定食・食堂"
-    },
-    {
-      "name": "ファイブボックスヘアー 西原店",
-      "prefecture": "広島県",
-      "city": "広島市安佐南区",
-      "opening_date": "2027-01-16",
-      "category": "美容室・ヘアカラー専門サロン"
-    },
-    {
-      "name": "クレーンマート千葉四街道店",
-      "prefecture": "千葉県",
-      "city": "四街道市",
-      "opening_date": "2026-12-26",
-      "category": "アミューズメント施設・クレーンゲーム専門店"
-    },
-    {
-      "name": "コメダ和喫茶おかげ庵 安城店",
-      "prefecture": "愛知県",
-      "city": "安城市",
-      "opening_date": "2026-12-09",
-      "category": "カフェ・和喫茶"
-    },
-    {
-      "name": "池袋二丁目平和通り",
-      "prefecture": "東京都",
-      "city": "豊島区",
-      "opening_date": "2027-01-13",
-      "category": "コンビニエンスストア"
-    },
-    {
-      "name": "岐阜県庁東",
-      "prefecture": "岐阜県",
-      "city": "岐阜市",
-      "opening_date": "2027-01-13",
-      "category": "コンビニエンスストア"
-    },
-    {
-      "name": "闘鶏神社前",
-      "prefecture": "和歌山県",
-      "city": "田辺市",
-      "opening_date": "2027-01-13",
-      "category": "コンビニエンスストア"
-    },
-    {
       "name": "GOLF．K 久宝寺口店",
       "prefecture": "大阪府",
       "city": "八尾市",
       "opening_date": "2027-04-01",
       "category": "インドアゴルフ練習場"
+    },
+    {
+      "name": "キッズデンタル 有明ガーデン",
+      "prefecture": "東京都",
+      "city": "江東区",
+      "opening_date": "2027-04-01",
+      "category": "小児歯科"
+    },
+    {
+      "name": "BUKURO FOOD HALL",
+      "prefecture": "東京都",
+      "city": "豊島区",
+      "opening_date": "2027-04-15",
+      "category": "フードホール"
     }
   ]
 }
