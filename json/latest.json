@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-31T18:12:35+09:00",
+  "updatetime": "2026-12-31T22:13:10+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -27876,6 +27876,48 @@
       "city": "豊島区",
       "opening_date": "2027-04-15",
       "category": "フードホール"
+    },
+    {
+      "name": "八潮二丁目",
+      "prefecture": "埼玉県",
+      "city": "八潮市",
+      "opening_date": "2027-01-14",
+      "category": "コンビニエンスストア"
+    },
+    {
+      "name": "ＬＴＦ千葉富士見二丁目",
+      "prefecture": "千葉県",
+      "city": "千葉市中央区",
+      "opening_date": "2027-01-14",
+      "category": "コンビニエンスストア"
+    },
+    {
+      "name": "西八王子駅南口",
+      "prefecture": "東京都",
+      "city": "八王子市",
+      "opening_date": "2027-01-14",
+      "category": "コンビニエンスストア"
+    },
+    {
+      "name": "京成八広駅前",
+      "prefecture": "東京都",
+      "city": "墨田区",
+      "opening_date": "2027-01-14",
+      "category": "コンビニエンスストア"
+    },
+    {
+      "name": "堺北三国ヶ丘",
+      "prefecture": "大阪府",
+      "city": "堺市堺区",
+      "opening_date": "2027-01-14",
+      "category": "コンビニエンスストア"
+    },
+    {
+      "name": "筑紫駅西口",
+      "prefecture": "福岡県",
+      "city": "筑紫野市",
+      "opening_date": "2027-01-14",
+      "category": "コンビニエンスストア"
     }
   ]
 }
