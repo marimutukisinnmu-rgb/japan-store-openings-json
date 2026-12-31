@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-31T17:16:29+09:00",
+  "updatetime": "2026-12-31T18:12:35+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -19177,6 +19177,13 @@
       "category": "ナチュラルコスメ"
     },
     {
+      "name": "コメダ和喫茶おかげ庵 安城店",
+      "prefecture": "愛知県",
+      "city": "安城市",
+      "opening_date": "2026-12-09",
+      "category": "カフェ・和喫茶"
+    },
+    {
       "name": "コラージュガリャルダガランテ（アトレ中野）",
       "prefecture": "東京都",
       "city": "中野区",
@@ -19541,6 +19548,13 @@
       "category": "ラーメン"
     },
     {
+      "name": "日の出食堂",
+      "prefecture": "群馬県",
+      "city": "佐波郡玉村町",
+      "opening_date": "2026-12-09",
+      "category": "定食・食堂"
+    },
+    {
       "name": "富澤商店 アトレ中野店",
       "prefecture": "東京都",
       "city": "中野区",
@@ -19595,20 +19609,6 @@
       "city": "中野区",
       "opening_date": "2026-12-09",
       "category": "惣菜・和食"
-    },
-    {
-      "name": "日の出食堂",
-      "prefecture": "群馬県",
-      "city": "佐波郡玉村町",
-      "opening_date": "2026-12-09",
-      "category": "定食・食堂"
-    },
-    {
-      "name": "コメダ和喫茶おかげ庵 安城店",
-      "prefecture": "愛知県",
-      "city": "安城市",
-      "opening_date": "2026-12-09",
-      "category": "カフェ・和喫茶"
     },
     {
       "name": "&TEAM CAFE～THE WOLF BUTLERS～（渋谷）",
@@ -23503,6 +23503,13 @@
       "category": "和ベーグル専門店"
     },
     {
+      "name": "CAFEDEMIA",
+      "prefecture": "福井県",
+      "city": "福井市",
+      "opening_date": "2026-12-20",
+      "category": "カフェ"
+    },
+    {
       "name": "CARIÑITO OKINAWA | KOZA",
       "prefecture": "沖縄県",
       "city": "沖縄市",
@@ -23613,13 +23620,6 @@
       "city": "名古屋市中村区",
       "opening_date": "2026-12-20",
       "category": "鶏専門居酒屋"
-    },
-    {
-      "name": "CAFEDEMIA",
-      "prefecture": "福井県",
-      "city": "福井市",
-      "opening_date": "2026-12-20",
-      "category": "カフェ"
     },
     {
       "name": "GOOD NEWS TABLE",
@@ -25204,6 +25204,13 @@
       "category": "買取専門店"
     },
     {
+      "name": "クレーンマート千葉四街道店",
+      "prefecture": "千葉県",
+      "city": "四街道市",
+      "opening_date": "2026-12-26",
+      "category": "アミューズメント施設・クレーンゲーム専門店"
+    },
+    {
       "name": "スターバックス コーヒー ＪＲ高知駅店",
       "prefecture": "高知県",
       "city": "高知市",
@@ -25267,13 +25274,6 @@
       "category": "麻辣湯専門店"
     },
     {
-      "name": "クレーンマート千葉四街道店",
-      "prefecture": "千葉県",
-      "city": "四街道市",
-      "opening_date": "2026-12-26",
-      "category": "アミューズメント施設・クレーンゲーム専門店"
-    },
-    {
       "name": "ASTERA札幌スタジオ",
       "prefecture": "北海道",
       "city": "札幌市白石区",
@@ -25302,6 +25302,20 @@
       "category": "マシンピラティススタジオ"
     },
     {
+      "name": "ダイコクドラッグ東新町店",
+      "prefecture": "愛知県",
+      "city": "名古屋市中区",
+      "opening_date": "2026-12-27",
+      "category": "ドラッグストア"
+    },
+    {
+      "name": "メジャーロード柏崎店",
+      "prefecture": "新潟県",
+      "city": "柏崎市",
+      "opening_date": "2026-12-27",
+      "category": "アミューズメント施設（ゲーム・カラオケ）"
+    },
+    {
       "name": "一日一宇.（イチジツイチウ）",
       "prefecture": "新潟県",
       "city": "南魚沼市",
@@ -25328,20 +25342,6 @@
       "city": "福山市",
       "opening_date": "2026-12-27",
       "category": "餃子・居酒屋"
-    },
-    {
-      "name": "メジャーロード柏崎店",
-      "prefecture": "新潟県",
-      "city": "柏崎市",
-      "opening_date": "2026-12-27",
-      "category": "アミューズメント施設（ゲーム・カラオケ）"
-    },
-    {
-      "name": "ダイコクドラッグ東新町店",
-      "prefecture": "愛知県",
-      "city": "名古屋市中区",
-      "opening_date": "2026-12-27",
-      "category": "ドラッグストア"
     },
     {
       "name": "Arlodge 白馬乗鞍",
@@ -25547,6 +25547,13 @@
       "category": "もつ鍋・鉄板焼肉店"
     },
     {
+      "name": "回転しゃぶしゃぶ 鍋一番 宗右衛門町店",
+      "prefecture": "大阪府",
+      "city": "大阪市中央区",
+      "opening_date": "2026-12-28",
+      "category": "しゃぶしゃぶ・鍋料理店"
+    },
+    {
       "name": "京都北白川ラーメン魁力屋 さいたま大戸店",
       "prefecture": "埼玉県",
       "city": "さいたま市中央区",
@@ -25587,13 +25594,6 @@
       "city": "大阪市都島区",
       "opening_date": "2026-12-28",
       "category": "醤油ラーメン専門店"
-    },
-    {
-      "name": "回転しゃぶしゃぶ 鍋一番 宗右衛門町店",
-      "prefecture": "大阪府",
-      "city": "大阪市中央区",
-      "opening_date": "2026-12-28",
-      "category": "しゃぶしゃぶ・鍋料理店"
     },
     {
       "name": "アートホテル倉敷",
@@ -25666,11 +25666,32 @@
       "category": "フライドチキン・ファストフード"
     },
     {
+      "name": "大衆酒場さんま 梅田中通り店",
+      "prefecture": "大阪府",
+      "city": "大阪市北区",
+      "opening_date": "2026-12-29",
+      "category": "居酒屋"
+    },
+    {
       "name": "麺屋武蔵 道貫",
       "prefecture": "東京都",
       "city": "港区",
       "opening_date": "2026-12-29",
       "category": "ラーメン店（移転オープン）"
+    },
+    {
+      "name": "Cafe&Bar 潮合",
+      "prefecture": "兵庫県",
+      "city": "加古川市",
+      "opening_date": "2026-12-30",
+      "category": "カフェ・バー"
+    },
+    {
+      "name": "SHOGUN PRIVATE RESIDENCE Shibuya Sakuragaoka",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "opening_date": "2026-12-30",
+      "category": "ホテル・宿泊施設"
     },
     {
       "name": "イオンモール幕張新都心エキマエモール店",
@@ -25727,20 +25748,6 @@
       "city": "葛飾区",
       "opening_date": "2026-12-30",
       "category": "フライドチキン・ファストフード"
-    },
-    {
-      "name": "SHOGUN PRIVATE RESIDENCE Shibuya Sakuragaoka",
-      "prefecture": "東京都",
-      "city": "渋谷区",
-      "opening_date": "2026-12-30",
-      "category": "ホテル・宿泊施設"
-    },
-    {
-      "name": "Cafe&Bar 潮合",
-      "prefecture": "兵庫県",
-      "city": "加古川市",
-      "opening_date": "2026-12-30",
-      "category": "カフェ・バー"
     },
     {
       "name": "ガリバー弘前店",
@@ -25846,6 +25853,13 @@
       "city": "福岡市東区",
       "opening_date": "2027-01-01",
       "category": "トランクルーム"
+    },
+    {
+      "name": "パーソナルジムReViNa(レビナ)花小金井店",
+      "prefecture": "東京都",
+      "city": "小平市",
+      "opening_date": "2027-01-01",
+      "category": "パーソナルジム"
     },
     {
       "name": "眼鏡市場 イオンモール奈良登美ヶ丘店",
@@ -26492,6 +26506,27 @@
       "category": "生活支援・住宅メンテナンスサービス"
     },
     {
+      "name": "岐阜県庁東",
+      "prefecture": "岐阜県",
+      "city": "岐阜市",
+      "opening_date": "2027-01-13",
+      "category": "コンビニエンスストア"
+    },
+    {
+      "name": "池袋二丁目平和通り",
+      "prefecture": "東京都",
+      "city": "豊島区",
+      "opening_date": "2027-01-13",
+      "category": "コンビニエンスストア"
+    },
+    {
+      "name": "闘鶏神社前",
+      "prefecture": "和歌山県",
+      "city": "田辺市",
+      "opening_date": "2027-01-13",
+      "category": "コンビニエンスストア"
+    },
+    {
       "name": "勉強カフェ本厚木スタジオ",
       "prefecture": "神奈川県",
       "city": "厚木市",
@@ -26504,27 +26539,6 @@
       "city": "台東区",
       "opening_date": "2027-01-13",
       "category": "寿司"
-    },
-    {
-      "name": "池袋二丁目平和通り",
-      "prefecture": "東京都",
-      "city": "豊島区",
-      "opening_date": "2027-01-13",
-      "category": "コンビニエンスストア"
-    },
-    {
-      "name": "岐阜県庁東",
-      "prefecture": "岐阜県",
-      "city": "岐阜市",
-      "opening_date": "2027-01-13",
-      "category": "コンビニエンスストア"
-    },
-    {
-      "name": "闘鶏神社前",
-      "prefecture": "和歌山県",
-      "city": "田辺市",
-      "opening_date": "2027-01-13",
-      "category": "コンビニエンスストア"
     },
     {
       "name": "Identity V 第五人格 POP UP SHOP in ハンズ横浜店",
@@ -26639,6 +26653,13 @@
       "category": "パルクール教室（プレオープン。グランドオープン2027-02-02）"
     },
     {
+      "name": "ファイブボックスヘアー 西原店",
+      "prefecture": "広島県",
+      "city": "広島市安佐南区",
+      "opening_date": "2027-01-16",
+      "category": "美容室・ヘアカラー専門サロン"
+    },
+    {
       "name": "ホリミヤ15th POP UP SHOP（博多マルイ）",
       "prefecture": "福岡県",
       "city": "福岡市博多区",
@@ -26665,13 +26686,6 @@
       "city": "福岡市博多区",
       "opening_date": "2027-01-16",
       "category": "期間限定漫画原画展（2027-01-16〜2027-01-31）"
-    },
-    {
-      "name": "ファイブボックスヘアー 西原店",
-      "prefecture": "広島県",
-      "city": "広島市安佐南区",
-      "opening_date": "2027-01-16",
-      "category": "美容室・ヘアカラー専門サロン"
     },
     {
       "name": "三井住友銀行 永福町店",
@@ -27304,6 +27318,13 @@
       "category": "インドアゴルフ練習場（2027-02-04プレオープン／2027-02-18グランドオープン）"
     },
     {
+      "name": "Purse（パース） 有明ガーデン店",
+      "prefecture": "東京都",
+      "city": "江東区",
+      "opening_date": "2027-02-05",
+      "category": "ファンシー雑貨"
+    },
+    {
       "name": "THE GUNDAM BASE OSAKA（ガンダムベース大阪）",
       "prefecture": "大阪府",
       "city": "大阪市北区",
@@ -27323,13 +27344,6 @@
       "city": "横浜市緑区",
       "opening_date": "2027-02-05",
       "category": "ファミリーレストラン（リニューアル）"
-    },
-    {
-      "name": "Purse（パース） 有明ガーデン店",
-      "prefecture": "東京都",
-      "city": "江東区",
-      "opening_date": "2027-02-05",
-      "category": "ファンシー雑貨"
     },
     {
       "name": "SMART GOLF 戸田市役所南通り店",
@@ -27465,6 +27479,13 @@
       "category": "アミューズメントフィットネスクラブ"
     },
     {
+      "name": "MACHAMON 有明ガーデン店",
+      "prefecture": "東京都",
+      "city": "江東区",
+      "opening_date": "2027-02-11",
+      "category": "日本産抹茶ドリンク・スイーツ"
+    },
+    {
       "name": "スガキヤ コーナン港北センター南店",
       "prefecture": "神奈川県",
       "city": "横浜市都筑区",
@@ -27477,13 +27498,6 @@
       "city": "名古屋市中区",
       "opening_date": "2027-02-11",
       "category": "漫画公式15周年記念ポップアップ（2027-02-11〜2027-02-28）"
-    },
-    {
-      "name": "MACHAMON 有明ガーデン店",
-      "prefecture": "東京都",
-      "city": "江東区",
-      "opening_date": "2027-02-11",
-      "category": "日本産抹茶ドリンク・スイーツ"
     },
     {
       "name": "ココス 仙台長町店",
@@ -27862,13 +27876,6 @@
       "city": "豊島区",
       "opening_date": "2027-04-15",
       "category": "フードホール"
-    },
-    {
-      "name": "大衆酒場さんま 梅田中通り店",
-      "prefecture": "大阪府",
-      "city": "大阪市北区",
-      "opening_date": "2026-12-29",
-      "category": "居酒屋"
     }
   ]
 }
