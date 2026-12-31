@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-31T13:10:29+09:00",
+  "updatetime": "2026-12-31T17:16:29+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -27862,6 +27862,13 @@
       "city": "豊島区",
       "opening_date": "2027-04-15",
       "category": "フードホール"
+    },
+    {
+      "name": "大衆酒場さんま 梅田中通り店",
+      "prefecture": "大阪府",
+      "city": "大阪市北区",
+      "opening_date": "2026-12-29",
+      "category": "居酒屋"
     }
   ]
 }
