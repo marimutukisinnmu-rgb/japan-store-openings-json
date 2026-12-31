@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2026-12-31T08:18:54+09:00",
+  "updatetime": "2026-12-31T12:17:12+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -25727,6 +25727,13 @@
       "city": "渋谷区",
       "opening_date": "2026-12-30",
       "category": "ホテル・宿泊施設"
+    },
+    {
+      "name": "Cafe&Bar 潮合",
+      "prefecture": "兵庫県",
+      "city": "加古川市",
+      "opening_date": "2026-12-30",
+      "category": "カフェ・バー"
     },
     {
       "name": "ガリバー弘前店",
