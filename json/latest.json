@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2027-01-01T02:10:42+09:00",
+  "updatetime": "2027-01-01T09:19:17+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -26014,6 +26014,13 @@
       "city": "宝塚市",
       "opening_date": "2027-01-05",
       "category": "買取専門店"
+    },
+    {
+      "name": "DAON ON CAFE",
+      "prefecture": "福岡県",
+      "city": "福岡市中央区",
+      "opening_date": "2027-01-05",
+      "category": "韓国カフェ"
     },
     {
       "name": "chocoZAP 八王子明神町四丁目（女性専用）店",
