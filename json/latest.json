@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2027-01-02T00:12:12+09:00",
+  "updatetime": "2027-01-02T04:12:34+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -28072,6 +28072,13 @@
       "city": "小平市",
       "opening_date": "2027-01-23",
       "category": "住宅リフォームショールーム"
+    },
+    {
+      "name": "H.P.FRANCE Boutique 西宮店",
+      "prefecture": "兵庫県",
+      "city": "西宮市",
+      "opening_date": "2027-01-02",
+      "category": "ファッション（リニューアル）"
     }
   ]
 }
