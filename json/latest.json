@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2027-01-01T14:15:15+09:00",
+  "updatetime": "2027-01-01T15:14:32+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -28002,6 +28002,48 @@
       "city": "高崎市",
       "opening_date": "2027-01-15",
       "category": "パーソナルジム"
+    },
+    {
+      "name": "ローソン 袋井高尾",
+      "prefecture": "静岡県",
+      "city": "袋井市",
+      "opening_date": "2027-01-15",
+      "category": "コンビニ"
+    },
+    {
+      "name": "ローソン 三島徳倉二丁目",
+      "prefecture": "静岡県",
+      "city": "三島市",
+      "opening_date": "2027-01-15",
+      "category": "コンビニ"
+    },
+    {
+      "name": "ローソン 宝塚小林駅前",
+      "prefecture": "兵庫県",
+      "city": "宝塚市",
+      "opening_date": "2027-01-15",
+      "category": "コンビニ"
+    },
+    {
+      "name": "ローソン 尼崎神田中通四丁目",
+      "prefecture": "兵庫県",
+      "city": "尼崎市",
+      "opening_date": "2027-01-15",
+      "category": "コンビニ"
+    },
+    {
+      "name": "ローソン 宇部港町二丁目",
+      "prefecture": "山口県",
+      "city": "宇部市",
+      "opening_date": "2027-01-15",
+      "category": "コンビニ"
+    },
+    {
+      "name": "ローソン 新居浜泉池町",
+      "prefecture": "愛媛県",
+      "city": "新居浜市",
+      "opening_date": "2027-01-15",
+      "category": "コンビニ"
     }
   ]
 }
