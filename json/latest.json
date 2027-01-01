@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2027-01-02T07:10:41+09:00",
+  "updatetime": "2027-01-02T08:19:21+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -26056,6 +26056,20 @@
       "city": "鎌倉市",
       "opening_date": "2027-01-04",
       "category": "ホットヨガ・マシンピラティス（拡大リニューアル）"
+    },
+    {
+      "name": "Rintosull池下店",
+      "prefecture": "愛知県",
+      "city": "名古屋市千種区",
+      "opening_date": "2027-01-04",
+      "category": "マシンピラティススタジオ"
+    },
+    {
+      "name": "Rintosull イオンタウン加古川店",
+      "prefecture": "兵庫県",
+      "city": "加古川市",
+      "opening_date": "2027-01-04",
+      "category": "マシンピラティススタジオ"
     },
     {
       "name": "あまいちベリーパーク仙台泉",
