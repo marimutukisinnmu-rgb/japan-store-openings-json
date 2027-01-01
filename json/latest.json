@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2027-01-02T04:12:34+09:00",
+  "updatetime": "2027-01-02T07:10:41+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -25967,6 +25967,13 @@
       "category": "期間限定公式グッズ・ポップアップ（2027-01-02〜2027-01-24）"
     },
     {
+      "name": "H.P.FRANCE Boutique 西宮店",
+      "prefecture": "兵庫県",
+      "city": "西宮市",
+      "opening_date": "2027-01-02",
+      "category": "ファッション（リニューアル）"
+    },
+    {
       "name": "『黒子のバスケ』ぶらっと食べ歩き POP UP SHOP＆CAFE in Tree Village（大阪）",
       "prefecture": "大阪府",
       "city": "大阪市北区",
@@ -25986,6 +25993,20 @@
       "city": "福岡市中央区",
       "opening_date": "2027-01-03",
       "category": "ブランド品買取・販売"
+    },
+    {
+      "name": "森のエントリーキャンパス FOREST DOOR",
+      "prefecture": "兵庫県",
+      "city": "丹波市",
+      "opening_date": "2027-01-03",
+      "category": "複合交流施設（リニューアル）"
+    },
+    {
+      "name": "POLA THE BEAUTY ららぽーと立川立飛店",
+      "prefecture": "東京都",
+      "city": "立川市",
+      "opening_date": "2027-01-03",
+      "category": "エステ・化粧品（リニューアル）"
     },
     {
       "name": "コメダ珈琲店 高崎モントレー店",
@@ -26021,6 +26042,13 @@
       "city": "神戸市灘区",
       "opening_date": "2027-01-04",
       "category": "パティスリー"
+    },
+    {
+      "name": "Rintosull 伏見桃山店",
+      "prefecture": "京都府",
+      "city": "京都市伏見区",
+      "opening_date": "2027-01-04",
+      "category": "マシンピラティススタジオ"
     },
     {
       "name": "あまいちベリーパーク仙台泉",
@@ -27150,6 +27178,13 @@
       "category": "期間限定ゲームグッズ・展示ポップアップ（2027-01-23〜2027-01-31）"
     },
     {
+      "name": "ニッカホーム 西東京ショールーム",
+      "prefecture": "東京都",
+      "city": "小平市",
+      "opening_date": "2027-01-23",
+      "category": "住宅リフォームショールーム"
+    },
+    {
       "name": "三井住友銀行 取手店",
       "prefecture": "茨城県",
       "city": "取手市",
@@ -28065,20 +28100,6 @@
       "city": "豊島区",
       "opening_date": "2027-04-15",
       "category": "フードホール"
-    },
-    {
-      "name": "ニッカホーム 西東京ショールーム",
-      "prefecture": "東京都",
-      "city": "小平市",
-      "opening_date": "2027-01-23",
-      "category": "住宅リフォームショールーム"
-    },
-    {
-      "name": "H.P.FRANCE Boutique 西宮店",
-      "prefecture": "兵庫県",
-      "city": "西宮市",
-      "opening_date": "2027-01-02",
-      "category": "ファッション（リニューアル）"
     }
   ]
 }
