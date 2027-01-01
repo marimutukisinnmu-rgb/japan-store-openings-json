@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2027-01-01T11:12:17+09:00",
+  "updatetime": "2027-01-01T12:13:59+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -27946,6 +27946,55 @@
       "city": "新宿区",
       "opening_date": "2027-01-28",
       "category": "ラーメン店"
+    },
+    {
+      "name": "CitYsmart(シティーズマート) 青山一丁目店",
+      "prefecture": "東京都",
+      "city": "港区",
+      "opening_date": "2027-01-26",
+      "category": "スーパー"
+    },
+    {
+      "name": "パーソナルジムReViNa(レビナ)朝霞台店",
+      "prefecture": "埼玉県",
+      "city": "朝霞市",
+      "opening_date": "2027-01-01",
+      "category": "パーソナルジム"
+    },
+    {
+      "name": "パーソナルジムReViNa(レビナ)上永谷店",
+      "prefecture": "神奈川県",
+      "city": "横浜市港南区",
+      "opening_date": "2027-01-01",
+      "category": "パーソナルジム"
+    },
+    {
+      "name": "パーソナルジムReViNa(レビナ)西院店",
+      "prefecture": "京都府",
+      "city": "京都市中京区",
+      "opening_date": "2027-01-01",
+      "category": "パーソナルジム"
+    },
+    {
+      "name": "パーソナルジムReViNa(レビナ)日野店",
+      "prefecture": "東京都",
+      "city": "日野市",
+      "opening_date": "2027-01-01",
+      "category": "パーソナルジム"
+    },
+    {
+      "name": "パーソナルジムReViNa(レビナ)掛川店",
+      "prefecture": "静岡県",
+      "city": "掛川市",
+      "opening_date": "2027-01-01",
+      "category": "パーソナルジム"
+    },
+    {
+      "name": "パーソナルジムReViNa(レビナ)弘明寺店",
+      "prefecture": "神奈川県",
+      "city": "横浜市南区",
+      "opening_date": "2027-01-01",
+      "category": "パーソナルジム"
     }
   ]
 }
