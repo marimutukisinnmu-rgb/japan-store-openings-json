@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2027-01-01T09:19:17+09:00",
+  "updatetime": "2027-01-01T11:12:17+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -27939,6 +27939,13 @@
       "city": "豊島区",
       "opening_date": "2027-04-15",
       "category": "フードホール"
+    },
+    {
+      "name": "一蘭 新宿歌舞伎町店別館",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "opening_date": "2027-01-28",
+      "category": "ラーメン店"
     }
   ]
 }
