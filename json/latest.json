@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2027-01-01T12:13:59+09:00",
+  "updatetime": "2027-01-01T14:15:15+09:00",
   "items": [
     {
       "name": "gashacoco 平安堂東和田",
@@ -27994,6 +27994,13 @@
       "prefecture": "神奈川県",
       "city": "横浜市南区",
       "opening_date": "2027-01-01",
+      "category": "パーソナルジム"
+    },
+    {
+      "name": "パーソナルジムReViNa(レビナ)高崎店",
+      "prefecture": "群馬県",
+      "city": "高崎市",
+      "opening_date": "2027-01-15",
       "category": "パーソナルジム"
     }
   ]
