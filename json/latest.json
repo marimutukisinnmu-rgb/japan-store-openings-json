@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2027-01-02T11:19:00+09:00",
+  "updatetime": "2027-01-02T12:16:34+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -4967,6 +4967,13 @@
       "category": "100円ショップ（リニューアル）"
     },
     {
+      "name": "Cotopaxi MARUNOUCHI",
+      "prefecture": "東京都",
+      "city": "千代田区",
+      "opening_date": "2026-10-30",
+      "category": "アウトドア用品・ファッション"
+    },
+    {
       "name": "PRESS BUTTER SAND 名古屋栄三越店（移転リニューアル）",
       "prefecture": "愛知県",
       "city": "名古屋市中区",
@@ -5266,6 +5273,13 @@
       "city": "札幌市中央区",
       "opening_date": "2026-10-31",
       "category": "期間限定ポップアップ（ライフスタイル・アパレル）"
+    },
+    {
+      "name": "歓宿縁 聚 TSUDOI",
+      "prefecture": "福井県",
+      "city": "吉田郡永平寺町",
+      "opening_date": "2026-10-31",
+      "category": "宿泊施設・貸切ヴィラ"
     },
     {
       "name": "FiT24 春日井店",
@@ -5784,6 +5798,13 @@
       "city": "直方市",
       "opening_date": "2026-11-02",
       "category": "買取専門店"
+    },
+    {
+      "name": "セルフカフェ 安城駅店",
+      "prefecture": "愛知県",
+      "city": "安城市",
+      "opening_date": "2026-11-02",
+      "category": "無人カフェ・ワークスペース"
     },
     {
       "name": "merippa（collex名古屋店・タカシマヤ ゲートタワーモール）",
