@@ -1,7 +1,7 @@
 {
   "period": "2026-09-04/2027-04-15",
   "scope": "Japan",
-  "updatetime": "2027-01-02T10:19:10+09:00",
+  "updatetime": "2027-01-02T11:19:00+09:00",
   "items": [
     {
       "name": "ソプラ銀座 大宮店",
@@ -21662,6 +21662,13 @@
       "category": "パーソナルジム"
     },
     {
+      "name": "日影茶屋 菓子舗 逗子駅前店",
+      "prefecture": "神奈川県",
+      "city": "逗子市",
+      "opening_date": "2026-12-15",
+      "category": "和菓子・スイーツ"
+    },
+    {
       "name": "chocoZAP 東別院店",
       "prefecture": "愛知県",
       "city": "名古屋市中区",
@@ -26856,6 +26863,13 @@
       "category": "コンビニ"
     },
     {
+      "name": "ストレッチアヴニール久宝寺店",
+      "prefecture": "大阪府",
+      "city": "八尾市",
+      "opening_date": "2027-01-15",
+      "category": "ストレッチ専門店"
+    },
+    {
       "name": "セルフカフェ 今池店",
       "prefecture": "愛知県",
       "city": "名古屋市千種区",
@@ -28121,13 +28135,6 @@
       "city": "豊島区",
       "opening_date": "2027-04-15",
       "category": "フードホール"
-    },
-    {
-      "name": "ストレッチアヴニール久宝寺店",
-      "prefecture": "大阪府",
-      "city": "八尾市",
-      "opening_date": "2027-01-15",
-      "category": "ストレッチ専門店"
     }
   ]
 }
